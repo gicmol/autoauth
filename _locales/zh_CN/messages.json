@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "允许 AutoAuth 访问 $VALUE$？",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "要在此网站上自动填入验证码，AutoAuth 需要访问该网站。不会收集或发送任何数据。取消关联该网站即可随时关闭。"
+  },
+  "grant_allow": {
+    "message": "允许"
+  },
+  "grant_denied": {
+    "message": "未授予访问权限 — 此网站的自动填充保持关闭。"
+  },
+  "grant_ok": {
+    "message": "完成 — 已为 $VALUE$ 开启自动填充",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "关联并允许"
+  },
+  "site_access_off": {
+    "message": "在 $VALUE$ 上自动填充需要访问权限",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "开启"
   }
 }

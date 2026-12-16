@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "Дозволити AutoAuth на $VALUE$?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "Щоб автоматично вставляти коди на цьому сайті, AutoAuth потрібен доступ до нього. Нічого не збирається й нікуди не надсилається. Вимкнути можна будь-коли, відв’язавши сайт."
+  },
+  "grant_allow": {
+    "message": "Дозволити"
+  },
+  "grant_denied": {
+    "message": "Доступ не надано — автовставка на цьому сайті вимкнена."
+  },
+  "grant_ok": {
+    "message": "Готово — автовставку на $VALUE$ увімкнено",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "Прив’язати й дозволити"
+  },
+  "site_access_off": {
+    "message": "Для автовставки на $VALUE$ потрібен доступ",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "Увімкнути"
   }
 }

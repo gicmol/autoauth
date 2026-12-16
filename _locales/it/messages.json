@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "Consentire AutoAuth su $VALUE$?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "Per inserire i codici automaticamente su questo sito, AutoAuth deve potervi accedere. Non viene raccolto né inviato nulla. Puoi disattivarlo in qualsiasi momento scollegando il sito."
+  },
+  "grant_allow": {
+    "message": "Consenti"
+  },
+  "grant_denied": {
+    "message": "Accesso non concesso: la compilazione automatica resta disattivata su questo sito."
+  },
+  "grant_ok": {
+    "message": "Fatto: compilazione automatica attiva su $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "Collega e consenti"
+  },
+  "site_access_off": {
+    "message": "La compilazione automatica su $VALUE$ richiede l’accesso",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "Attiva"
   }
 }

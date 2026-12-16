@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "AutoAuth auf $VALUE$ erlauben?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "Um Codes auf dieser Website automatisch einzufügen, braucht AutoAuth Zugriff darauf. Es wird nichts gesammelt oder gesendet. Du kannst es jederzeit beenden, indem du die Website trennst."
+  },
+  "grant_allow": {
+    "message": "Erlauben"
+  },
+  "grant_denied": {
+    "message": "Kein Zugriff erteilt – Autofill bleibt auf dieser Website aus."
+  },
+  "grant_ok": {
+    "message": "Fertig – Autofill ist für $VALUE$ aktiv",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "Verknüpfen & erlauben"
+  },
+  "site_access_off": {
+    "message": "Autofill auf $VALUE$ braucht Zugriff",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "Aktivieren"
   }
 }

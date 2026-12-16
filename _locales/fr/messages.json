@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "Autoriser AutoAuth sur $VALUE$ ?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "Pour insérer les codes automatiquement sur ce site, AutoAuth doit y avoir accès. Rien n’est collecté ni envoyé. Vous pouvez l’arrêter à tout moment en déliant le site."
+  },
+  "grant_allow": {
+    "message": "Autoriser"
+  },
+  "grant_denied": {
+    "message": "Accès refusé — la saisie auto reste désactivée sur ce site."
+  },
+  "grant_ok": {
+    "message": "C’est fait — saisie auto activée sur $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "Lier et autoriser"
+  },
+  "site_access_off": {
+    "message": "La saisie auto sur $VALUE$ a besoin d’un accès",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "Activer"
   }
 }

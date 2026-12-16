@@ -12,6 +12,7 @@
 - **Camera** — show the QR on your phone; handles Google Authenticator *Transfer accounts* QR. Shaky hands → **Snapshot** (Space) captures a burst and decodes the sharpest frame.
 - **Duplicates** — the same key is never added twice; if it comes with a different name, you are offered to rename the existing account.
 - **Image / backup** — screenshot, `.json` (this extension or authenticator.cc), `.txt` with otpauth links; `⌘V` in the popup.
+- **Per-site access** — no access to websites by default (activeTab); you grant access to a site only when you link a field there.
 - **Autofill** — detects OTP fields incl. split 6-box inputs (MUI etc.). Pick an account → after a successful sign-in (the code field disappears or the page moves on) you are asked whether to link the field → next time it fills automatically. Unlink from the dropdown, the toast, or account settings. `⌥⇧O` fills the focused field.
 - **Several accounts on one site** — the username/e-mail typed on the sign-in step is remembered for that tab (never the password, kept only in session memory), each link is stored as site + field + login, and the matching account is filled.
 - **Secret export** — ⋯ → *Show secret key*: Base32, otpauth link and QR for moving to another app (password required if encrypted).

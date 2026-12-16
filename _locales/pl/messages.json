@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "Zezwolić AutoAuth na $VALUE$?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "Aby automatycznie wstawiać kody na tej stronie, AutoAuth potrzebuje do niej dostępu. Nic nie jest zbierane ani wysyłane. Możesz to wyłączyć w każdej chwili, odłączając stronę."
+  },
+  "grant_allow": {
+    "message": "Zezwól"
+  },
+  "grant_denied": {
+    "message": "Nie przyznano dostępu — autouzupełnianie na tej stronie pozostaje wyłączone."
+  },
+  "grant_ok": {
+    "message": "Gotowe — autouzupełnianie włączone dla $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "Powiąż i zezwól"
+  },
+  "site_access_off": {
+    "message": "Autouzupełnianie na $VALUE$ wymaga dostępu",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "Włącz"
   }
 }

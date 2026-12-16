@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "$VALUE$ で AutoAuth を許可しますか？",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "このサイトでコードを自動入力するには、AutoAuth にサイトへのアクセスが必要です。データの収集や送信は一切行いません。サイトのリンクを解除すればいつでもオフにできます。"
+  },
+  "grant_allow": {
+    "message": "許可"
+  },
+  "grant_denied": {
+    "message": "アクセスが許可されませんでした — このサイトの自動入力はオフのままです。"
+  },
+  "grant_ok": {
+    "message": "完了 — $VALUE$ で自動入力がオンになりました",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "リンクして許可"
+  },
+  "site_access_off": {
+    "message": "$VALUE$ での自動入力にはアクセス許可が必要です",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "有効にする"
   }
 }

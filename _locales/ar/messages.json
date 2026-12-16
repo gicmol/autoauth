@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "السماح لـ AutoAuth على $VALUE$؟",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "لإدخال الرموز تلقائيًا في هذا الموقع، يحتاج AutoAuth إلى الوصول إليه. لا يتم جمع أي شيء أو إرساله. يمكنك إيقاف ذلك في أي وقت بإلغاء ربط الموقع."
+  },
+  "grant_allow": {
+    "message": "سماح"
+  },
+  "grant_denied": {
+    "message": "لم يُمنح الوصول — سيبقى الملء التلقائي متوقفًا في هذا الموقع."
+  },
+  "grant_ok": {
+    "message": "تم — الملء التلقائي مفعّل لـ $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "ربط وسماح"
+  },
+  "site_access_off": {
+    "message": "يحتاج الملء التلقائي على $VALUE$ إلى إذن وصول",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "تفعيل"
   }
 }

@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "Permitir o AutoAuth em $VALUE$?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "Para inserir códigos automaticamente neste site, o AutoAuth precisa de acesso a ele. Nada é coletado nem enviado. Você pode desativar a qualquer momento desvinculando o site."
+  },
+  "grant_allow": {
+    "message": "Permitir"
+  },
+  "grant_denied": {
+    "message": "Acesso não concedido — o preenchimento automático continua desativado neste site."
+  },
+  "grant_ok": {
+    "message": "Pronto — preenchimento automático ativado em $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "Vincular e permitir"
+  },
+  "site_access_off": {
+    "message": "O preenchimento automático em $VALUE$ precisa de acesso",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "Ativar"
   }
 }

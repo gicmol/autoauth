@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "Izinkan AutoAuth di $VALUE$?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "Untuk menyisipkan kode otomatis di situs ini, AutoAuth memerlukan akses ke situs tersebut. Tidak ada yang dikumpulkan atau dikirim. Anda bisa mematikannya kapan saja dengan melepas tautan situs."
+  },
+  "grant_allow": {
+    "message": "Izinkan"
+  },
+  "grant_denied": {
+    "message": "Akses tidak diberikan — isi otomatis di situs ini tetap mati."
+  },
+  "grant_ok": {
+    "message": "Selesai — isi otomatis aktif untuk $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "Tautkan & izinkan"
+  },
+  "site_access_off": {
+    "message": "Isi otomatis di $VALUE$ perlu akses",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "Aktifkan"
   }
 }

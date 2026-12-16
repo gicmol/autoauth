@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "AutoAuth’a $VALUE$ için izin verilsin mi?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "Bu sitede kodları otomatik eklemek için AutoAuth’un siteye erişmesi gerekir. Hiçbir şey toplanmaz veya gönderilmez. Siteyi bağlantıdan çıkararak istediğiniz zaman kapatabilirsiniz."
+  },
+  "grant_allow": {
+    "message": "İzin ver"
+  },
+  "grant_denied": {
+    "message": "Erişim verilmedi — bu sitede otomatik doldurma kapalı kalır."
+  },
+  "grant_ok": {
+    "message": "Tamam — $VALUE$ için otomatik doldurma açık",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "Bağla ve izin ver"
+  },
+  "site_access_off": {
+    "message": "$VALUE$ için otomatik doldurma erişim gerektiriyor",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "Etkinleştir"
   }
 }

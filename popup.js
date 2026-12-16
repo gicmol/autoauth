@@ -51,8 +51,21 @@ async function copy(text, what = t('code_copied')) {
 const typeLabel = a => ({ hotp: 'HOTP', steam: 'Steam', battle: 'Battle.net' })[a.type] || '';
 
 /* ---------- data ---------- */
+const originsFor = host => [`https://${host}/*`, `http://${host}/*`, `https://www.${host}/*`, `http://www.${host}/*`];
+let accessHost = null;   // current tab's site: linked to an account but autofill access not granted yet
+async function checkAccess() {
+  accessHost = null;
+  try {
+    const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
+    if (!tab || !/^https?:/.test(tab.url || '')) return;
+    const host = new URL(tab.url).hostname.replace(/^www\./, '');
+    const linked = st.accounts.some(a => a.sites.some(x => host === x.host || host.endsWith('.' + x.host)));
+    if (linked && !(await chrome.permissions.contains({ origins: [`https://${host}/*`] }))) accessHost = host;
+  } catch {}
+}
 async function load() {
   st = await send('state');
+  if (!st.locked) await checkAccess();
   for (const a of st.accounts) if (a.type !== 'hotp') codes[a.id] = await OTP.generate(a);
   render();
 }
@@ -127,6 +140,7 @@ function renderList() {
   } else if (!list.length) {
     body = `<div class="empty"><p>${t('nothing_found_for')}${esc(query)}»</p></div>`;
   } else body = list.map(cardHtml).join('');
+  if (accessHost && st.accounts.length) body = `<div class="access">${icon('link')}<span>${esc(t('site_access_off', accessHost))}</span><button class="btn btn-tonal" data-act="grant">${t('enable')}</button></div>` + body;
   app.innerHTML = header(t('app_name'), { back: false, actions: `${lockBtn}<button class="icon-btn" data-act="settings" title="${t('settings')}">${icon('settings')}</button>` })
     + (st.accounts.length ? `<div class="search">${icon('search')}<input id="q" placeholder="${t('search')}" value="${esc(query)}" autocomplete="off"><kbd>/</kbd></div>` : '')
     + `<main class="main scroll">${body}</main>`
@@ -339,6 +353,7 @@ function renderEdit() {
     let h = $('#newsite').value.trim(); if (!h) return;
     try { h = new URL(h.includes('://') ? h : 'https://' + h).hostname.replace(/^www\./, ''); } catch { return toast(t('bad_address')); }
     if (!sites.some(s => s.host === h)) sites.push({ host: h, selector: '' });
+    chrome.permissions.request({ origins: originsFor(h) }).catch(() => {});
     $('#newsite').value = ''; drawSites();
   };
   $('#del').onclick = () => confirmDelete(a);
@@ -346,6 +361,7 @@ function renderEdit() {
     e.preventDefault();
     const f = e.target;
     await send('updateAccount', { account: { id: a.id, issuer: f.issuer.value, account: f.account.value, autofill: f.autofill.checked, sites } });
+    for (const h of new Set(a.sites.map(x => x.host))) if (!sites.some(x => x.host === h)) await send('dropUnusedAccess', { host: h });
     view = 'list'; await load(); toast(t('saved'));
   });
 }
@@ -467,6 +483,10 @@ app.addEventListener('click', async e => {
   if (tg) {
     const act = tg.dataset.act;
     const a = card && st.accounts.find(x => x.id === card.dataset.id);
+    if (act === 'grant') {
+      const h = accessHost;
+      return chrome.permissions.request({ origins: originsFor(h) }).then(ok => { if (ok) { accessHost = null; render(); toast(t('grant_ok', h)); } });
+    }
     if (act === 'back') return go('list');
     if (act === 'close') return closeOverlays();
     if (act === 'add') return openAddSheet();

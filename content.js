@@ -384,11 +384,16 @@
         const r = await send('codeFor', { id });
         if (r.code) await fill(fld, r.code);
         const sel = selectorFor(fld.group ? fld.group[0] : fld.el);
+        const access = await send('hostAccess', { host: HOST });
         if (mode === 'bind') {
           await send('bindSite', { id, host: HOST, selector: sel });
+          if (!access.granted) send('requestHostAccess', { host: HOST });
           toast(t('field_bound'), { undo: () => send('unbindSite', { id, host: HOST, selector: sel }) });
-        } else if (!(item.bound && item.selectors.some(x => safeMatch(fld.group ? fld.group[0] : fld.el, x)))) {
-          watchLoginSuccess(fld, item, sel);
+        } else if (!(item.bound && item.selectors.some(x => safeMatch(fld.group ? fld.group[0] : fld.el, x)) && access.granted)) {
+          // with site access the prompt waits for a successful sign-in (works across reloads);
+          // without it the script won't run on the next page, so ask right away
+          if (access.granted) watchLoginSuccess(fld, item, sel);
+          else askBind(fld, item, sel, false, true);
         }
       });
       placeDrop();
@@ -468,13 +473,13 @@
   }, 800);
 
   /* ---------- "bind this field?" prompt ---------- */
-  function askBind(fld, item, sel, afterLogin) {
+  function askBind(fld, item, sel, afterLogin, needGrant) {
     const s = ui();
     s.querySelectorAll('.ask').forEach(x => x.remove());
     const c = document.createElement('div'); c.className = 'ask';
     c.innerHTML = `<div class="hd">${svg(LINK)}<b>${afterLogin ? t('bind_after_login') : t('bind_q')}</b></div>
       <p><b>${esc(item.issuer || item.account || t('account'))}</b>${item.issuer && item.account ? ' · ' + esc(item.account) : ''} ${t('on_host')} ${esc(HOST)}.<br>${t('next_time_auto')}</p>
-      <div class="row"><button class="btn t" data-no>${t('not_now')}</button><button class="btn" data-yes>${t('bind')}</button></div>`;
+      <div class="row"><button class="btn t" data-no>${t('not_now')}</button><button class="btn" data-yes>${needGrant ? t('link_and_allow') : t('bind')}</button></div>`;
     s.appendChild(c);
     if (fld && fld.el.isConnected) {
       const r = anchorRect(fld);
@@ -489,6 +494,7 @@
     c.querySelector('[data-yes]').onclick = async () => {
       close();
       await send('bindSite', { id: item.id, host: HOST, selector: sel });
+      if (needGrant) send('requestHostAccess', { host: HOST });
       toast(t('bound_auto'), { undo: () => send('unbindSite', { id: item.id, host: HOST, selector: sel }), undoLabel: t('unbind') });
     };
   }

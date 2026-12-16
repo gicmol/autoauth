@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "$VALUE$ पर AutoAuth को अनुमति दें?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "इस साइट पर कोड अपने-आप डालने के लिए AutoAuth को इसकी एक्सेस चाहिए। कुछ भी इकट्ठा या भेजा नहीं जाता। साइट को अनलिंक करके इसे कभी भी बंद कर सकते हैं।"
+  },
+  "grant_allow": {
+    "message": "अनुमति दें"
+  },
+  "grant_denied": {
+    "message": "एक्सेस नहीं दिया गया — इस साइट पर ऑटोफ़िल बंद रहेगा।"
+  },
+  "grant_ok": {
+    "message": "हो गया — $VALUE$ पर ऑटोफ़िल चालू है",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "लिंक करें और अनुमति दें"
+  },
+  "site_access_off": {
+    "message": "$VALUE$ पर ऑटोफ़िल के लिए एक्सेस चाहिए",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "चालू करें"
   }
 }

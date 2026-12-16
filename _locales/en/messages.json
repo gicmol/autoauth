@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "Allow AutoAuth on $VALUE$?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "To insert codes automatically on this site, AutoAuth needs access to it. Nothing is collected or sent anywhere. You can turn it off any time by unlinking the site."
+  },
+  "grant_allow": {
+    "message": "Allow"
+  },
+  "grant_denied": {
+    "message": "Access not granted — autofill on this site stays off."
+  },
+  "grant_ok": {
+    "message": "Done — autofill is on for $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "Link and allow"
+  },
+  "site_access_off": {
+    "message": "Autofill on $VALUE$ needs access",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "Enable"
   }
 }

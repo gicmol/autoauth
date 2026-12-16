@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "$VALUE$에서 AutoAuth를 허용할까요?",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "이 사이트에서 코드를 자동으로 입력하려면 AutoAuth가 사이트에 접근해야 합니다. 아무것도 수집하거나 전송하지 않습니다. 사이트 연결을 해제하면 언제든지 끌 수 있습니다."
+  },
+  "grant_allow": {
+    "message": "허용"
+  },
+  "grant_denied": {
+    "message": "접근이 허용되지 않았습니다 — 이 사이트의 자동 입력은 꺼진 상태입니다."
+  },
+  "grant_ok": {
+    "message": "완료 — $VALUE$에서 자동 입력이 켜졌습니다",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "연결 및 허용"
+  },
+  "site_access_off": {
+    "message": "$VALUE$에서 자동 입력하려면 접근 권한이 필요합니다",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "켜기"
   }
 }

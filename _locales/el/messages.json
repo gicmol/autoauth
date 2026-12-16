@@ -694,5 +694,47 @@
         "example": "example.com"
       }
     }
+  },
+  "grant_title": {
+    "message": "Να επιτραπεί το AutoAuth στο $VALUE$;",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "grant_text": {
+    "message": "Για να εισάγει αυτόματα κωδικούς σε αυτόν τον ιστότοπο, το AutoAuth χρειάζεται πρόσβαση. Τίποτα δεν συλλέγεται ούτε αποστέλλεται. Μπορείτε να το απενεργοποιήσετε οποτεδήποτε αποσυνδέοντας τον ιστότοπο."
+  },
+  "grant_allow": {
+    "message": "Να επιτρέπεται"
+  },
+  "grant_denied": {
+    "message": "Δεν δόθηκε πρόσβαση — η αυτόματη συμπλήρωση μένει απενεργοποιημένη εδώ."
+  },
+  "grant_ok": {
+    "message": "Έτοιμο — η αυτόματη συμπλήρωση ενεργοποιήθηκε για $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "link_and_allow": {
+    "message": "Σύνδεση και άδεια"
+  },
+  "site_access_off": {
+    "message": "Η αυτόματη συμπλήρωση στο $VALUE$ χρειάζεται πρόσβαση",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "enable": {
+    "message": "Ενεργοποίηση"
   }
 }

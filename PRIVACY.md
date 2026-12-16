@@ -1,6 +1,6 @@
 # AutoAuth — Privacy Policy
 
-_Last updated: 16 December 2026_
+_Last updated: 16 December 2026 (v1.5)_
 
 AutoAuth is a browser extension that generates two-factor authentication (2FA) codes and can fill them into sign-in forms. It is built so that your data never leaves your browser.
 
@@ -17,7 +17,7 @@ All of this is stored locally with the browser's `chrome.storage` API. If you se
 - **Export**: backups are only created when you click Export, and saved as a file on your computer.
 
 ## Page access
-The extension needs access to the pages you visit to find one-time-code fields and fill them, and to capture the visible tab when you choose "Scan QR from screen". It does not read, collect or transmit page content; captured screenshots are decoded locally and discarded immediately.
+By default the extension has no access to any website. It reads the current page only right after you ask it to (clicking the toolbar button, the right-click menu or a keyboard shortcut), to find a code field or to capture the visible tab when you choose "Scan QR from screen". Automatic insertion works only on the sites you explicitly allowed when linking a field; you can revoke that by unlinking the site. Page content is never collected or transmitted; captured screenshots are decoded locally and discarded immediately.
 
 ## Camera
 The camera is used only on the extension's own "Add account" page when you choose Camera, only to read a QR code locally. No images are stored or sent.

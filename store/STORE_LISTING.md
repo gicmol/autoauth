@@ -29,7 +29,7 @@ ADD ACCOUNTS IN SECONDS
 
 FILLS THE CODE FOR YOU
 • Detects one-time-code fields, including split 6-box inputs
-• After a successful sign-in it asks once whether to link the field — next time the code is inserted automatically
+• Works only where you allow it: link a field once and grant access to that one site — next time the code is inserted automatically
 • Several accounts on one site? AutoAuth picks the one you signed in with
 • Right-click any field to insert a code or link it; Alt+Shift+O fills the focused field
 
@@ -73,11 +73,12 @@ AutoAuth generates two-factor authentication (TOTP/HOTP) codes and inserts them 
 
 | Permission | Justification (вставити) |
 |---|---|
+| activeTab | Used only after an explicit user action (toolbar popup, right-click menu or keyboard shortcut) to scan a QR code on the current page or insert a 2FA code into the current page. |
 | storage | Stores the user's 2FA accounts (optionally encrypted), settings and linked sites locally; optional sync uses chrome.storage.sync. |
-| scripting | Injects the extension's own content script into tabs that were already open before installation, so that QR scanning and code autofill work there without a page reload. |
+| scripting | Injects the extension's own script into the current tab after a user action (with activeTab), and registers it for the sites the user explicitly allowed for autofill. |
 | contextMenus | Adds right-click items: "Insert 2FA code into this field", "Link this field to a 2FA account" and "Scan QR code on this page". |
 | clipboardWrite | Copies a 2FA code, secret key or otpauth link to the clipboard when the user clicks Copy. |
-| Host permission `<all_urls>` | The extension must find one-time-code fields on any site the user signs in to and fill them, and capture the visible tab (captureVisibleTab) when the user chooses "Scan QR from screen". Page content is not collected or transmitted. |
+| Optional host permissions (https://*/*, http://*/*) | Not granted at install. Requested at runtime for one specific site only when the user links a sign-in field on that site, so that the code can be inserted automatically there. The user can revoke it by unlinking the site. |
 
 **Remote code:** No, I am not using remote code. (Усі скрипти в пакеті: jsQR і qrcode-generator вбудовані.)
 

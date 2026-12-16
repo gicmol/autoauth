@@ -237,6 +237,7 @@ async function unbindSite(id, host, selector, login) {
   const hit = s => hostMatches(host, s.host) && (selector === undefined || s.selector === selector) && (!login || !s.login || sameLogin(s.login, login));
   a.sites = a.sites.filter(s => !hit(s));
   await persist();
+  dropUnusedAccess(host).catch(() => {});
 }
 
 async function codeFor(id) {
@@ -300,6 +301,33 @@ async function decodeRegion(tab, rect) {
     }
   }
   return null;
+}
+
+/* ---------- per-site access (optional host permissions) ----------
+   Nothing is injected anywhere by default. activeTab covers user-initiated actions (popup, context menu,
+   hotkeys). Sites the user links get a host permission and a registered content script for autofill. */
+const originsFor = host => { host = String(host || '').replace(/^www\./, ''); return [`https://${host}/*`, `http://${host}/*`, `https://www.${host}/*`, `http://www.${host}/*`]; };
+async function hostGranted(host) {
+  try { return await chrome.permissions.contains({ origins: [`https://${String(host).replace(/^www\./, '')}/*`] }); } catch { return false; }
+}
+async function syncContentScripts() {
+  const { origins = [] } = await chrome.permissions.getAll();
+  const matches = origins.filter(o => o === '<all_urls>' || /^(https?|\*):\/\//.test(o));
+  try { await chrome.scripting.unregisterContentScripts({ ids: ['autoauth'] }); } catch {}
+  if (!matches.length) return;
+  await chrome.scripting.registerContentScripts([{ id: 'autoauth', matches, js: ['lib/i18n.js', 'content.js'], runAt: 'document_idle', allFrames: true, persistAcrossSessions: true }]);
+}
+chrome.permissions.onAdded.addListener(() => syncContentScripts().catch(console.warn));
+chrome.permissions.onRemoved.addListener(() => syncContentScripts().catch(console.warn));
+chrome.runtime.onStartup.addListener(() => syncContentScripts().catch(console.warn));
+async function dropUnusedAccess(host) {
+  await ensure(); if (!accounts) return;
+  const h = String(host).replace(/^www\./, '');
+  if (accounts.some(a => a.sites.some(s => hostMatches(h, s.host)))) return;
+  try { await chrome.permissions.remove({ origins: originsFor(h) }); } catch {}
+}
+async function openGrant(host) {
+  await chrome.windows.create({ url: chrome.runtime.getURL('grant.html?host=' + encodeURIComponent(String(host).replace(/^www\./, ''))), type: 'popup', width: 440, height: 360, focused: true });
 }
 
 async function ensureContent(tabId) {
@@ -369,6 +397,8 @@ async function handle(msg, sender) {
       return addAccounts(list);
     }
     case 'getSettings': return getSettings();
+    case 'hostAccess': return { granted: await hostGranted(msg.host) };
+    case 'requestHostAccess': await openGrant(msg.host); return { ok: true };
     case 'openPopup': try { await chrome.action.openPopup(); } catch {} return { ok: true };
   }
   if (fromContent) return { error: 'forbidden' };
@@ -380,6 +410,7 @@ async function handle(msg, sender) {
       return { encrypted: !!(vault && vault.encrypted), locked: accounts === null, accounts: accounts || [], settings: await getSettings() };
     }
     case 'addAccounts': return addAccounts(msg.accounts);
+    case 'dropUnusedAccess': await dropUnusedAccess(msg.host); return { ok: true };
     case 'updateAccount': {
       await ensure(); const i = accounts.findIndex(a => a.id === msg.account.id);
       if (i < 0) throw new Error(t('account_not_found'));
@@ -440,6 +471,7 @@ async function stashPending(list) {
 
 /* ---------- context menu & hotkey ---------- */
 chrome.runtime.onInstalled.addListener(() => {
+  syncContentScripts().catch(console.warn);
   chrome.contextMenus.removeAll(() => {
     chrome.contextMenus.create({ id: 'otp-fill', title: t('menu_fill'), contexts: ['editable'] });
     chrome.contextMenus.create({ id: 'otp-bind', title: t('menu_bind'), contexts: ['editable'] });

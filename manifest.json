@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_ext_name__",
   "short_name": "2FA",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "description": "__MSG_ext_desc__",
   "minimum_chrome_version": "120",
   "icons": {
@@ -26,24 +26,8 @@
     "storage",
     "scripting",
     "contextMenus",
-    "clipboardWrite"
-  ],
-  "host_permissions": [
-    "<all_urls>"
-  ],
-  "content_scripts": [
-    {
-      "matches": [
-        "http://*/*",
-        "https://*/*"
-      ],
-      "js": [
-        "lib/i18n.js",
-        "content.js"
-      ],
-      "run_at": "document_idle",
-      "all_frames": true
-    }
+    "clipboardWrite",
+    "activeTab"
   ],
   "commands": {
     "_execute_action": {
@@ -65,5 +49,9 @@
       "description": "__MSG_cmd_scan__"
     }
   },
-  "default_locale": "en"
+  "default_locale": "en",
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ]
 }
