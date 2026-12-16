@@ -91,8 +91,9 @@ function header(title, { back = true, actions = '' } = {}) {
 function cardHtml(a) {
   const g = codes[a.id] || {};
   const low = g.remaining <= 5;
-  const hosts = [...new Set(a.sites.map(s => s.host))];
-  const site = hosts[0] ? `<span class="site">${icon('link')}${esc(hosts[0])}${hosts.length > 1 ? ' +' + (hosts.length - 1) : ''}</span>` : '';
+  const hosts = [...new Set(a.sites.map(x => x.host))];
+  const tip = a.sites.map(x => x.host + (x.login ? ' · ' + x.login : '')).join('\n');
+  const site = hosts.length ? `<div class="sites-row" title="${esc(tip)}">${hosts.slice(0, hosts.length > 2 ? 1 : 2).map(h => `<span class="site-chip">${icon('link')}<span>${esc(h.replace(/^www\./, ''))}</span></span>`).join('')}${hosts.length > 2 ? `<span class="site-chip site-more">+${hosts.length - 1}</span>` : ''}</div>` : '';
   const isHotp = a.type === 'hotp';
   const code = isHotp ? (hotpShown[a.id] ? fmt(hotpShown[a.id]) : '••• •••') : fmt(g.code);
   const side = isHotp
@@ -102,7 +103,7 @@ function cardHtml(a) {
     <div class="avatar" style="--h:${hue(a.issuer || a.account)}">${esc((a.issuer || a.account || '?').trim()[0]?.toUpperCase() || '?')}</div>
     <div class="issuer">${esc(a.issuer || a.account)}${typeLabel(a) ? `<span class="badge">${typeLabel(a)}</span>` : ''}</div>
     <div class="code ${low && !isHotp ? 'low' : ''} ${isHotp && !hotpShown[a.id] ? 'hidden' : ''}">${code}</div>
-    <div class="acct">${a.issuer ? `<span>${esc(a.account)}</span>` : ''}${site}</div>
+    <div class="acct">${a.issuer ? `<span>${esc(a.account)}</span>` : ''}</div>${site}
     <div class="side">${side}<button class="icon-btn more" data-act="menu" title="${t('more')}">${icon('more')}</button></div>
     <div class="copied-flash"></div>
   </div>`;
