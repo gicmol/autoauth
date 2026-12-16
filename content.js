@@ -576,8 +576,12 @@
     if (m.type === 'ping') { reply({ ok: true }); return; }
     if (m.type === 'regionStart') { regionStart(); reply({ ok: true }); return; }
     if (m.type === 'pickerFill' || m.type === 'pickerBind') {
-      const f = fieldFor(lastRight);
+      // the script may have been injected right after the right-click (activeTab), so the
+      // contextmenu event was missed: fall back to the focused field, then to any detected code field
+      let f = fieldFor(lastRight) || fieldFor(document.activeElement);
+      if (!f) { scan(); f = [...fields.values()].find(x => visible(x.el)); }
       if (f) openDrop(f, m.type === 'pickerBind' ? 'bind' : 'fill');
+      else if (isTop) toast(t('no_field'));
       return;
     }
     if (m.type === 'hotkeyFill') {
