@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "Kode disalin"
+  },
+  "back": {
+    "message": "Kembali"
+  },
+  "next_code": {
+    "message": "Kode berikutnya"
+  },
+  "more": {
+    "message": "Lainnya"
+  },
+  "lock": {
+    "message": "Kunci"
+  },
+  "empty_title": {
+    "message": "Belum ada akun"
+  },
+  "empty_text": {
+    "message": "Tambahkan 2FA dengan kode QR atau kunci penyiapan yang ditampilkan situs."
+  },
+  "add_account": {
+    "message": "Tambah akun"
+  },
+  "or_paste_qr": {
+    "message": "Atau tempel tangkapan layar QR:"
+  },
+  "nothing_found_for": {
+    "message": "Tidak ditemukan untuk “"
+  },
+  "app_name": {
+    "message": "AutoAuth"
+  },
+  "settings": {
+    "message": "Setelan"
+  },
+  "search": {
+    "message": "Cari"
+  },
+  "add": {
+    "message": "Tambah"
+  },
+  "copy_code": {
+    "message": "Salin kode"
+  },
+  "show_secret": {
+    "message": "Tampilkan kunci rahasia"
+  },
+  "sites_autofill": {
+    "message": "Situs & isi otomatis"
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "delete": {
+    "message": "Hapus"
+  },
+  "delete_account_q": {
+    "message": "Hapus akun?"
+  },
+  "delete_warning": {
+    "message": "Pastikan 2FA untuk situs ini sudah dimatikan atau Anda punya cadangan kuncinya — jika tidak, Anda bisa kehilangan akses."
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "deleted": {
+    "message": "Dihapus"
+  },
+  "scan_screen": {
+    "message": "Pindai QR dari layar"
+  },
+  "scan_screen_sub": {
+    "message": "Pilih area berisi kode QR di halaman"
+  },
+  "camera": {
+    "message": "Kamera"
+  },
+  "camera_sub": {
+    "message": "Tunjukkan kode QR di ponsel ke kamera komputer"
+  },
+  "image_or_backup": {
+    "message": "Gambar atau cadangan"
+  },
+  "image_or_backup_sub": {
+    "message": "Tangkapan layar QR, ekspor Google Authenticator, file .json/.txt"
+  },
+  "enter_setup_key": {
+    "message": "Masukkan kunci penyiapan"
+  },
+  "enter_setup_key_sub": {
+    "message": "Kunci yang ditampilkan situs di bawah QR (“Tidak bisa memindai?”)"
+  },
+  "paste_tip": {
+    "message": "Anda bisa langsung menempelkan tangkapan layar atau tautan otpauth:"
+  },
+  "accounts_found": {
+    "message": "Akun ditemukan:"
+  },
+  "add_account_q": {
+    "message": "Tambah akun?"
+  },
+  "added": {
+    "message": "Ditambahkan:"
+  },
+  "skipped_dups": {
+    "message": ", duplikat dilewati:"
+  },
+  "already_exist": {
+    "message": "Akun-akun ini sudah ada"
+  },
+  "new_account": {
+    "message": "Akun baru"
+  },
+  "service": {
+    "message": "Layanan"
+  },
+  "service_ph": {
+    "message": "mis. Google, GitHub"
+  },
+  "account": {
+    "message": "Akun"
+  },
+  "account_ph": {
+    "message": "email atau nama pengguna"
+  },
+  "your_key": {
+    "message": "Kunci Anda"
+  },
+  "key_hint": {
+    "message": "Kunci yang ditampilkan situs sebagai pengganti QR. Spasi tidak berpengaruh. Anda bisa menempelkan tautan otpauth://."
+  },
+  "key_type": {
+    "message": "Jenis kunci"
+  },
+  "time_based": {
+    "message": "Berbasis waktu"
+  },
+  "counter_based": {
+    "message": "Berbasis penghitung"
+  },
+  "advanced": {
+    "message": "Lanjutan"
+  },
+  "format": {
+    "message": "Format"
+  },
+  "standard": {
+    "message": "Standar"
+  },
+  "key_encoding": {
+    "message": "Pengodean kunci"
+  },
+  "algorithm": {
+    "message": "Algoritme"
+  },
+  "digits": {
+    "message": "Digit"
+  },
+  "period_s": {
+    "message": "Periode, dtk"
+  },
+  "counter": {
+    "message": "Penghitung"
+  },
+  "current_code": {
+    "message": "Kode saat ini"
+  },
+  "key_must_hex": {
+    "message": "Kunci harus HEX (0-9, a-f)"
+  },
+  "key_must_b32": {
+    "message": "Kunci hanya boleh berisi huruf A–Z dan angka 2–7"
+  },
+  "account_added": {
+    "message": "Akun ditambahkan"
+  },
+  "account_exists": {
+    "message": "Akun ini sudah ada"
+  },
+  "autofill": {
+    "message": "Isi otomatis"
+  },
+  "autofill_code": {
+    "message": "Sisipkan kode secara otomatis"
+  },
+  "autofill_code_sub": {
+    "message": "Di situs tertaut, begitu kolom OTP muncul"
+  },
+  "linked_sites": {
+    "message": "Situs tertaut"
+  },
+  "linked_sites_hint": {
+    "message": "Anda bisa menyematkan kolom di halaman dengan klik kanan → “Tautkan kolom ini ke akun 2FA”."
+  },
+  "save": {
+    "message": "Simpan"
+  },
+  "bad_address": {
+    "message": "Alamat tidak valid"
+  },
+  "saved": {
+    "message": "Tersimpan"
+  },
+  "secret_key": {
+    "message": "Kunci rahasia"
+  },
+  "confirm_password": {
+    "message": "Konfirmasi kata sandi Anda"
+  },
+  "to_show_key_for": {
+    "message": "Untuk menampilkan kunci"
+  },
+  "password": {
+    "message": "Kata sandi"
+  },
+  "show": {
+    "message": "Tampilkan"
+  },
+  "scan_in_other_app": {
+    "message": "Pindai QR ini di aplikasi lain (Google Authenticator, 1Password, Authy…)"
+  },
+  "key_b32": {
+    "message": "Kunci (Base32)"
+  },
+  "copy_key": {
+    "message": "Salin kunci"
+  },
+  "otpauth_link": {
+    "message": "Tautan otpauth"
+  },
+  "copy_link": {
+    "message": "Salin tautan"
+  },
+  "parameters": {
+    "message": "Parameter"
+  },
+  "digits_sep": {
+    "message": "digit ·"
+  },
+  "counter_lc": {
+    "message": "penghitung "
+  },
+  "s_unit": {
+    "message": " dtk"
+  },
+  "secret_warning": {
+    "message": "Siapa pun yang memiliki kunci ini bisa membuat kode Anda. Jangan kirim lewat aplikasi pesan atau simpan tanpa enkripsi."
+  },
+  "key_copied": {
+    "message": "Kunci disalin"
+  },
+  "link_copied": {
+    "message": "Tautan disalin"
+  },
+  "appearance": {
+    "message": "Tampilan"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sistem"
+  },
+  "light": {
+    "message": "Terang"
+  },
+  "dark": {
+    "message": "Gelap"
+  },
+  "accent_color": {
+    "message": "Warna aksen"
+  },
+  "accent_system": {
+    "message": "Sistem — diambil dari setelan OS"
+  },
+  "accent_unavailable": {
+    "message": "Browser tidak menyediakan aksen sistem — pilih warna"
+  },
+  "chip_setting": {
+    "message": "Tombol di kolom kode"
+  },
+  "chip_setting_sub": {
+    "message": "Ikon authenticator di kolom OTP yang terdeteksi"
+  },
+  "autofill_setting": {
+    "message": "Sisipkan otomatis"
+  },
+  "autofill_setting_sub": {
+    "message": "Di situs yang ditautkan ke akun"
+  },
+  "autosubmit": {
+    "message": "Kirim formulir setelah menyisipkan"
+  },
+  "autosubmit_sub": {
+    "message": "Menekan Enter setelah isi otomatis"
+  },
+  "shortcuts": {
+    "message": "Pintasan keyboard"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — sisipkan kode · ⌥⇧Q — QR dari layar · ⌥⇧A — buka"
+  },
+  "security": {
+    "message": "Keamanan"
+  },
+  "change_password": {
+    "message": "Ubah kata sandi"
+  },
+  "set_password": {
+    "message": "Lindungi dengan kata sandi"
+  },
+  "keys_encrypted": {
+    "message": "Kunci dienkripsi (AES-256)"
+  },
+  "keys_unencrypted": {
+    "message": "Disarankan: kunci saat ini disimpan tanpa enkripsi"
+  },
+  "disable_encryption": {
+    "message": "Matikan enkripsi"
+  },
+  "sync_backup": {
+    "message": "Sinkronisasi & cadangan"
+  },
+  "sync_google": {
+    "message": "Sinkronkan lewat akun Google"
+  },
+  "sync_sub_enc": {
+    "message": "Antar-browser dengan profil yang sama (terenkripsi)"
+  },
+  "sync_sub_plain": {
+    "message": "Antar-browser dengan profil yang sama. Atur kata sandi dulu!"
+  },
+  "export_json": {
+    "message": "Ekspor ke file (.json)"
+  },
+  "export_json_sub": {
+    "message": "Kompatibel dengan ekstensi ini dan authenticator.cc"
+  },
+  "export_txt": {
+    "message": "Ekspor tautan otpauth (.txt)"
+  },
+  "import": {
+    "message": "Impor"
+  },
+  "import_sub": {
+    "message": "File .json/.txt, QR ekspor Google Authenticator"
+  },
+  "will_be_unencrypted": {
+    "message": "Kunci akan disimpan tanpa enkripsi."
+  },
+  "password_warning": {
+    "message": "Kata sandi tidak bisa dipulihkan. Jika lupa, hanya cadangan yang bisa membantu."
+  },
+  "turn_off": {
+    "message": "Matikan"
+  },
+  "passwords_mismatch": {
+    "message": "Kata sandi tidak cocok"
+  },
+  "encryption_off": {
+    "message": "Enkripsi dimatikan"
+  },
+  "password_saved": {
+    "message": "Kata sandi disimpan"
+  },
+  "locked": {
+    "message": "Authenticator terkunci"
+  },
+  "unlock": {
+    "message": "Buka kunci"
+  },
+  "press_refresh": {
+    "message": "Tekan ⟳ untuk mendapatkan kode"
+  },
+  "no_qr_in_image": {
+    "message": "Tidak ada kode QR di gambar"
+  },
+  "code": {
+    "message": "Kode"
+  },
+  "inserted_auto": {
+    "message": "disisipkan otomatis"
+  },
+  "unbind": {
+    "message": "Lepas tautan"
+  },
+  "unbound_no_auto": {
+    "message": "Tautan dilepas — tidak ada isi otomatis di situs ini"
+  },
+  "insert_2fa": {
+    "message": "Sisipkan kode 2FA"
+  },
+  "unlock_to_insert": {
+    "message": "Buka kunci ekstensi untuk menyisipkan kode."
+  },
+  "open": {
+    "message": "Buka"
+  },
+  "no_accounts": {
+    "message": "Tidak ada akun"
+  },
+  "add_in_popup": {
+    "message": "Tambahkan akun di jendela ekstensi."
+  },
+  "bind_field_to": {
+    "message": "Tautkan kolom ke akun"
+  },
+  "insert_code": {
+    "message": "Sisipkan kode"
+  },
+  "for_host": {
+    "message": "Untuk"
+  },
+  "other_accounts": {
+    "message": "Akun lain"
+  },
+  "accounts": {
+    "message": "Akun"
+  },
+  "unbound_from": {
+    "message": "Tautan dilepas dari "
+  },
+  "field_bound": {
+    "message": "Kolom ditautkan — mulai sekarang kode disisipkan otomatis"
+  },
+  "unbound": {
+    "message": "Tautan dilepas"
+  },
+  "bind_q": {
+    "message": "Tautkan kolom ini?"
+  },
+  "on_host": {
+    "message": "di"
+  },
+  "next_time_auto": {
+    "message": "Lain kali kode akan disisipkan otomatis."
+  },
+  "not_now": {
+    "message": "Nanti saja"
+  },
+  "bind": {
+    "message": "Tautkan"
+  },
+  "bound_auto": {
+    "message": "Ditautkan — kode akan disisipkan otomatis"
+  },
+  "select_qr": {
+    "message": "Pilih kode QR dengan mouse"
+  },
+  "whole_screen": {
+    "message": "seluruh layar ·"
+  },
+  "cancel_lc": {
+    "message": "batal"
+  },
+  "close": {
+    "message": "Tutup"
+  },
+  "again": {
+    "message": "Coba lagi"
+  },
+  "accounts_found_sp": {
+    "message": "Akun ditemukan: "
+  },
+  "found_2fa": {
+    "message": "Akun 2FA ditemukan"
+  },
+  "codes_in_popup": {
+    "message": ". Kode ada di jendela ekstensi"
+  },
+  "this_exists": {
+    "message": "Akun ini sudah ada"
+  },
+  "no_field": {
+    "message": "Kolom kode tidak ditemukan. Klik kolomnya lalu coba lagi"
+  },
+  "inserted": {
+    "message": "disisipkan"
+  },
+  "account_found": {
+    "message": "Akun ditemukan"
+  },
+  "added_sp": {
+    "message": "Ditambahkan: "
+  },
+  "these_exist": {
+    "message": "Akun-akun ini sudah ada"
+  },
+  "skipped": {
+    "message": "· dilewati:"
+  },
+  "codes_in_toolbar": {
+    "message": "Kode tersedia di jendela ekstensi pada toolbar browser."
+  },
+  "scan_more": {
+    "message": "Pindai lagi"
+  },
+  "close_tab": {
+    "message": "Tutup tab"
+  },
+  "camera_denied": {
+    "message": "Akses kamera ditolak. Izinkan di bilah alamat."
+  },
+  "no_camera": {
+    "message": "Kamera tidak ditemukan"
+  },
+  "camera_n": {
+    "message": "Kamera "
+  },
+  "show_qr_frame": {
+    "message": "Tunjukkan kode QR dari ponsel di dalam bingkai"
+  },
+  "hold_burst": {
+    "message": "Tahan… mengambil beruntun"
+  },
+  "analysing": {
+    "message": "Menganalisis bingkai paling tajam…"
+  },
+  "burst_failed": {
+    "message": "Tidak berhasil. Dekatkan ponsel, naikkan kecerahan, lalu coba lagi"
+  },
+  "no_qr_suffix": {
+    "message": ": kode QR tidak ditemukan"
+  },
+  "nothing_found": {
+    "message": "Tidak ditemukan"
+  },
+  "vault_locked": {
+    "message": "Brankas terkunci"
+  },
+  "wrong_current_password": {
+    "message": "Kata sandi saat ini salah"
+  },
+  "account_not_found": {
+    "message": "Akun tidak ditemukan"
+  },
+  "cant_scan_page": {
+    "message": "Browser tidak mengizinkan pemindaian halamannya sendiri (tab baru, setelan, toko ekstensi). Buka QR di situs biasa atau pilih cara lain:"
+  },
+  "cant_connect_page": {
+    "message": "Tidak dapat terhubung ke halaman"
+  },
+  "no_qr_region": {
+    "message": "Tidak ada kode QR di area yang dipilih"
+  },
+  "confirm_expired": {
+    "message": "Waktu konfirmasi habis, pindai lagi"
+  },
+  "wrong_password": {
+    "message": "Kata sandi salah"
+  },
+  "menu_fill": {
+    "message": "Sisipkan kode 2FA ke kolom ini"
+  },
+  "menu_bind": {
+    "message": "Tautkan kolom ini ke akun 2FA…"
+  },
+  "menu_scan": {
+    "message": "Pindai kode QR di halaman ini"
+  },
+  "empty_key": {
+    "message": "Kunci kosong"
+  },
+  "bad_key_char": {
+    "message": "Kunci berisi karakter tidak valid: "
+  },
+  "not_otpauth": {
+    "message": "Ini bukan tautan otpauth"
+  },
+  "qr_no_secret": {
+    "message": "QR tidak berisi kunci rahasia yang valid"
+  },
+  "export_corrupt": {
+    "message": "Data ekspor rusak"
+  },
+  "export_empty": {
+    "message": "Ekspor kosong"
+  },
+  "export_no_accounts": {
+    "message": "Ekspor tidak berisi akun"
+  },
+  "qr_not_2fa": {
+    "message": "Kode QR tidak berisi kunci 2FA"
+  },
+  "backup_encrypted": {
+    "message": "Cadangan terenkripsi — dekripsi di aplikasi asal ekspornya"
+  },
+  "file_no_accounts": {
+    "message": "Tidak ada akun di file"
+  },
+  "click_to_copy": {
+    "message": "Klik untuk menyalin"
+  },
+  "system_color": {
+    "message": "Sistem"
+  },
+  "no_sites_hint": {
+    "message": "Tidak ada. Situs akan tertaut saat pertama kali Anda menyisipkan kode lewat ekstensi."
+  },
+  "current_password": {
+    "message": "Kata sandi saat ini"
+  },
+  "new_password": {
+    "message": "Kata sandi baru"
+  },
+  "repeat_password": {
+    "message": "Ulangi kata sandi"
+  },
+  "bound_badge": {
+    "message": "tertaut"
+  },
+  "unbind_from": {
+    "message": "Lepas tautan dari $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "Cari akun"
+  },
+  "ext_name": {
+    "message": "AutoAuth — Autentikator 2FA"
+  },
+  "ext_desc": {
+    "message": "Kode 2FA (TOTP/HOTP) di browser: tambahkan dengan kunci atau QR (layar, kamera, gambar), isi kolom kode otomatis."
+  },
+  "cmd_open": {
+    "message": "Buka authenticator"
+  },
+  "cmd_fill": {
+    "message": "Sisipkan kode 2FA ke kolom di halaman"
+  },
+  "cmd_scan": {
+    "message": "Pindai kode QR dari layar"
+  },
+  "scan_title": {
+    "message": "Tambah akun — AutoAuth"
+  },
+  "file": {
+    "message": "File"
+  },
+  "mirror": {
+    "message": "Cermin"
+  },
+  "snapshot": {
+    "message": "Jepret"
+  },
+  "camera_tips": {
+    "message": "Pegang ponsel 15–25 cm, kecerahan maksimum, tanpa pantulan. Jika tangan gemetar, tekan “Jepret” (atau Spasi): diambil beruntun dan dipilih bingkai paling tajam."
+  },
+  "camera_tips2": {
+    "message": "Untuk “Transfer akun” Google Authenticator, pilih 3–5 akun per QR — kode yang lebih sederhana lebih mudah dibaca."
+  },
+  "drop_title": {
+    "message": "Letakkan gambar atau file"
+  },
+  "drop_sub": {
+    "message": "Tangkapan layar QR, ekspor Google Authenticator, cadangan .json / .txt"
+  },
+  "or_paste": {
+    "message": "atau tempel dari papan klip"
+  },
+  "language": {
+    "message": "Bahasa"
+  },
+  "key_exists_title": {
+    "message": "Kunci ini sudah ditambahkan"
+  },
+  "rename_q": {
+    "message": "Kunci cocok dengan akun yang ada, tetapi namanya berbeda. Perbarui nama?"
+  },
+  "keep_old": {
+    "message": "Biarkan"
+  },
+  "update_name": {
+    "message": "Perbarui nama"
+  },
+  "name_updated": {
+    "message": "Nama diperbarui"
+  },
+  "bind_after_login": {
+    "message": "Berhasil masuk. Tautkan kolom ini?"
+  },
+  "login_as": {
+    "message": "login: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  }
+}

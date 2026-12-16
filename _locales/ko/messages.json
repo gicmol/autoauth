@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "코드를 복사했습니다"
+  },
+  "back": {
+    "message": "뒤로"
+  },
+  "next_code": {
+    "message": "다음 코드"
+  },
+  "more": {
+    "message": "더보기"
+  },
+  "lock": {
+    "message": "잠금"
+  },
+  "empty_title": {
+    "message": "아직 계정이 없습니다"
+  },
+  "empty_text": {
+    "message": "사이트가 설정 중에 보여 주는 QR 코드나 설정 키로 2FA를 추가하세요."
+  },
+  "add_account": {
+    "message": "계정 추가"
+  },
+  "or_paste_qr": {
+    "message": "또는 QR 스크린샷 붙여넣기:"
+  },
+  "nothing_found_for": {
+    "message": "검색 결과 없음: “"
+  },
+  "app_name": {
+    "message": "AutoAuth"
+  },
+  "settings": {
+    "message": "설정"
+  },
+  "search": {
+    "message": "검색"
+  },
+  "add": {
+    "message": "추가"
+  },
+  "copy_code": {
+    "message": "코드 복사"
+  },
+  "show_secret": {
+    "message": "비밀 키 보기"
+  },
+  "sites_autofill": {
+    "message": "사이트 및 자동 입력"
+  },
+  "edit": {
+    "message": "편집"
+  },
+  "delete": {
+    "message": "삭제"
+  },
+  "delete_account_q": {
+    "message": "계정을 삭제할까요?"
+  },
+  "delete_warning": {
+    "message": "이 사이트의 2FA를 해제했거나 키를 백업했는지 확인하세요. 그렇지 않으면 접속할 수 없게 될 수 있습니다."
+  },
+  "cancel": {
+    "message": "취소"
+  },
+  "deleted": {
+    "message": "삭제됨"
+  },
+  "scan_screen": {
+    "message": "화면에서 QR 스캔"
+  },
+  "scan_screen_sub": {
+    "message": "페이지에서 QR 코드가 있는 영역을 선택하세요"
+  },
+  "camera": {
+    "message": "카메라"
+  },
+  "camera_sub": {
+    "message": "휴대폰의 QR 코드를 컴퓨터 카메라에 비추세요"
+  },
+  "image_or_backup": {
+    "message": "이미지 또는 백업"
+  },
+  "image_or_backup_sub": {
+    "message": "QR 스크린샷, Google Authenticator 내보내기, .json/.txt 파일"
+  },
+  "enter_setup_key": {
+    "message": "설정 키 입력"
+  },
+  "enter_setup_key_sub": {
+    "message": "사이트가 QR 아래에 보여 주는 키(“스캔할 수 없나요?”)"
+  },
+  "paste_tip": {
+    "message": "스크린샷이나 otpauth 링크를 바로 붙여넣을 수도 있습니다:"
+  },
+  "accounts_found": {
+    "message": "찾은 계정:"
+  },
+  "add_account_q": {
+    "message": "계정을 추가할까요?"
+  },
+  "added": {
+    "message": "추가됨:"
+  },
+  "skipped_dups": {
+    "message": ", 중복 건너뜀:"
+  },
+  "already_exist": {
+    "message": "이 계정들은 이미 있습니다"
+  },
+  "new_account": {
+    "message": "새 계정"
+  },
+  "service": {
+    "message": "서비스"
+  },
+  "service_ph": {
+    "message": "예: Google, GitHub"
+  },
+  "account": {
+    "message": "계정"
+  },
+  "account_ph": {
+    "message": "이메일 또는 사용자 이름"
+  },
+  "your_key": {
+    "message": "키"
+  },
+  "key_hint": {
+    "message": "사이트가 QR 대신 보여 주는 키입니다. 공백은 상관없습니다. otpauth:// 링크를 붙여넣을 수 있습니다."
+  },
+  "key_type": {
+    "message": "키 유형"
+  },
+  "time_based": {
+    "message": "시간 기반"
+  },
+  "counter_based": {
+    "message": "카운터 기반"
+  },
+  "advanced": {
+    "message": "고급"
+  },
+  "format": {
+    "message": "형식"
+  },
+  "standard": {
+    "message": "표준"
+  },
+  "key_encoding": {
+    "message": "키 인코딩"
+  },
+  "algorithm": {
+    "message": "알고리즘"
+  },
+  "digits": {
+    "message": "자릿수"
+  },
+  "period_s": {
+    "message": "주기(초)"
+  },
+  "counter": {
+    "message": "카운터"
+  },
+  "current_code": {
+    "message": "현재 코드"
+  },
+  "key_must_hex": {
+    "message": "키는 HEX(0-9, a-f)여야 합니다"
+  },
+  "key_must_b32": {
+    "message": "키에는 A–Z 문자와 2–7 숫자만 사용할 수 있습니다"
+  },
+  "account_added": {
+    "message": "계정을 추가했습니다"
+  },
+  "account_exists": {
+    "message": "이 계정은 이미 있습니다"
+  },
+  "autofill": {
+    "message": "자동 입력"
+  },
+  "autofill_code": {
+    "message": "코드 자동 입력"
+  },
+  "autofill_code_sub": {
+    "message": "연결된 사이트에서 OTP 입력란이 나타나는 즉시"
+  },
+  "linked_sites": {
+    "message": "연결된 사이트"
+  },
+  "linked_sites_hint": {
+    "message": "페이지의 입력란을 오른쪽 클릭 → “이 입력란을 2FA 계정에 연결”로 고정할 수 있습니다."
+  },
+  "save": {
+    "message": "저장"
+  },
+  "bad_address": {
+    "message": "잘못된 주소"
+  },
+  "saved": {
+    "message": "저장됨"
+  },
+  "secret_key": {
+    "message": "비밀 키"
+  },
+  "confirm_password": {
+    "message": "비밀번호 확인"
+  },
+  "to_show_key_for": {
+    "message": "다음 계정의 키를 보려면:"
+  },
+  "password": {
+    "message": "비밀번호"
+  },
+  "show": {
+    "message": "보기"
+  },
+  "scan_in_other_app": {
+    "message": "다른 앱에서 이 QR을 스캔하세요(Google Authenticator, 1Password, Authy…)"
+  },
+  "key_b32": {
+    "message": "키(Base32)"
+  },
+  "copy_key": {
+    "message": "키 복사"
+  },
+  "otpauth_link": {
+    "message": "otpauth 링크"
+  },
+  "copy_link": {
+    "message": "링크 복사"
+  },
+  "parameters": {
+    "message": "매개변수"
+  },
+  "digits_sep": {
+    "message": "자리 ·"
+  },
+  "counter_lc": {
+    "message": "카운터 "
+  },
+  "s_unit": {
+    "message": " 초"
+  },
+  "secret_warning": {
+    "message": "이 키를 가진 사람은 누구나 코드를 만들 수 있습니다. 메신저로 보내거나 암호화하지 않은 채 저장하지 마세요."
+  },
+  "key_copied": {
+    "message": "키를 복사했습니다"
+  },
+  "link_copied": {
+    "message": "링크를 복사했습니다"
+  },
+  "appearance": {
+    "message": "모양"
+  },
+  "theme": {
+    "message": "테마"
+  },
+  "system": {
+    "message": "시스템"
+  },
+  "light": {
+    "message": "라이트"
+  },
+  "dark": {
+    "message": "다크"
+  },
+  "accent_color": {
+    "message": "강조 색상"
+  },
+  "accent_system": {
+    "message": "시스템 — OS 설정을 따름"
+  },
+  "accent_unavailable": {
+    "message": "브라우저가 시스템 강조 색상을 제공하지 않습니다. 색상을 선택하세요"
+  },
+  "chip_setting": {
+    "message": "코드 입력란의 버튼"
+  },
+  "chip_setting_sub": {
+    "message": "감지된 OTP 입력란에 인증기 아이콘 표시"
+  },
+  "autofill_setting": {
+    "message": "자동으로 입력"
+  },
+  "autofill_setting_sub": {
+    "message": "계정에 연결된 사이트에서"
+  },
+  "autosubmit": {
+    "message": "입력 후 양식 제출"
+  },
+  "autosubmit_sub": {
+    "message": "자동 입력 후 Enter 키를 누릅니다"
+  },
+  "shortcuts": {
+    "message": "키보드 단축키"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — 코드 입력 · ⌥⇧Q — 화면 QR · ⌥⇧A — 열기"
+  },
+  "security": {
+    "message": "보안"
+  },
+  "change_password": {
+    "message": "비밀번호 변경"
+  },
+  "set_password": {
+    "message": "비밀번호로 보호"
+  },
+  "keys_encrypted": {
+    "message": "키가 암호화되어 있습니다(AES-256)"
+  },
+  "keys_unencrypted": {
+    "message": "권장: 현재 키가 암호화되지 않은 상태로 저장되어 있습니다"
+  },
+  "disable_encryption": {
+    "message": "암호화 끄기"
+  },
+  "sync_backup": {
+    "message": "동기화 및 백업"
+  },
+  "sync_google": {
+    "message": "Google 계정으로 동기화"
+  },
+  "sync_sub_enc": {
+    "message": "같은 프로필의 브라우저 간(암호화)"
+  },
+  "sync_sub_plain": {
+    "message": "같은 프로필의 브라우저 간. 먼저 비밀번호를 설정하세요!"
+  },
+  "export_json": {
+    "message": "파일로 내보내기(.json)"
+  },
+  "export_json_sub": {
+    "message": "이 확장 프로그램 및 authenticator.cc와 호환"
+  },
+  "export_txt": {
+    "message": "otpauth 링크 내보내기(.txt)"
+  },
+  "import": {
+    "message": "가져오기"
+  },
+  "import_sub": {
+    "message": ".json/.txt 파일, Google Authenticator 내보내기 QR"
+  },
+  "will_be_unencrypted": {
+    "message": "키가 암호화되지 않은 상태로 저장됩니다."
+  },
+  "password_warning": {
+    "message": "비밀번호는 복구할 수 없습니다. 잊어버리면 백업만이 도움이 됩니다."
+  },
+  "turn_off": {
+    "message": "끄기"
+  },
+  "passwords_mismatch": {
+    "message": "비밀번호가 일치하지 않습니다"
+  },
+  "encryption_off": {
+    "message": "암호화를 껐습니다"
+  },
+  "password_saved": {
+    "message": "비밀번호를 저장했습니다"
+  },
+  "locked": {
+    "message": "인증기가 잠겨 있습니다"
+  },
+  "unlock": {
+    "message": "잠금 해제"
+  },
+  "press_refresh": {
+    "message": "⟳를 눌러 코드를 받으세요"
+  },
+  "no_qr_in_image": {
+    "message": "이미지에서 QR 코드를 찾지 못했습니다"
+  },
+  "code": {
+    "message": "코드"
+  },
+  "inserted_auto": {
+    "message": "자동 입력됨"
+  },
+  "unbind": {
+    "message": "연결 해제"
+  },
+  "unbound_no_auto": {
+    "message": "연결 해제됨 — 이 사이트에서는 자동 입력하지 않습니다"
+  },
+  "insert_2fa": {
+    "message": "2FA 코드 입력"
+  },
+  "unlock_to_insert": {
+    "message": "코드를 입력하려면 확장 프로그램 잠금을 해제하세요."
+  },
+  "open": {
+    "message": "열기"
+  },
+  "no_accounts": {
+    "message": "계정 없음"
+  },
+  "add_in_popup": {
+    "message": "확장 프로그램 창에서 계정을 추가하세요."
+  },
+  "bind_field_to": {
+    "message": "입력란을 계정에 연결"
+  },
+  "insert_code": {
+    "message": "코드 입력"
+  },
+  "for_host": {
+    "message": "대상:"
+  },
+  "other_accounts": {
+    "message": "다른 계정"
+  },
+  "accounts": {
+    "message": "계정"
+  },
+  "unbound_from": {
+    "message": "연결 해제: "
+  },
+  "field_bound": {
+    "message": "입력란을 연결했습니다 — 이제 코드가 자동으로 입력됩니다"
+  },
+  "unbound": {
+    "message": "연결 해제됨"
+  },
+  "bind_q": {
+    "message": "이 입력란을 연결할까요?"
+  },
+  "on_host": {
+    "message": "사이트:"
+  },
+  "next_time_auto": {
+    "message": "다음부터 코드가 자동으로 입력됩니다."
+  },
+  "not_now": {
+    "message": "나중에"
+  },
+  "bind": {
+    "message": "연결"
+  },
+  "bound_auto": {
+    "message": "연결됨 — 코드가 자동으로 입력됩니다"
+  },
+  "select_qr": {
+    "message": "마우스로 QR 코드를 선택하세요"
+  },
+  "whole_screen": {
+    "message": "전체 화면 ·"
+  },
+  "cancel_lc": {
+    "message": "취소"
+  },
+  "close": {
+    "message": "닫기"
+  },
+  "again": {
+    "message": "다시 시도"
+  },
+  "accounts_found_sp": {
+    "message": "찾은 계정: "
+  },
+  "found_2fa": {
+    "message": "2FA 계정을 찾았습니다"
+  },
+  "codes_in_popup": {
+    "message": ". 코드는 확장 프로그램 창에 있습니다"
+  },
+  "this_exists": {
+    "message": "이 계정은 이미 있습니다"
+  },
+  "no_field": {
+    "message": "코드 입력란을 찾지 못했습니다. 입력란을 클릭한 뒤 다시 시도하세요"
+  },
+  "inserted": {
+    "message": "입력됨"
+  },
+  "account_found": {
+    "message": "계정을 찾았습니다"
+  },
+  "added_sp": {
+    "message": "추가됨: "
+  },
+  "these_exist": {
+    "message": "이 계정들은 이미 있습니다"
+  },
+  "skipped": {
+    "message": "· 건너뜀:"
+  },
+  "codes_in_toolbar": {
+    "message": "코드는 브라우저 도구 모음의 확장 프로그램 창에서 확인할 수 있습니다."
+  },
+  "scan_more": {
+    "message": "계속 스캔"
+  },
+  "close_tab": {
+    "message": "탭 닫기"
+  },
+  "camera_denied": {
+    "message": "카메라 접근이 거부되었습니다. 주소 표시줄에서 허용하세요."
+  },
+  "no_camera": {
+    "message": "카메라를 찾지 못했습니다"
+  },
+  "camera_n": {
+    "message": "카메라 "
+  },
+  "show_qr_frame": {
+    "message": "휴대폰의 QR 코드를 프레임 안에 비추세요"
+  },
+  "hold_burst": {
+    "message": "움직이지 마세요… 연속 촬영 중"
+  },
+  "analysing": {
+    "message": "가장 선명한 프레임을 분석하는 중…"
+  },
+  "burst_failed": {
+    "message": "실패했습니다. 휴대폰을 더 가까이 대고 밝기를 높인 뒤 다시 시도하세요"
+  },
+  "no_qr_suffix": {
+    "message": ": QR 코드를 찾지 못했습니다"
+  },
+  "nothing_found": {
+    "message": "결과 없음"
+  },
+  "vault_locked": {
+    "message": "보관함이 잠겨 있습니다"
+  },
+  "wrong_current_password": {
+    "message": "현재 비밀번호가 틀렸습니다"
+  },
+  "account_not_found": {
+    "message": "계정을 찾을 수 없습니다"
+  },
+  "cant_scan_page": {
+    "message": "브라우저 자체 페이지(새 탭, 설정, 확장 프로그램 스토어)는 스캔할 수 없습니다. 일반 사이트에서 QR을 열거나 다른 방법을 선택하세요:"
+  },
+  "cant_connect_page": {
+    "message": "페이지에 연결할 수 없습니다"
+  },
+  "no_qr_region": {
+    "message": "선택한 영역에서 QR 코드를 찾지 못했습니다"
+  },
+  "confirm_expired": {
+    "message": "확인 시간이 지났습니다. 다시 스캔하세요"
+  },
+  "wrong_password": {
+    "message": "비밀번호가 틀렸습니다"
+  },
+  "menu_fill": {
+    "message": "이 입력란에 2FA 코드 입력"
+  },
+  "menu_bind": {
+    "message": "이 입력란을 2FA 계정에 연결…"
+  },
+  "menu_scan": {
+    "message": "이 페이지의 QR 코드 스캔"
+  },
+  "empty_key": {
+    "message": "키가 비어 있습니다"
+  },
+  "bad_key_char": {
+    "message": "키에 잘못된 문자가 있습니다: "
+  },
+  "not_otpauth": {
+    "message": "otpauth 링크가 아닙니다"
+  },
+  "qr_no_secret": {
+    "message": "QR에 올바른 비밀 키가 없습니다"
+  },
+  "export_corrupt": {
+    "message": "내보내기 데이터가 손상되었습니다"
+  },
+  "export_empty": {
+    "message": "내보내기가 비어 있습니다"
+  },
+  "export_no_accounts": {
+    "message": "내보내기에 계정이 없습니다"
+  },
+  "qr_not_2fa": {
+    "message": "QR 코드에 2FA 키가 없습니다"
+  },
+  "backup_encrypted": {
+    "message": "백업이 암호화되어 있습니다. 내보낸 앱에서 복호화하세요"
+  },
+  "file_no_accounts": {
+    "message": "파일에서 계정을 찾지 못했습니다"
+  },
+  "click_to_copy": {
+    "message": "클릭하여 복사"
+  },
+  "system_color": {
+    "message": "시스템"
+  },
+  "no_sites_hint": {
+    "message": "없음. 확장 프로그램으로 처음 코드를 입력하면 사이트가 연결됩니다."
+  },
+  "current_password": {
+    "message": "현재 비밀번호"
+  },
+  "new_password": {
+    "message": "새 비밀번호"
+  },
+  "repeat_password": {
+    "message": "비밀번호 다시 입력"
+  },
+  "bound_badge": {
+    "message": "연결됨"
+  },
+  "unbind_from": {
+    "message": "$VALUE$ 연결 해제",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "계정 검색"
+  },
+  "ext_name": {
+    "message": "AutoAuth — 2FA 인증기"
+  },
+  "ext_desc": {
+    "message": "브라우저에서 2FA 코드(TOTP/HOTP): 키나 QR(화면, 카메라, 이미지)로 추가하고 코드 입력란을 자동 입력합니다."
+  },
+  "cmd_open": {
+    "message": "인증기 열기"
+  },
+  "cmd_fill": {
+    "message": "페이지 입력란에 2FA 코드 입력"
+  },
+  "cmd_scan": {
+    "message": "화면에서 QR 코드 스캔"
+  },
+  "scan_title": {
+    "message": "계정 추가 — AutoAuth"
+  },
+  "file": {
+    "message": "파일"
+  },
+  "mirror": {
+    "message": "좌우 반전"
+  },
+  "snapshot": {
+    "message": "촬영"
+  },
+  "camera_tips": {
+    "message": "휴대폰을 15–25cm 거리에 두고 밝기를 최대로, 반사가 없게 하세요. 손이 떨리면 “촬영”(또는 스페이스)을 누르세요. 연속 촬영 후 가장 선명한 프레임을 고릅니다."
+  },
+  "camera_tips2": {
+    "message": "Google Authenticator의 “계정 이전”에서는 QR 하나에 3–5개 계정을 선택하세요. 단순한 코드일수록 읽기 쉽습니다."
+  },
+  "drop_title": {
+    "message": "이미지나 파일을 놓으세요"
+  },
+  "drop_sub": {
+    "message": "QR 스크린샷, Google Authenticator 내보내기, .json / .txt 백업"
+  },
+  "or_paste": {
+    "message": "또는 클립보드에서 붙여넣기"
+  },
+  "language": {
+    "message": "언어"
+  },
+  "key_exists_title": {
+    "message": "이 키는 이미 추가되어 있습니다"
+  },
+  "rename_q": {
+    "message": "키가 기존 계정과 같지만 이름이 다릅니다. 이름을 업데이트할까요?"
+  },
+  "keep_old": {
+    "message": "그대로 두기"
+  },
+  "update_name": {
+    "message": "이름 업데이트"
+  },
+  "name_updated": {
+    "message": "이름을 업데이트했습니다"
+  },
+  "bind_after_login": {
+    "message": "로그인했습니다. 이 입력란을 연결할까요?"
+  },
+  "login_as": {
+    "message": "로그인: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  }
+}

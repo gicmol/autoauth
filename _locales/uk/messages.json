@@ -30,7 +30,7 @@
     "message": "Нічого не знайдено за «"
   },
   "app_name": {
-    "message": "Автентифікатор"
+    "message": "AutoAuth"
   },
   "settings": {
     "message": "Налаштування"
@@ -616,7 +616,7 @@
     "placeholders": {
       "value": {
         "content": "$1",
-        "example": "github.com"
+        "example": "example.com"
       }
     }
   },
@@ -624,7 +624,7 @@
     "message": "Пошук акаунта"
   },
   "ext_name": {
-    "message": "Автентифікатор 2FA"
+    "message": "AutoAuth — 2FA автентифікатор"
   },
   "ext_desc": {
     "message": "Коди 2FA (TOTP/HOTP) у браузері: додавання за ключем або QR (з екрана, камери, зображення), автозаповнення полів."
@@ -639,7 +639,7 @@
     "message": "Сканувати QR-код з екрана"
   },
   "scan_title": {
-    "message": "Додати акаунт — Автентифікатор"
+    "message": "Додати акаунт — AutoAuth"
   },
   "file": {
     "message": "Файл"
@@ -691,7 +691,7 @@
     "placeholders": {
       "value": {
         "content": "$1",
-        "example": "github.com"
+        "example": "example.com"
       }
     }
   }

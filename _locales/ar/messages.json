@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "تم نسخ الرمز"
+  },
+  "back": {
+    "message": "رجوع"
+  },
+  "next_code": {
+    "message": "الرمز التالي"
+  },
+  "more": {
+    "message": "المزيد"
+  },
+  "lock": {
+    "message": "قفل"
+  },
+  "empty_title": {
+    "message": "لا توجد حسابات بعد"
+  },
+  "empty_text": {
+    "message": "أضِف المصادقة الثنائية باستخدام رمز QR أو مفتاح الإعداد الذي يعرضه الموقع."
+  },
+  "add_account": {
+    "message": "إضافة حساب"
+  },
+  "or_paste_qr": {
+    "message": "أو الصق لقطة شاشة لرمز QR:"
+  },
+  "nothing_found_for": {
+    "message": "لا توجد نتائج لـ «"
+  },
+  "app_name": {
+    "message": "AutoAuth"
+  },
+  "settings": {
+    "message": "الإعدادات"
+  },
+  "search": {
+    "message": "بحث"
+  },
+  "add": {
+    "message": "إضافة"
+  },
+  "copy_code": {
+    "message": "نسخ الرمز"
+  },
+  "show_secret": {
+    "message": "إظهار المفتاح السري"
+  },
+  "sites_autofill": {
+    "message": "المواقع والملء التلقائي"
+  },
+  "edit": {
+    "message": "تعديل"
+  },
+  "delete": {
+    "message": "حذف"
+  },
+  "delete_account_q": {
+    "message": "حذف الحساب؟"
+  },
+  "delete_warning": {
+    "message": "تأكّد من إيقاف المصادقة الثنائية لهذا الموقع أو من وجود نسخة احتياطية من المفتاح، وإلا فقد تفقد الوصول."
+  },
+  "cancel": {
+    "message": "إلغاء"
+  },
+  "deleted": {
+    "message": "تم الحذف"
+  },
+  "scan_screen": {
+    "message": "مسح QR من الشاشة"
+  },
+  "scan_screen_sub": {
+    "message": "حدّد المنطقة التي فيها رمز QR على الصفحة"
+  },
+  "camera": {
+    "message": "الكاميرا"
+  },
+  "camera_sub": {
+    "message": "اعرض رمز QR من الهاتف أمام كاميرا الكمبيوتر"
+  },
+  "image_or_backup": {
+    "message": "صورة أو نسخة احتياطية"
+  },
+  "image_or_backup_sub": {
+    "message": "لقطة شاشة لـ QR، أو تصدير Google Authenticator، أو ملف ‎.json/.txt"
+  },
+  "enter_setup_key": {
+    "message": "إدخال مفتاح الإعداد"
+  },
+  "enter_setup_key_sub": {
+    "message": "المفتاح الذي يعرضه الموقع أسفل رمز QR («لا يمكنك المسح؟»)"
+  },
+  "paste_tip": {
+    "message": "يمكنك ببساطة لصق لقطة شاشة أو رابط otpauth:"
+  },
+  "accounts_found": {
+    "message": "الحسابات التي عُثر عليها:"
+  },
+  "add_account_q": {
+    "message": "إضافة الحساب؟"
+  },
+  "added": {
+    "message": "تمت الإضافة:"
+  },
+  "skipped_dups": {
+    "message": "، وتم تخطي المكرر:"
+  },
+  "already_exist": {
+    "message": "هذه الحسابات موجودة بالفعل"
+  },
+  "new_account": {
+    "message": "حساب جديد"
+  },
+  "service": {
+    "message": "الخدمة"
+  },
+  "service_ph": {
+    "message": "مثل Google أو GitHub"
+  },
+  "account": {
+    "message": "الحساب"
+  },
+  "account_ph": {
+    "message": "البريد الإلكتروني أو اسم المستخدم"
+  },
+  "your_key": {
+    "message": "مفتاحك"
+  },
+  "key_hint": {
+    "message": "المفتاح الذي يعرضه الموقع بدلًا من رمز QR. المسافات لا تهم. يمكنك لصق رابط otpauth://."
+  },
+  "key_type": {
+    "message": "نوع المفتاح"
+  },
+  "time_based": {
+    "message": "قائم على الوقت"
+  },
+  "counter_based": {
+    "message": "قائم على العدّاد"
+  },
+  "advanced": {
+    "message": "متقدم"
+  },
+  "format": {
+    "message": "التنسيق"
+  },
+  "standard": {
+    "message": "قياسي"
+  },
+  "key_encoding": {
+    "message": "ترميز المفتاح"
+  },
+  "algorithm": {
+    "message": "الخوارزمية"
+  },
+  "digits": {
+    "message": "عدد الأرقام"
+  },
+  "period_s": {
+    "message": "المدة، ث"
+  },
+  "counter": {
+    "message": "العدّاد"
+  },
+  "current_code": {
+    "message": "الرمز الحالي"
+  },
+  "key_must_hex": {
+    "message": "يجب أن يكون المفتاح بصيغة HEX ‏(0-9، a-f)"
+  },
+  "key_must_b32": {
+    "message": "يمكن أن يحتوي المفتاح على الحروف A–Z والأرقام 2–7 فقط"
+  },
+  "account_added": {
+    "message": "تمت إضافة الحساب"
+  },
+  "account_exists": {
+    "message": "هذا الحساب موجود بالفعل"
+  },
+  "autofill": {
+    "message": "الملء التلقائي"
+  },
+  "autofill_code": {
+    "message": "إدخال الرمز تلقائيًا"
+  },
+  "autofill_code_sub": {
+    "message": "في المواقع المرتبطة، بمجرد ظهور حقل الرمز"
+  },
+  "linked_sites": {
+    "message": "المواقع المرتبطة"
+  },
+  "linked_sites_hint": {
+    "message": "يمكنك تثبيت حقل في الصفحة بالنقر بزر الماوس الأيمن ← «ربط هذا الحقل بحساب مصادقة ثنائية»."
+  },
+  "save": {
+    "message": "حفظ"
+  },
+  "bad_address": {
+    "message": "عنوان غير صالح"
+  },
+  "saved": {
+    "message": "تم الحفظ"
+  },
+  "secret_key": {
+    "message": "المفتاح السري"
+  },
+  "confirm_password": {
+    "message": "أكّد كلمة المرور"
+  },
+  "to_show_key_for": {
+    "message": "لإظهار مفتاح"
+  },
+  "password": {
+    "message": "كلمة المرور"
+  },
+  "show": {
+    "message": "إظهار"
+  },
+  "scan_in_other_app": {
+    "message": "امسح رمز QR هذا في تطبيق آخر (Google Authenticator أو 1Password أو Authy…)"
+  },
+  "key_b32": {
+    "message": "المفتاح (Base32)"
+  },
+  "copy_key": {
+    "message": "نسخ المفتاح"
+  },
+  "otpauth_link": {
+    "message": "رابط otpauth"
+  },
+  "copy_link": {
+    "message": "نسخ الرابط"
+  },
+  "parameters": {
+    "message": "المعلمات"
+  },
+  "digits_sep": {
+    "message": "أرقام ·"
+  },
+  "counter_lc": {
+    "message": "العدّاد "
+  },
+  "s_unit": {
+    "message": " ث"
+  },
+  "secret_warning": {
+    "message": "أي شخص لديه هذا المفتاح يمكنه إنشاء رموزك. لا ترسله عبر تطبيقات المراسلة ولا تحفظه دون تشفير."
+  },
+  "key_copied": {
+    "message": "تم نسخ المفتاح"
+  },
+  "link_copied": {
+    "message": "تم نسخ الرابط"
+  },
+  "appearance": {
+    "message": "المظهر"
+  },
+  "theme": {
+    "message": "السمة"
+  },
+  "system": {
+    "message": "النظام"
+  },
+  "light": {
+    "message": "فاتح"
+  },
+  "dark": {
+    "message": "داكن"
+  },
+  "accent_color": {
+    "message": "لون التمييز"
+  },
+  "accent_system": {
+    "message": "النظام — يُؤخذ من إعدادات نظام التشغيل"
+  },
+  "accent_unavailable": {
+    "message": "المتصفح لا يوفّر لون التمييز للنظام — اختر لونًا"
+  },
+  "chip_setting": {
+    "message": "زر في حقول الرمز"
+  },
+  "chip_setting_sub": {
+    "message": "أيقونة المصادِق في حقول الرمز المكتشفة"
+  },
+  "autofill_setting": {
+    "message": "الإدخال تلقائيًا"
+  },
+  "autofill_setting_sub": {
+    "message": "في المواقع المرتبطة بحساب"
+  },
+  "autosubmit": {
+    "message": "إرسال النموذج بعد الإدخال"
+  },
+  "autosubmit_sub": {
+    "message": "يضغط Enter بعد الملء التلقائي"
+  },
+  "shortcuts": {
+    "message": "اختصارات لوحة المفاتيح"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — إدخال الرمز · ⌥⇧Q — QR من الشاشة · ⌥⇧A — فتح"
+  },
+  "security": {
+    "message": "الأمان"
+  },
+  "change_password": {
+    "message": "تغيير كلمة المرور"
+  },
+  "set_password": {
+    "message": "الحماية بكلمة مرور"
+  },
+  "keys_encrypted": {
+    "message": "المفاتيح مشفّرة (AES-256)"
+  },
+  "keys_unencrypted": {
+    "message": "يُنصح بالتشفير: المفاتيح محفوظة حاليًا دون تشفير"
+  },
+  "disable_encryption": {
+    "message": "إيقاف التشفير"
+  },
+  "sync_backup": {
+    "message": "المزامنة والنسخ الاحتياطي"
+  },
+  "sync_google": {
+    "message": "المزامنة عبر حساب Google"
+  },
+  "sync_sub_enc": {
+    "message": "بين المتصفحات التي تستخدم الملف الشخصي نفسه (مشفّرة)"
+  },
+  "sync_sub_plain": {
+    "message": "بين المتصفحات التي تستخدم الملف الشخصي نفسه. عيّن كلمة مرور أولًا!"
+  },
+  "export_json": {
+    "message": "تصدير إلى ملف (‎.json)"
+  },
+  "export_json_sub": {
+    "message": "متوافق مع هذه الإضافة ومع authenticator.cc"
+  },
+  "export_txt": {
+    "message": "تصدير روابط otpauth ‏(‎.txt)"
+  },
+  "import": {
+    "message": "استيراد"
+  },
+  "import_sub": {
+    "message": "ملف ‎.json/.txt، أو رمز QR لتصدير Google Authenticator"
+  },
+  "will_be_unencrypted": {
+    "message": "ستُحفظ المفاتيح دون تشفير."
+  },
+  "password_warning": {
+    "message": "لا يمكن استرداد كلمة المرور. إذا نسيتها فلن يساعدك إلا النسخ الاحتياطي."
+  },
+  "turn_off": {
+    "message": "إيقاف"
+  },
+  "passwords_mismatch": {
+    "message": "كلمتا المرور غير متطابقتين"
+  },
+  "encryption_off": {
+    "message": "تم إيقاف التشفير"
+  },
+  "password_saved": {
+    "message": "تم حفظ كلمة المرور"
+  },
+  "locked": {
+    "message": "المصادِق مقفل"
+  },
+  "unlock": {
+    "message": "فتح القفل"
+  },
+  "press_refresh": {
+    "message": "اضغط ⟳ للحصول على رمز"
+  },
+  "no_qr_in_image": {
+    "message": "لم يُعثر على رمز QR في الصورة"
+  },
+  "code": {
+    "message": "الرمز"
+  },
+  "inserted_auto": {
+    "message": "أُدخل تلقائيًا"
+  },
+  "unbind": {
+    "message": "إلغاء الربط"
+  },
+  "unbound_no_auto": {
+    "message": "تم إلغاء الربط — لا ملء تلقائي في هذا الموقع"
+  },
+  "insert_2fa": {
+    "message": "إدخال رمز المصادقة الثنائية"
+  },
+  "unlock_to_insert": {
+    "message": "افتح قفل الإضافة لإدخال رمز."
+  },
+  "open": {
+    "message": "فتح"
+  },
+  "no_accounts": {
+    "message": "لا توجد حسابات"
+  },
+  "add_in_popup": {
+    "message": "أضِف حسابًا من نافذة الإضافة."
+  },
+  "bind_field_to": {
+    "message": "ربط الحقل بحساب"
+  },
+  "insert_code": {
+    "message": "إدخال الرمز"
+  },
+  "for_host": {
+    "message": "لـ"
+  },
+  "other_accounts": {
+    "message": "حسابات أخرى"
+  },
+  "accounts": {
+    "message": "الحسابات"
+  },
+  "unbound_from": {
+    "message": "تم إلغاء الربط من "
+  },
+  "field_bound": {
+    "message": "تم ربط الحقل — سيُدخل الرمز تلقائيًا من الآن"
+  },
+  "unbound": {
+    "message": "تم إلغاء الربط"
+  },
+  "bind_q": {
+    "message": "ربط هذا الحقل؟"
+  },
+  "on_host": {
+    "message": "على"
+  },
+  "next_time_auto": {
+    "message": "في المرة القادمة سيُدخل الرمز تلقائيًا."
+  },
+  "not_now": {
+    "message": "ليس الآن"
+  },
+  "bind": {
+    "message": "ربط"
+  },
+  "bound_auto": {
+    "message": "تم الربط — سيُدخل الرمز تلقائيًا"
+  },
+  "select_qr": {
+    "message": "حدّد رمز QR بالماوس"
+  },
+  "whole_screen": {
+    "message": "الشاشة كاملة ·"
+  },
+  "cancel_lc": {
+    "message": "إلغاء"
+  },
+  "close": {
+    "message": "إغلاق"
+  },
+  "again": {
+    "message": "إعادة المحاولة"
+  },
+  "accounts_found_sp": {
+    "message": "الحسابات التي عُثر عليها: "
+  },
+  "found_2fa": {
+    "message": "عُثر على حساب مصادقة ثنائية"
+  },
+  "codes_in_popup": {
+    "message": ". الرموز موجودة في نافذة الإضافة"
+  },
+  "this_exists": {
+    "message": "هذا الحساب موجود بالفعل"
+  },
+  "no_field": {
+    "message": "لم يُعثر على حقل الرمز. انقر داخل الحقل وحاول مرة أخرى"
+  },
+  "inserted": {
+    "message": "أُدخل"
+  },
+  "account_found": {
+    "message": "عُثر على حساب"
+  },
+  "added_sp": {
+    "message": "تمت الإضافة: "
+  },
+  "these_exist": {
+    "message": "هذه الحسابات موجودة بالفعل"
+  },
+  "skipped": {
+    "message": "· تم التخطي:"
+  },
+  "codes_in_toolbar": {
+    "message": "الرموز متاحة في نافذة الإضافة على شريط أدوات المتصفح."
+  },
+  "scan_more": {
+    "message": "مسح المزيد"
+  },
+  "close_tab": {
+    "message": "إغلاق علامة التبويب"
+  },
+  "camera_denied": {
+    "message": "تم رفض الوصول إلى الكاميرا. اسمح به من شريط العنوان."
+  },
+  "no_camera": {
+    "message": "لم يُعثر على كاميرا"
+  },
+  "camera_n": {
+    "message": "الكاميرا "
+  },
+  "show_qr_frame": {
+    "message": "اعرض رمز QR من الهاتف داخل الإطار"
+  },
+  "hold_burst": {
+    "message": "ثبّت يدك… جارٍ التقاط سلسلة صور"
+  },
+  "analysing": {
+    "message": "جارٍ تحليل أوضح الإطارات…"
+  },
+  "burst_failed": {
+    "message": "لم ينجح ذلك. قرّب الهاتف وارفع السطوع ثم حاول مرة أخرى"
+  },
+  "no_qr_suffix": {
+    "message": ": لم يُعثر على رمز QR"
+  },
+  "nothing_found": {
+    "message": "لا توجد نتائج"
+  },
+  "vault_locked": {
+    "message": "الخزنة مقفلة"
+  },
+  "wrong_current_password": {
+    "message": "كلمة المرور الحالية غير صحيحة"
+  },
+  "account_not_found": {
+    "message": "الحساب غير موجود"
+  },
+  "cant_scan_page": {
+    "message": "لا يسمح المتصفح بمسح صفحاته الخاصة (علامة تبويب جديدة، الإعدادات، متجر الإضافات). افتح رمز QR في موقع عادي أو اختر طريقة أخرى:"
+  },
+  "cant_connect_page": {
+    "message": "تعذّر الاتصال بالصفحة"
+  },
+  "no_qr_region": {
+    "message": "لم يُعثر على رمز QR في المنطقة المحددة"
+  },
+  "confirm_expired": {
+    "message": "انتهت مهلة التأكيد، امسح مرة أخرى"
+  },
+  "wrong_password": {
+    "message": "كلمة مرور غير صحيحة"
+  },
+  "menu_fill": {
+    "message": "إدخال رمز المصادقة الثنائية في هذا الحقل"
+  },
+  "menu_bind": {
+    "message": "ربط هذا الحقل بحساب مصادقة ثنائية…"
+  },
+  "menu_scan": {
+    "message": "مسح رمز QR في هذه الصفحة"
+  },
+  "empty_key": {
+    "message": "المفتاح فارغ"
+  },
+  "bad_key_char": {
+    "message": "يحتوي المفتاح على حرف غير صالح: "
+  },
+  "not_otpauth": {
+    "message": "هذا ليس رابط otpauth"
+  },
+  "qr_no_secret": {
+    "message": "لا يحتوي رمز QR على مفتاح سري صالح"
+  },
+  "export_corrupt": {
+    "message": "بيانات التصدير تالفة"
+  },
+  "export_empty": {
+    "message": "التصدير فارغ"
+  },
+  "export_no_accounts": {
+    "message": "لا يحتوي التصدير على حسابات"
+  },
+  "qr_not_2fa": {
+    "message": "لا يحتوي رمز QR على مفتاح مصادقة ثنائية"
+  },
+  "backup_encrypted": {
+    "message": "النسخة الاحتياطية مشفّرة — فُكّ تشفيرها في التطبيق الذي صدّرتها منه"
+  },
+  "file_no_accounts": {
+    "message": "لم يُعثر على حسابات في الملف"
+  },
+  "click_to_copy": {
+    "message": "انقر للنسخ"
+  },
+  "system_color": {
+    "message": "النظام"
+  },
+  "no_sites_hint": {
+    "message": "لا يوجد. يُربط الموقع عند أول إدخال للرمز عبر الإضافة."
+  },
+  "current_password": {
+    "message": "كلمة المرور الحالية"
+  },
+  "new_password": {
+    "message": "كلمة مرور جديدة"
+  },
+  "repeat_password": {
+    "message": "أعد كتابة كلمة المرور"
+  },
+  "bound_badge": {
+    "message": "مرتبط"
+  },
+  "unbind_from": {
+    "message": "إلغاء الربط من $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "البحث عن حساب"
+  },
+  "ext_name": {
+    "message": "AutoAuth — مصادِق 2FA"
+  },
+  "ext_desc": {
+    "message": "رموز المصادقة الثنائية (TOTP/HOTP) في المتصفح: أضِفها بمفتاح أو QR (الشاشة، الكاميرا، صورة) واملأ حقول الرموز تلقائيًا."
+  },
+  "cmd_open": {
+    "message": "فتح المصادِق"
+  },
+  "cmd_fill": {
+    "message": "إدخال رمز المصادقة الثنائية في حقل الصفحة"
+  },
+  "cmd_scan": {
+    "message": "مسح رمز QR من الشاشة"
+  },
+  "scan_title": {
+    "message": "إضافة حساب — AutoAuth"
+  },
+  "file": {
+    "message": "ملف"
+  },
+  "mirror": {
+    "message": "عكس"
+  },
+  "snapshot": {
+    "message": "التقاط"
+  },
+  "camera_tips": {
+    "message": "أمسك الهاتف على بُعد 15–25 سم، مع أعلى سطوع ودون انعكاسات. إذا كانت يداك ترتجفان، فاضغط «التقاط» (أو المسافة): تُلتقط سلسلة صور ويُختار أوضح إطار."
+  },
+  "camera_tips2": {
+    "message": "عند «نقل الحسابات» في Google Authenticator، اختر 3–5 حسابات لكل رمز QR — فالرمز الأبسط أسهل قراءة."
+  },
+  "drop_title": {
+    "message": "أفلت صورة أو ملفًا هنا"
+  },
+  "drop_sub": {
+    "message": "لقطة شاشة لـ QR، أو تصدير Google Authenticator، أو نسخة ‎.json / .txt"
+  },
+  "or_paste": {
+    "message": "أو الصق من الحافظة"
+  },
+  "language": {
+    "message": "اللغة"
+  },
+  "key_exists_title": {
+    "message": "هذا المفتاح مضاف بالفعل"
+  },
+  "rename_q": {
+    "message": "المفتاح يطابق حسابًا موجودًا لكن الاسم مختلف. هل تريد تحديث الاسم؟"
+  },
+  "keep_old": {
+    "message": "الإبقاء كما هو"
+  },
+  "update_name": {
+    "message": "تحديث الاسم"
+  },
+  "name_updated": {
+    "message": "تم تحديث الاسم"
+  },
+  "bind_after_login": {
+    "message": "تم تسجيل الدخول. ربط هذا الحقل؟"
+  },
+  "login_as": {
+    "message": "تسجيل الدخول: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  }
+}

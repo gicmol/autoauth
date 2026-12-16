@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "Código copiado"
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "next_code": {
+    "message": "Próximo código"
+  },
+  "more": {
+    "message": "Mais"
+  },
+  "lock": {
+    "message": "Bloquear"
+  },
+  "empty_title": {
+    "message": "Nenhuma conta ainda"
+  },
+  "empty_text": {
+    "message": "Adicione a 2FA com o QR code ou a chave de configuração exibida pelo site."
+  },
+  "add_account": {
+    "message": "Adicionar conta"
+  },
+  "or_paste_qr": {
+    "message": "Ou cole um print do QR:"
+  },
+  "nothing_found_for": {
+    "message": "Nada encontrado para “"
+  },
+  "app_name": {
+    "message": "AutoAuth"
+  },
+  "settings": {
+    "message": "Configurações"
+  },
+  "search": {
+    "message": "Pesquisar"
+  },
+  "add": {
+    "message": "Adicionar"
+  },
+  "copy_code": {
+    "message": "Copiar código"
+  },
+  "show_secret": {
+    "message": "Mostrar chave secreta"
+  },
+  "sites_autofill": {
+    "message": "Sites e preenchimento"
+  },
+  "edit": {
+    "message": "Editar"
+  },
+  "delete": {
+    "message": "Excluir"
+  },
+  "delete_account_q": {
+    "message": "Excluir conta?"
+  },
+  "delete_warning": {
+    "message": "Verifique se a 2FA está desativada neste site ou se você tem um backup da chave — caso contrário, pode perder o acesso."
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "deleted": {
+    "message": "Excluída"
+  },
+  "scan_screen": {
+    "message": "Ler QR da tela"
+  },
+  "scan_screen_sub": {
+    "message": "Selecione a área com o QR code na página"
+  },
+  "camera": {
+    "message": "Câmera"
+  },
+  "camera_sub": {
+    "message": "Mostre o QR do celular para a câmera do computador"
+  },
+  "image_or_backup": {
+    "message": "Imagem ou backup"
+  },
+  "image_or_backup_sub": {
+    "message": "Print do QR, exportação do Google Authenticator, arquivo .json/.txt"
+  },
+  "enter_setup_key": {
+    "message": "Inserir chave de configuração"
+  },
+  "enter_setup_key_sub": {
+    "message": "A chave que o site mostra abaixo do QR (“Não consegue ler?”)"
+  },
+  "paste_tip": {
+    "message": "Você pode simplesmente colar um print ou um link otpauth:"
+  },
+  "accounts_found": {
+    "message": "Contas encontradas:"
+  },
+  "add_account_q": {
+    "message": "Adicionar conta?"
+  },
+  "added": {
+    "message": "Adicionadas:"
+  },
+  "skipped_dups": {
+    "message": ", duplicadas ignoradas:"
+  },
+  "already_exist": {
+    "message": "Essas contas já existem"
+  },
+  "new_account": {
+    "message": "Nova conta"
+  },
+  "service": {
+    "message": "Serviço"
+  },
+  "service_ph": {
+    "message": "ex.: Google, GitHub"
+  },
+  "account": {
+    "message": "Conta"
+  },
+  "account_ph": {
+    "message": "e-mail ou usuário"
+  },
+  "your_key": {
+    "message": "Sua chave"
+  },
+  "key_hint": {
+    "message": "A chave que o site mostra no lugar do QR. Espaços não importam. Você pode colar um link otpauth://."
+  },
+  "key_type": {
+    "message": "Tipo de chave"
+  },
+  "time_based": {
+    "message": "Baseada em tempo"
+  },
+  "counter_based": {
+    "message": "Baseada em contador"
+  },
+  "advanced": {
+    "message": "Avançado"
+  },
+  "format": {
+    "message": "Formato"
+  },
+  "standard": {
+    "message": "Padrão"
+  },
+  "key_encoding": {
+    "message": "Codificação da chave"
+  },
+  "algorithm": {
+    "message": "Algoritmo"
+  },
+  "digits": {
+    "message": "Dígitos"
+  },
+  "period_s": {
+    "message": "Período, s"
+  },
+  "counter": {
+    "message": "Contador"
+  },
+  "current_code": {
+    "message": "Código atual"
+  },
+  "key_must_hex": {
+    "message": "A chave deve estar em HEX (0-9, a-f)"
+  },
+  "key_must_b32": {
+    "message": "A chave só pode conter letras A–Z e dígitos 2–7"
+  },
+  "account_added": {
+    "message": "Conta adicionada"
+  },
+  "account_exists": {
+    "message": "Esta conta já existe"
+  },
+  "autofill": {
+    "message": "Preenchimento automático"
+  },
+  "autofill_code": {
+    "message": "Inserir o código automaticamente"
+  },
+  "autofill_code_sub": {
+    "message": "Em sites vinculados, assim que o campo OTP aparecer"
+  },
+  "linked_sites": {
+    "message": "Sites vinculados"
+  },
+  "linked_sites_hint": {
+    "message": "Você pode fixar um campo com clique direito → “Vincular este campo a uma conta 2FA”."
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "bad_address": {
+    "message": "Endereço inválido"
+  },
+  "saved": {
+    "message": "Salvo"
+  },
+  "secret_key": {
+    "message": "Chave secreta"
+  },
+  "confirm_password": {
+    "message": "Confirme sua senha"
+  },
+  "to_show_key_for": {
+    "message": "Para mostrar a chave de"
+  },
+  "password": {
+    "message": "Senha"
+  },
+  "show": {
+    "message": "Mostrar"
+  },
+  "scan_in_other_app": {
+    "message": "Leia este QR em outro app (Google Authenticator, 1Password, Authy…)"
+  },
+  "key_b32": {
+    "message": "Chave (Base32)"
+  },
+  "copy_key": {
+    "message": "Copiar chave"
+  },
+  "otpauth_link": {
+    "message": "Link otpauth"
+  },
+  "copy_link": {
+    "message": "Copiar link"
+  },
+  "parameters": {
+    "message": "Parâmetros"
+  },
+  "digits_sep": {
+    "message": "dígitos ·"
+  },
+  "counter_lc": {
+    "message": "contador "
+  },
+  "s_unit": {
+    "message": " s"
+  },
+  "secret_warning": {
+    "message": "Quem tiver esta chave pode gerar seus códigos. Não a envie por mensageiros nem a guarde sem criptografia."
+  },
+  "key_copied": {
+    "message": "Chave copiada"
+  },
+  "link_copied": {
+    "message": "Link copiado"
+  },
+  "appearance": {
+    "message": "Aparência"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sistema"
+  },
+  "light": {
+    "message": "Claro"
+  },
+  "dark": {
+    "message": "Escuro"
+  },
+  "accent_color": {
+    "message": "Cor de destaque"
+  },
+  "accent_system": {
+    "message": "Sistema — vem das configurações do SO"
+  },
+  "accent_unavailable": {
+    "message": "O navegador não informa a cor de destaque do sistema — escolha uma cor"
+  },
+  "chip_setting": {
+    "message": "Botão nos campos de código"
+  },
+  "chip_setting_sub": {
+    "message": "Ícone do autenticador nos campos OTP detectados"
+  },
+  "autofill_setting": {
+    "message": "Inserir automaticamente"
+  },
+  "autofill_setting_sub": {
+    "message": "Em sites vinculados a uma conta"
+  },
+  "autosubmit": {
+    "message": "Enviar o formulário após inserir"
+  },
+  "autosubmit_sub": {
+    "message": "Pressiona Enter após o preenchimento"
+  },
+  "shortcuts": {
+    "message": "Atalhos de teclado"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — inserir código · ⌥⇧Q — QR da tela · ⌥⇧A — abrir"
+  },
+  "security": {
+    "message": "Segurança"
+  },
+  "change_password": {
+    "message": "Alterar senha"
+  },
+  "set_password": {
+    "message": "Proteger com senha"
+  },
+  "keys_encrypted": {
+    "message": "As chaves estão criptografadas (AES-256)"
+  },
+  "keys_unencrypted": {
+    "message": "Recomendado: as chaves estão sendo salvas sem criptografia"
+  },
+  "disable_encryption": {
+    "message": "Desativar criptografia"
+  },
+  "sync_backup": {
+    "message": "Sincronização e backups"
+  },
+  "sync_google": {
+    "message": "Sincronizar pela conta Google"
+  },
+  "sync_sub_enc": {
+    "message": "Entre navegadores com o mesmo perfil (criptografado)"
+  },
+  "sync_sub_plain": {
+    "message": "Entre navegadores com o mesmo perfil. Defina uma senha primeiro!"
+  },
+  "export_json": {
+    "message": "Exportar para arquivo (.json)"
+  },
+  "export_json_sub": {
+    "message": "Compatível com esta extensão e com o authenticator.cc"
+  },
+  "export_txt": {
+    "message": "Exportar links otpauth (.txt)"
+  },
+  "import": {
+    "message": "Importar"
+  },
+  "import_sub": {
+    "message": "Arquivo .json/.txt, QR de exportação do Google Authenticator"
+  },
+  "will_be_unencrypted": {
+    "message": "As chaves serão salvas sem criptografia."
+  },
+  "password_warning": {
+    "message": "A senha não pode ser recuperada. Se esquecer, só um backup vai ajudar."
+  },
+  "turn_off": {
+    "message": "Desativar"
+  },
+  "passwords_mismatch": {
+    "message": "As senhas não coincidem"
+  },
+  "encryption_off": {
+    "message": "Criptografia desativada"
+  },
+  "password_saved": {
+    "message": "Senha salva"
+  },
+  "locked": {
+    "message": "O autenticador está bloqueado"
+  },
+  "unlock": {
+    "message": "Desbloquear"
+  },
+  "press_refresh": {
+    "message": "Toque em ⟳ para obter um código"
+  },
+  "no_qr_in_image": {
+    "message": "Nenhum QR code encontrado na imagem"
+  },
+  "code": {
+    "message": "Código"
+  },
+  "inserted_auto": {
+    "message": "inserido automaticamente"
+  },
+  "unbind": {
+    "message": "Desvincular"
+  },
+  "unbound_no_auto": {
+    "message": "Desvinculado — sem preenchimento automático neste site"
+  },
+  "insert_2fa": {
+    "message": "Inserir código 2FA"
+  },
+  "unlock_to_insert": {
+    "message": "Desbloqueie a extensão para inserir um código."
+  },
+  "open": {
+    "message": "Abrir"
+  },
+  "no_accounts": {
+    "message": "Nenhuma conta"
+  },
+  "add_in_popup": {
+    "message": "Adicione uma conta na janela da extensão."
+  },
+  "bind_field_to": {
+    "message": "Vincular campo à conta"
+  },
+  "insert_code": {
+    "message": "Inserir código"
+  },
+  "for_host": {
+    "message": "Para"
+  },
+  "other_accounts": {
+    "message": "Outras contas"
+  },
+  "accounts": {
+    "message": "Contas"
+  },
+  "unbound_from": {
+    "message": "Desvinculado de "
+  },
+  "field_bound": {
+    "message": "Campo vinculado — a partir de agora o código será inserido automaticamente"
+  },
+  "unbound": {
+    "message": "Desvinculado"
+  },
+  "bind_q": {
+    "message": "Vincular este campo?"
+  },
+  "on_host": {
+    "message": "em"
+  },
+  "next_time_auto": {
+    "message": "Na próxima vez o código será inserido automaticamente."
+  },
+  "not_now": {
+    "message": "Agora não"
+  },
+  "bind": {
+    "message": "Vincular"
+  },
+  "bound_auto": {
+    "message": "Vinculado — o código será inserido automaticamente"
+  },
+  "select_qr": {
+    "message": "Selecione o QR code com o mouse"
+  },
+  "whole_screen": {
+    "message": "tela inteira ·"
+  },
+  "cancel_lc": {
+    "message": "cancelar"
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "again": {
+    "message": "Tentar de novo"
+  },
+  "accounts_found_sp": {
+    "message": "Contas encontradas: "
+  },
+  "found_2fa": {
+    "message": "Conta 2FA encontrada"
+  },
+  "codes_in_popup": {
+    "message": ". Os códigos estão na janela da extensão"
+  },
+  "this_exists": {
+    "message": "Esta conta já existe"
+  },
+  "no_field": {
+    "message": "Campo de código não encontrado. Clique no campo e tente de novo"
+  },
+  "inserted": {
+    "message": "inserido"
+  },
+  "account_found": {
+    "message": "Conta encontrada"
+  },
+  "added_sp": {
+    "message": "Adicionadas: "
+  },
+  "these_exist": {
+    "message": "Essas contas já existem"
+  },
+  "skipped": {
+    "message": "· ignoradas:"
+  },
+  "codes_in_toolbar": {
+    "message": "Os códigos estão na janela da extensão, na barra do navegador."
+  },
+  "scan_more": {
+    "message": "Ler mais"
+  },
+  "close_tab": {
+    "message": "Fechar aba"
+  },
+  "camera_denied": {
+    "message": "Acesso à câmera negado. Permita na barra de endereço."
+  },
+  "no_camera": {
+    "message": "Nenhuma câmera encontrada"
+  },
+  "camera_n": {
+    "message": "Câmera "
+  },
+  "show_qr_frame": {
+    "message": "Mostre o QR code do celular dentro da moldura"
+  },
+  "hold_burst": {
+    "message": "Fique parado… capturando uma sequência"
+  },
+  "analysing": {
+    "message": "Analisando os quadros mais nítidos…"
+  },
+  "burst_failed": {
+    "message": "Não deu certo. Aproxime o celular, aumente o brilho e tente de novo"
+  },
+  "no_qr_suffix": {
+    "message": ": nenhum QR code encontrado"
+  },
+  "nothing_found": {
+    "message": "Nada encontrado"
+  },
+  "vault_locked": {
+    "message": "O cofre está bloqueado"
+  },
+  "wrong_current_password": {
+    "message": "Senha atual incorreta"
+  },
+  "account_not_found": {
+    "message": "Conta não encontrada"
+  },
+  "cant_scan_page": {
+    "message": "O navegador não permite ler as próprias páginas (nova aba, configurações, loja de extensões). Abra o QR em um site comum ou escolha outra forma:"
+  },
+  "cant_connect_page": {
+    "message": "Não foi possível conectar à página"
+  },
+  "no_qr_region": {
+    "message": "Nenhum QR code na área selecionada"
+  },
+  "confirm_expired": {
+    "message": "A confirmação expirou, leia novamente"
+  },
+  "wrong_password": {
+    "message": "Senha incorreta"
+  },
+  "menu_fill": {
+    "message": "Inserir código 2FA neste campo"
+  },
+  "menu_bind": {
+    "message": "Vincular este campo a uma conta 2FA…"
+  },
+  "menu_scan": {
+    "message": "Ler QR code nesta página"
+  },
+  "empty_key": {
+    "message": "Chave vazia"
+  },
+  "bad_key_char": {
+    "message": "A chave contém um caractere inválido: "
+  },
+  "not_otpauth": {
+    "message": "Não é um link otpauth"
+  },
+  "qr_no_secret": {
+    "message": "O QR não tem uma chave secreta válida"
+  },
+  "export_corrupt": {
+    "message": "Dados de exportação corrompidos"
+  },
+  "export_empty": {
+    "message": "Exportação vazia"
+  },
+  "export_no_accounts": {
+    "message": "A exportação não contém contas"
+  },
+  "qr_not_2fa": {
+    "message": "O QR code não contém uma chave 2FA"
+  },
+  "backup_encrypted": {
+    "message": "O backup está criptografado — descriptografe-o no app de onde foi exportado"
+  },
+  "file_no_accounts": {
+    "message": "Nenhuma conta encontrada no arquivo"
+  },
+  "click_to_copy": {
+    "message": "Clique para copiar"
+  },
+  "system_color": {
+    "message": "Sistema"
+  },
+  "no_sites_hint": {
+    "message": "Nenhum. O site é vinculado quando você insere um código pela extensão pela primeira vez."
+  },
+  "current_password": {
+    "message": "Senha atual"
+  },
+  "new_password": {
+    "message": "Nova senha"
+  },
+  "repeat_password": {
+    "message": "Repita a senha"
+  },
+  "bound_badge": {
+    "message": "vinculado"
+  },
+  "unbind_from": {
+    "message": "Desvincular de $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "Pesquisar conta"
+  },
+  "ext_name": {
+    "message": "AutoAuth — Autenticador 2FA"
+  },
+  "ext_desc": {
+    "message": "Códigos 2FA (TOTP/HOTP) no navegador: adicione por chave ou QR (tela, câmera, imagem) e preencha campos automaticamente."
+  },
+  "cmd_open": {
+    "message": "Abrir o autenticador"
+  },
+  "cmd_fill": {
+    "message": "Inserir código 2FA no campo da página"
+  },
+  "cmd_scan": {
+    "message": "Ler QR code da tela"
+  },
+  "scan_title": {
+    "message": "Adicionar conta — AutoAuth"
+  },
+  "file": {
+    "message": "Arquivo"
+  },
+  "mirror": {
+    "message": "Espelhar"
+  },
+  "snapshot": {
+    "message": "Foto"
+  },
+  "camera_tips": {
+    "message": "Segure o celular a 15–25 cm, brilho no máximo e sem reflexos. Se as mãos tremerem, toque em “Foto” (ou Espaço): uma sequência é capturada e o quadro mais nítido é escolhido."
+  },
+  "camera_tips2": {
+    "message": "Em “Transferir contas” do Google Authenticator, escolha 3–5 contas por QR — um código mais simples é mais fácil de ler."
+  },
+  "drop_title": {
+    "message": "Solte uma imagem ou um arquivo"
+  },
+  "drop_sub": {
+    "message": "Print do QR, exportação do Google Authenticator, backup .json / .txt"
+  },
+  "or_paste": {
+    "message": "ou cole da área de transferência"
+  },
+  "language": {
+    "message": "Idioma"
+  },
+  "key_exists_title": {
+    "message": "Esta chave já foi adicionada"
+  },
+  "rename_q": {
+    "message": "A chave corresponde a uma conta existente, mas o nome é diferente. Atualizar o nome?"
+  },
+  "keep_old": {
+    "message": "Manter como está"
+  },
+  "update_name": {
+    "message": "Atualizar nome"
+  },
+  "name_updated": {
+    "message": "Nome atualizado"
+  },
+  "bind_after_login": {
+    "message": "Login feito. Vincular este campo?"
+  },
+  "login_as": {
+    "message": "login: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  }
+}

@@ -1,3 +1,4 @@
+applyI18n();
 /* Popup UI */
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -174,7 +175,8 @@ function openMenu(btn, a) {
   const r = btn.getBoundingClientRect(), ar = app.getBoundingClientRect();
   const top = Math.min(r.bottom - ar.top + 4, ar.height - m.offsetHeight - 8);
   m.style.top = Math.max(8, top) + 'px';
-  m.style.right = (ar.right - r.right + 4) + 'px';
+  if (document.documentElement.dir === 'rtl') m.style.left = (r.left - ar.left + 4) + 'px';
+  else m.style.right = (ar.right - r.right + 4) + 'px';
   btn.setAttribute('aria-expanded', 'true');
   m.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;

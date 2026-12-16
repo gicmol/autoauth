@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "コードをコピーしました"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "next_code": {
+    "message": "次のコード"
+  },
+  "more": {
+    "message": "その他"
+  },
+  "lock": {
+    "message": "ロック"
+  },
+  "empty_title": {
+    "message": "アカウントがまだありません"
+  },
+  "empty_text": {
+    "message": "サイトが設定時に表示する QR コードまたはセットアップキーで 2FA を追加します。"
+  },
+  "add_account": {
+    "message": "アカウントを追加"
+  },
+  "or_paste_qr": {
+    "message": "または QR のスクリーンショットを貼り付け："
+  },
+  "nothing_found_for": {
+    "message": "見つかりません：「"
+  },
+  "app_name": {
+    "message": "AutoAuth"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "search": {
+    "message": "検索"
+  },
+  "add": {
+    "message": "追加"
+  },
+  "copy_code": {
+    "message": "コードをコピー"
+  },
+  "show_secret": {
+    "message": "秘密鍵を表示"
+  },
+  "sites_autofill": {
+    "message": "サイトと自動入力"
+  },
+  "edit": {
+    "message": "編集"
+  },
+  "delete": {
+    "message": "削除"
+  },
+  "delete_account_q": {
+    "message": "アカウントを削除しますか？"
+  },
+  "delete_warning": {
+    "message": "このサイトの 2FA を無効にしたか、鍵をバックアップしたことを確認してください。そうでないとログインできなくなる可能性があります。"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "deleted": {
+    "message": "削除しました"
+  },
+  "scan_screen": {
+    "message": "画面から QR をスキャン"
+  },
+  "scan_screen_sub": {
+    "message": "ページ上の QR コードの範囲を選択します"
+  },
+  "camera": {
+    "message": "カメラ"
+  },
+  "camera_sub": {
+    "message": "スマホの QR コードをパソコンのカメラに映します"
+  },
+  "image_or_backup": {
+    "message": "画像またはバックアップ"
+  },
+  "image_or_backup_sub": {
+    "message": "QR のスクリーンショット、Google 認証システムのエクスポート、.json/.txt ファイル"
+  },
+  "enter_setup_key": {
+    "message": "セットアップキーを入力"
+  },
+  "enter_setup_key_sub": {
+    "message": "QR の下に表示されるキー（「スキャンできない場合」）"
+  },
+  "paste_tip": {
+    "message": "スクリーンショットや otpauth リンクをそのまま貼り付けることもできます："
+  },
+  "accounts_found": {
+    "message": "見つかったアカウント："
+  },
+  "add_account_q": {
+    "message": "アカウントを追加しますか？"
+  },
+  "added": {
+    "message": "追加："
+  },
+  "skipped_dups": {
+    "message": "、重複をスキップ："
+  },
+  "already_exist": {
+    "message": "これらのアカウントは既に存在します"
+  },
+  "new_account": {
+    "message": "新しいアカウント"
+  },
+  "service": {
+    "message": "サービス"
+  },
+  "service_ph": {
+    "message": "例：Google、GitHub"
+  },
+  "account": {
+    "message": "アカウント"
+  },
+  "account_ph": {
+    "message": "メールアドレスまたはユーザー名"
+  },
+  "your_key": {
+    "message": "キー"
+  },
+  "key_hint": {
+    "message": "QR の代わりにサイトが表示するキーです。スペースは無視されます。otpauth:// リンクも貼り付けられます。"
+  },
+  "key_type": {
+    "message": "キーの種類"
+  },
+  "time_based": {
+    "message": "時間ベース"
+  },
+  "counter_based": {
+    "message": "カウンタベース"
+  },
+  "advanced": {
+    "message": "詳細設定"
+  },
+  "format": {
+    "message": "形式"
+  },
+  "standard": {
+    "message": "標準"
+  },
+  "key_encoding": {
+    "message": "キーのエンコード"
+  },
+  "algorithm": {
+    "message": "アルゴリズム"
+  },
+  "digits": {
+    "message": "桁数"
+  },
+  "period_s": {
+    "message": "間隔（秒）"
+  },
+  "counter": {
+    "message": "カウンタ"
+  },
+  "current_code": {
+    "message": "現在のコード"
+  },
+  "key_must_hex": {
+    "message": "キーは HEX（0-9、a-f）で入力してください"
+  },
+  "key_must_b32": {
+    "message": "キーに使えるのは A–Z の英字と 2–7 の数字だけです"
+  },
+  "account_added": {
+    "message": "アカウントを追加しました"
+  },
+  "account_exists": {
+    "message": "このアカウントは既に存在します"
+  },
+  "autofill": {
+    "message": "自動入力"
+  },
+  "autofill_code": {
+    "message": "コードを自動で入力"
+  },
+  "autofill_code_sub": {
+    "message": "リンク済みサイトで、OTP 欄が表示されたらすぐに"
+  },
+  "linked_sites": {
+    "message": "リンク済みサイト"
+  },
+  "linked_sites_hint": {
+    "message": "ページ上の入力欄は右クリック →「この欄を 2FA アカウントにリンク」で固定できます。"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "bad_address": {
+    "message": "無効なアドレスです"
+  },
+  "saved": {
+    "message": "保存しました"
+  },
+  "secret_key": {
+    "message": "秘密鍵"
+  },
+  "confirm_password": {
+    "message": "パスワードを確認"
+  },
+  "to_show_key_for": {
+    "message": "次のキーを表示するには："
+  },
+  "password": {
+    "message": "パスワード"
+  },
+  "show": {
+    "message": "表示"
+  },
+  "scan_in_other_app": {
+    "message": "この QR を他のアプリでスキャンします（Google 認証システム、1Password、Authy など）"
+  },
+  "key_b32": {
+    "message": "キー（Base32）"
+  },
+  "copy_key": {
+    "message": "キーをコピー"
+  },
+  "otpauth_link": {
+    "message": "otpauth リンク"
+  },
+  "copy_link": {
+    "message": "リンクをコピー"
+  },
+  "parameters": {
+    "message": "パラメータ"
+  },
+  "digits_sep": {
+    "message": "桁 ·"
+  },
+  "counter_lc": {
+    "message": "カウンタ "
+  },
+  "s_unit": {
+    "message": " 秒"
+  },
+  "secret_warning": {
+    "message": "このキーを持つ人は誰でもあなたのコードを生成できます。メッセージアプリで送ったり、暗号化せずに保存したりしないでください。"
+  },
+  "key_copied": {
+    "message": "キーをコピーしました"
+  },
+  "link_copied": {
+    "message": "リンクをコピーしました"
+  },
+  "appearance": {
+    "message": "外観"
+  },
+  "theme": {
+    "message": "テーマ"
+  },
+  "system": {
+    "message": "システム"
+  },
+  "light": {
+    "message": "ライト"
+  },
+  "dark": {
+    "message": "ダーク"
+  },
+  "accent_color": {
+    "message": "アクセントカラー"
+  },
+  "accent_system": {
+    "message": "システム — OS の設定に従う"
+  },
+  "accent_unavailable": {
+    "message": "ブラウザがシステムのアクセントカラーを提供していません。色を選んでください"
+  },
+  "chip_setting": {
+    "message": "コード欄のボタン"
+  },
+  "chip_setting_sub": {
+    "message": "検出した OTP 欄に認証システムのアイコンを表示"
+  },
+  "autofill_setting": {
+    "message": "自動で入力"
+  },
+  "autofill_setting_sub": {
+    "message": "アカウントにリンクしたサイトで"
+  },
+  "autosubmit": {
+    "message": "入力後にフォームを送信"
+  },
+  "autosubmit_sub": {
+    "message": "自動入力の後に Enter を押します"
+  },
+  "shortcuts": {
+    "message": "キーボードショートカット"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — コードを入力 · ⌥⇧Q — 画面から QR · ⌥⇧A — 開く"
+  },
+  "security": {
+    "message": "セキュリティ"
+  },
+  "change_password": {
+    "message": "パスワードを変更"
+  },
+  "set_password": {
+    "message": "パスワードで保護"
+  },
+  "keys_encrypted": {
+    "message": "キーは暗号化されています（AES-256）"
+  },
+  "keys_unencrypted": {
+    "message": "推奨：現在キーは暗号化されずに保存されています"
+  },
+  "disable_encryption": {
+    "message": "暗号化をオフ"
+  },
+  "sync_backup": {
+    "message": "同期とバックアップ"
+  },
+  "sync_google": {
+    "message": "Google アカウントで同期"
+  },
+  "sync_sub_enc": {
+    "message": "同じプロファイルのブラウザ間で（暗号化）"
+  },
+  "sync_sub_plain": {
+    "message": "同じプロファイルのブラウザ間で。先にパスワードを設定してください！"
+  },
+  "export_json": {
+    "message": "ファイルにエクスポート（.json）"
+  },
+  "export_json_sub": {
+    "message": "この拡張機能と authenticator.cc に対応"
+  },
+  "export_txt": {
+    "message": "otpauth リンクをエクスポート（.txt）"
+  },
+  "import": {
+    "message": "インポート"
+  },
+  "import_sub": {
+    "message": ".json/.txt ファイル、Google 認証システムのエクスポート QR"
+  },
+  "will_be_unencrypted": {
+    "message": "キーは暗号化されずに保存されます。"
+  },
+  "password_warning": {
+    "message": "パスワードは復元できません。忘れた場合はバックアップしか頼れません。"
+  },
+  "turn_off": {
+    "message": "オフにする"
+  },
+  "passwords_mismatch": {
+    "message": "パスワードが一致しません"
+  },
+  "encryption_off": {
+    "message": "暗号化をオフにしました"
+  },
+  "password_saved": {
+    "message": "パスワードを保存しました"
+  },
+  "locked": {
+    "message": "認証システムはロックされています"
+  },
+  "unlock": {
+    "message": "ロック解除"
+  },
+  "press_refresh": {
+    "message": "⟳ を押してコードを取得"
+  },
+  "no_qr_in_image": {
+    "message": "画像に QR コードが見つかりません"
+  },
+  "code": {
+    "message": "コード"
+  },
+  "inserted_auto": {
+    "message": "を自動入力しました"
+  },
+  "unbind": {
+    "message": "リンク解除"
+  },
+  "unbound_no_auto": {
+    "message": "リンクを解除しました — このサイトでは自動入力しません"
+  },
+  "insert_2fa": {
+    "message": "2FA コードを入力"
+  },
+  "unlock_to_insert": {
+    "message": "コードを入力するには拡張機能のロックを解除してください。"
+  },
+  "open": {
+    "message": "開く"
+  },
+  "no_accounts": {
+    "message": "アカウントがありません"
+  },
+  "add_in_popup": {
+    "message": "拡張機能のウィンドウでアカウントを追加してください。"
+  },
+  "bind_field_to": {
+    "message": "欄をアカウントにリンク"
+  },
+  "insert_code": {
+    "message": "コードを入力"
+  },
+  "for_host": {
+    "message": "対象："
+  },
+  "other_accounts": {
+    "message": "その他のアカウント"
+  },
+  "accounts": {
+    "message": "アカウント"
+  },
+  "unbound_from": {
+    "message": "リンク解除： "
+  },
+  "field_bound": {
+    "message": "欄をリンクしました — 今後はコードが自動で入力されます"
+  },
+  "unbound": {
+    "message": "リンクを解除しました"
+  },
+  "bind_q": {
+    "message": "この欄をリンクしますか？"
+  },
+  "on_host": {
+    "message": "サイト："
+  },
+  "next_time_auto": {
+    "message": "次回からコードが自動で入力されます。"
+  },
+  "not_now": {
+    "message": "後で"
+  },
+  "bind": {
+    "message": "リンク"
+  },
+  "bound_auto": {
+    "message": "リンクしました — コードは自動で入力されます"
+  },
+  "select_qr": {
+    "message": "マウスで QR コードを選択"
+  },
+  "whole_screen": {
+    "message": "画面全体 ·"
+  },
+  "cancel_lc": {
+    "message": "キャンセル"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "again": {
+    "message": "再試行"
+  },
+  "accounts_found_sp": {
+    "message": "見つかったアカウント： "
+  },
+  "found_2fa": {
+    "message": "2FA アカウントが見つかりました"
+  },
+  "codes_in_popup": {
+    "message": "。コードは拡張機能のウィンドウにあります"
+  },
+  "this_exists": {
+    "message": "このアカウントは既に存在します"
+  },
+  "no_field": {
+    "message": "コード欄が見つかりません。欄をクリックしてから再試行してください"
+  },
+  "inserted": {
+    "message": "を入力しました"
+  },
+  "account_found": {
+    "message": "アカウントが見つかりました"
+  },
+  "added_sp": {
+    "message": "追加： "
+  },
+  "these_exist": {
+    "message": "これらのアカウントは既に存在します"
+  },
+  "skipped": {
+    "message": "· スキップ："
+  },
+  "codes_in_toolbar": {
+    "message": "コードはブラウザのツールバーにある拡張機能のウィンドウで確認できます。"
+  },
+  "scan_more": {
+    "message": "続けてスキャン"
+  },
+  "close_tab": {
+    "message": "タブを閉じる"
+  },
+  "camera_denied": {
+    "message": "カメラへのアクセスが拒否されました。アドレスバーで許可してください。"
+  },
+  "no_camera": {
+    "message": "カメラが見つかりません"
+  },
+  "camera_n": {
+    "message": "カメラ "
+  },
+  "show_qr_frame": {
+    "message": "スマホの QR コードを枠の中に映してください"
+  },
+  "hold_burst": {
+    "message": "動かないで… 連写中"
+  },
+  "analysing": {
+    "message": "最も鮮明なフレームを解析中…"
+  },
+  "burst_failed": {
+    "message": "うまくいきませんでした。スマホを近づけ、明るさを上げてもう一度お試しください"
+  },
+  "no_qr_suffix": {
+    "message": "：QR コードが見つかりません"
+  },
+  "nothing_found": {
+    "message": "見つかりません"
+  },
+  "vault_locked": {
+    "message": "保管庫はロックされています"
+  },
+  "wrong_current_password": {
+    "message": "現在のパスワードが違います"
+  },
+  "account_not_found": {
+    "message": "アカウントが見つかりません"
+  },
+  "cant_scan_page": {
+    "message": "ブラウザ自身のページ（新しいタブ、設定、拡張機能ストア）はスキャンできません。通常のサイトで QR を開くか、別の方法を選んでください："
+  },
+  "cant_connect_page": {
+    "message": "ページに接続できませんでした"
+  },
+  "no_qr_region": {
+    "message": "選択した範囲に QR コードが見つかりません"
+  },
+  "confirm_expired": {
+    "message": "確認の有効期限が切れました。もう一度スキャンしてください"
+  },
+  "wrong_password": {
+    "message": "パスワードが違います"
+  },
+  "menu_fill": {
+    "message": "この欄に 2FA コードを入力"
+  },
+  "menu_bind": {
+    "message": "この欄を 2FA アカウントにリンク…"
+  },
+  "menu_scan": {
+    "message": "このページの QR コードをスキャン"
+  },
+  "empty_key": {
+    "message": "キーが空です"
+  },
+  "bad_key_char": {
+    "message": "キーに無効な文字が含まれています： "
+  },
+  "not_otpauth": {
+    "message": "otpauth リンクではありません"
+  },
+  "qr_no_secret": {
+    "message": "QR に有効な秘密鍵が含まれていません"
+  },
+  "export_corrupt": {
+    "message": "エクスポートデータが破損しています"
+  },
+  "export_empty": {
+    "message": "エクスポートが空です"
+  },
+  "export_no_accounts": {
+    "message": "エクスポートにアカウントが含まれていません"
+  },
+  "qr_not_2fa": {
+    "message": "QR コードに 2FA キーが含まれていません"
+  },
+  "backup_encrypted": {
+    "message": "バックアップは暗号化されています。エクスポート元のアプリで復号してください"
+  },
+  "file_no_accounts": {
+    "message": "ファイルにアカウントが見つかりません"
+  },
+  "click_to_copy": {
+    "message": "クリックしてコピー"
+  },
+  "system_color": {
+    "message": "システム"
+  },
+  "no_sites_hint": {
+    "message": "なし。拡張機能で初めてコードを入力したときにサイトがリンクされます。"
+  },
+  "current_password": {
+    "message": "現在のパスワード"
+  },
+  "new_password": {
+    "message": "新しいパスワード"
+  },
+  "repeat_password": {
+    "message": "パスワードを再入力"
+  },
+  "bound_badge": {
+    "message": "リンク済み"
+  },
+  "unbind_from": {
+    "message": "$VALUE$ とのリンクを解除",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "アカウントを検索"
+  },
+  "ext_name": {
+    "message": "AutoAuth — 2FA 認証"
+  },
+  "ext_desc": {
+    "message": "ブラウザで 2FA コード（TOTP/HOTP）：キーや QR（画面・カメラ・画像）で追加し、コード欄を自動入力。"
+  },
+  "cmd_open": {
+    "message": "認証システムを開く"
+  },
+  "cmd_fill": {
+    "message": "ページの入力欄に 2FA コードを入力"
+  },
+  "cmd_scan": {
+    "message": "画面から QR コードをスキャン"
+  },
+  "scan_title": {
+    "message": "アカウントを追加 — AutoAuth"
+  },
+  "file": {
+    "message": "ファイル"
+  },
+  "mirror": {
+    "message": "反転"
+  },
+  "snapshot": {
+    "message": "撮影"
+  },
+  "camera_tips": {
+    "message": "スマホを 15–25 cm 離し、明るさを最大にして反射を避けてください。手が震える場合は「撮影」（またはスペース）を押すと、連写して最も鮮明なフレームを選びます。"
+  },
+  "camera_tips2": {
+    "message": "Google 認証システムの「アカウントを移行」では、1 つの QR につき 3–5 件のアカウントを選んでください。シンプルなコードほど読み取りやすくなります。"
+  },
+  "drop_title": {
+    "message": "画像またはファイルをドロップ"
+  },
+  "drop_sub": {
+    "message": "QR のスクリーンショット、Google 認証システムのエクスポート、.json / .txt バックアップ"
+  },
+  "or_paste": {
+    "message": "またはクリップボードから貼り付け"
+  },
+  "language": {
+    "message": "言語"
+  },
+  "key_exists_title": {
+    "message": "このキーは既に追加されています"
+  },
+  "rename_q": {
+    "message": "キーは既存のアカウントと一致しますが、名前が異なります。名前を更新しますか？"
+  },
+  "keep_old": {
+    "message": "そのままにする"
+  },
+  "update_name": {
+    "message": "名前を更新"
+  },
+  "name_updated": {
+    "message": "名前を更新しました"
+  },
+  "bind_after_login": {
+    "message": "ログインしました。この欄をリンクしますか？"
+  },
+  "login_as": {
+    "message": "ログイン：$VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
-# Crowdin ↔ GitHub sync. Source language in the Crowdin project: Ukrainian.
+# Crowdin ↔ GitHub sync. Source language in the Crowdin project: English.
 preserve_hierarchy: true
 files:
-  - source: /_locales/uk/messages.json
+  - source: /_locales/en/messages.json
     # Chrome expects folder names like en, de, pt_BR, zh_CN
     translation: /_locales/%two_letters_code%/messages.json
     languages_mapping:

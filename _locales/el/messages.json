@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "Ο κωδικός αντιγράφηκε"
+  },
+  "back": {
+    "message": "Πίσω"
+  },
+  "next_code": {
+    "message": "Επόμενος κωδικός"
+  },
+  "more": {
+    "message": "Περισσότερα"
+  },
+  "lock": {
+    "message": "Κλείδωμα"
+  },
+  "empty_title": {
+    "message": "Δεν υπάρχουν λογαριασμοί ακόμα"
+  },
+  "empty_text": {
+    "message": "Προσθέστε 2FA με τον κωδικό QR ή το κλειδί ρύθμισης που εμφανίζει ο ιστότοπος."
+  },
+  "add_account": {
+    "message": "Προσθήκη λογαριασμού"
+  },
+  "or_paste_qr": {
+    "message": "Ή επικολλήστε ένα στιγμιότυπο του QR:"
+  },
+  "nothing_found_for": {
+    "message": "Δεν βρέθηκε τίποτα για «"
+  },
+  "app_name": {
+    "message": "AutoAuth"
+  },
+  "settings": {
+    "message": "Ρυθμίσεις"
+  },
+  "search": {
+    "message": "Αναζήτηση"
+  },
+  "add": {
+    "message": "Προσθήκη"
+  },
+  "copy_code": {
+    "message": "Αντιγραφή κωδικού"
+  },
+  "show_secret": {
+    "message": "Εμφάνιση μυστικού κλειδιού"
+  },
+  "sites_autofill": {
+    "message": "Ιστότοποι και αυτόματη συμπλήρωση"
+  },
+  "edit": {
+    "message": "Επεξεργασία"
+  },
+  "delete": {
+    "message": "Διαγραφή"
+  },
+  "delete_account_q": {
+    "message": "Διαγραφή λογαριασμού;"
+  },
+  "delete_warning": {
+    "message": "Βεβαιωθείτε ότι η 2FA είναι απενεργοποιημένη για αυτόν τον ιστότοπο ή ότι έχετε αντίγραφο του κλειδιού — αλλιώς μπορεί να χάσετε την πρόσβαση."
+  },
+  "cancel": {
+    "message": "Ακύρωση"
+  },
+  "deleted": {
+    "message": "Διαγράφηκε"
+  },
+  "scan_screen": {
+    "message": "Σάρωση QR από την οθόνη"
+  },
+  "scan_screen_sub": {
+    "message": "Επιλέξτε την περιοχή με τον κωδικό QR στη σελίδα"
+  },
+  "camera": {
+    "message": "Κάμερα"
+  },
+  "camera_sub": {
+    "message": "Δείξτε το QR από το τηλέφωνο στην κάμερα του υπολογιστή"
+  },
+  "image_or_backup": {
+    "message": "Εικόνα ή αντίγραφο ασφαλείας"
+  },
+  "image_or_backup_sub": {
+    "message": "Στιγμιότυπο QR, εξαγωγή Google Authenticator, αρχείο .json/.txt"
+  },
+  "enter_setup_key": {
+    "message": "Εισαγωγή κλειδιού ρύθμισης"
+  },
+  "enter_setup_key_sub": {
+    "message": "Το κλειδί που εμφανίζεται κάτω από το QR («Δεν μπορείτε να σαρώσετε;»)"
+  },
+  "paste_tip": {
+    "message": "Μπορείτε απλώς να επικολλήσετε ένα στιγμιότυπο ή έναν σύνδεσμο otpauth:"
+  },
+  "accounts_found": {
+    "message": "Βρέθηκαν λογαριασμοί:"
+  },
+  "add_account_q": {
+    "message": "Προσθήκη λογαριασμού;"
+  },
+  "added": {
+    "message": "Προστέθηκαν:"
+  },
+  "skipped_dups": {
+    "message": ", παραλείφθηκαν διπλότυπα:"
+  },
+  "already_exist": {
+    "message": "Αυτοί οι λογαριασμοί υπάρχουν ήδη"
+  },
+  "new_account": {
+    "message": "Νέος λογαριασμός"
+  },
+  "service": {
+    "message": "Υπηρεσία"
+  },
+  "service_ph": {
+    "message": "π.χ. Google, GitHub"
+  },
+  "account": {
+    "message": "Λογαριασμός"
+  },
+  "account_ph": {
+    "message": "email ή όνομα χρήστη"
+  },
+  "your_key": {
+    "message": "Το κλειδί σας"
+  },
+  "key_hint": {
+    "message": "Το κλειδί που δείχνει ο ιστότοπος αντί για το QR. Τα κενά δεν έχουν σημασία. Μπορείτε να επικολλήσετε σύνδεσμο otpauth://."
+  },
+  "key_type": {
+    "message": "Τύπος κλειδιού"
+  },
+  "time_based": {
+    "message": "Βάσει χρόνου"
+  },
+  "counter_based": {
+    "message": "Βάσει μετρητή"
+  },
+  "advanced": {
+    "message": "Για προχωρημένους"
+  },
+  "format": {
+    "message": "Μορφή"
+  },
+  "standard": {
+    "message": "Τυπική"
+  },
+  "key_encoding": {
+    "message": "Κωδικοποίηση κλειδιού"
+  },
+  "algorithm": {
+    "message": "Αλγόριθμος"
+  },
+  "digits": {
+    "message": "Ψηφία"
+  },
+  "period_s": {
+    "message": "Περίοδος, δ"
+  },
+  "counter": {
+    "message": "Μετρητής"
+  },
+  "current_code": {
+    "message": "Τρέχων κωδικός"
+  },
+  "key_must_hex": {
+    "message": "Το κλειδί πρέπει να είναι σε HEX (0-9, a-f)"
+  },
+  "key_must_b32": {
+    "message": "Το κλειδί μπορεί να περιέχει μόνο γράμματα A–Z και ψηφία 2–7"
+  },
+  "account_added": {
+    "message": "Ο λογαριασμός προστέθηκε"
+  },
+  "account_exists": {
+    "message": "Αυτός ο λογαριασμός υπάρχει ήδη"
+  },
+  "autofill": {
+    "message": "Αυτόματη συμπλήρωση"
+  },
+  "autofill_code": {
+    "message": "Αυτόματη εισαγωγή του κωδικού"
+  },
+  "autofill_code_sub": {
+    "message": "Σε συνδεδεμένους ιστότοπους, μόλις εμφανιστεί το πεδίο OTP"
+  },
+  "linked_sites": {
+    "message": "Συνδεδεμένοι ιστότοποι"
+  },
+  "linked_sites_hint": {
+    "message": "Μπορείτε να καρφιτσώσετε ένα πεδίο με δεξί κλικ → «Σύνδεση αυτού του πεδίου με λογαριασμό 2FA»."
+  },
+  "save": {
+    "message": "Αποθήκευση"
+  },
+  "bad_address": {
+    "message": "Μη έγκυρη διεύθυνση"
+  },
+  "saved": {
+    "message": "Αποθηκεύτηκε"
+  },
+  "secret_key": {
+    "message": "Μυστικό κλειδί"
+  },
+  "confirm_password": {
+    "message": "Επιβεβαιώστε τον κωδικό πρόσβασης"
+  },
+  "to_show_key_for": {
+    "message": "Για να εμφανιστεί το κλειδί του"
+  },
+  "password": {
+    "message": "Κωδικός πρόσβασης"
+  },
+  "show": {
+    "message": "Εμφάνιση"
+  },
+  "scan_in_other_app": {
+    "message": "Σαρώστε αυτό το QR σε άλλη εφαρμογή (Google Authenticator, 1Password, Authy…)"
+  },
+  "key_b32": {
+    "message": "Κλειδί (Base32)"
+  },
+  "copy_key": {
+    "message": "Αντιγραφή κλειδιού"
+  },
+  "otpauth_link": {
+    "message": "Σύνδεσμος otpauth"
+  },
+  "copy_link": {
+    "message": "Αντιγραφή συνδέσμου"
+  },
+  "parameters": {
+    "message": "Παράμετροι"
+  },
+  "digits_sep": {
+    "message": "ψηφία ·"
+  },
+  "counter_lc": {
+    "message": "μετρητής "
+  },
+  "s_unit": {
+    "message": " δ"
+  },
+  "secret_warning": {
+    "message": "Όποιος έχει αυτό το κλειδί μπορεί να δημιουργεί τους κωδικούς σας. Μην το στέλνετε σε εφαρμογές μηνυμάτων και μην το αποθηκεύετε χωρίς κρυπτογράφηση."
+  },
+  "key_copied": {
+    "message": "Το κλειδί αντιγράφηκε"
+  },
+  "link_copied": {
+    "message": "Ο σύνδεσμος αντιγράφηκε"
+  },
+  "appearance": {
+    "message": "Εμφάνιση"
+  },
+  "theme": {
+    "message": "Θέμα"
+  },
+  "system": {
+    "message": "Σύστημα"
+  },
+  "light": {
+    "message": "Φωτεινό"
+  },
+  "dark": {
+    "message": "Σκοτεινό"
+  },
+  "accent_color": {
+    "message": "Χρώμα έμφασης"
+  },
+  "accent_system": {
+    "message": "Σύστημα — από τις ρυθμίσεις του λειτουργικού"
+  },
+  "accent_unavailable": {
+    "message": "Ο browser δεν δίνει το χρώμα έμφασης του συστήματος — επιλέξτε χρώμα"
+  },
+  "chip_setting": {
+    "message": "Κουμπί στα πεδία κωδικού"
+  },
+  "chip_setting_sub": {
+    "message": "Εικονίδιο του authenticator στα πεδία OTP που εντοπίζονται"
+  },
+  "autofill_setting": {
+    "message": "Αυτόματη εισαγωγή"
+  },
+  "autofill_setting_sub": {
+    "message": "Σε ιστότοπους συνδεδεμένους με λογαριασμό"
+  },
+  "autosubmit": {
+    "message": "Υποβολή της φόρμας μετά την εισαγωγή"
+  },
+  "autosubmit_sub": {
+    "message": "Πατάει Enter μετά την αυτόματη συμπλήρωση"
+  },
+  "shortcuts": {
+    "message": "Συντομεύσεις πληκτρολογίου"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — εισαγωγή κωδικού · ⌥⇧Q — QR από οθόνη · ⌥⇧A — άνοιγμα"
+  },
+  "security": {
+    "message": "Ασφάλεια"
+  },
+  "change_password": {
+    "message": "Αλλαγή κωδικού πρόσβασης"
+  },
+  "set_password": {
+    "message": "Προστασία με κωδικό"
+  },
+  "keys_encrypted": {
+    "message": "Τα κλειδιά είναι κρυπτογραφημένα (AES-256)"
+  },
+  "keys_unencrypted": {
+    "message": "Συνιστάται: τα κλειδιά αποθηκεύονται τώρα χωρίς κρυπτογράφηση"
+  },
+  "disable_encryption": {
+    "message": "Απενεργοποίηση κρυπτογράφησης"
+  },
+  "sync_backup": {
+    "message": "Συγχρονισμός και αντίγραφα"
+  },
+  "sync_google": {
+    "message": "Συγχρονισμός μέσω λογαριασμού Google"
+  },
+  "sync_sub_enc": {
+    "message": "Μεταξύ browsers με το ίδιο προφίλ (κρυπτογραφημένα)"
+  },
+  "sync_sub_plain": {
+    "message": "Μεταξύ browsers με το ίδιο προφίλ. Ορίστε πρώτα κωδικό!"
+  },
+  "export_json": {
+    "message": "Εξαγωγή σε αρχείο (.json)"
+  },
+  "export_json_sub": {
+    "message": "Συμβατό με αυτή την επέκταση και το authenticator.cc"
+  },
+  "export_txt": {
+    "message": "Εξαγωγή συνδέσμων otpauth (.txt)"
+  },
+  "import": {
+    "message": "Εισαγωγή"
+  },
+  "import_sub": {
+    "message": "Αρχείο .json/.txt, QR εξαγωγής Google Authenticator"
+  },
+  "will_be_unencrypted": {
+    "message": "Τα κλειδιά θα αποθηκεύονται χωρίς κρυπτογράφηση."
+  },
+  "password_warning": {
+    "message": "Ο κωδικός δεν ανακτάται. Αν τον ξεχάσετε, μόνο ένα αντίγραφο ασφαλείας θα βοηθήσει."
+  },
+  "turn_off": {
+    "message": "Απενεργοποίηση"
+  },
+  "passwords_mismatch": {
+    "message": "Οι κωδικοί δεν ταιριάζουν"
+  },
+  "encryption_off": {
+    "message": "Η κρυπτογράφηση απενεργοποιήθηκε"
+  },
+  "password_saved": {
+    "message": "Ο κωδικός αποθηκεύτηκε"
+  },
+  "locked": {
+    "message": "Το authenticator είναι κλειδωμένο"
+  },
+  "unlock": {
+    "message": "Ξεκλείδωμα"
+  },
+  "press_refresh": {
+    "message": "Πατήστε ⟳ για κωδικό"
+  },
+  "no_qr_in_image": {
+    "message": "Δεν βρέθηκε κωδικός QR στην εικόνα"
+  },
+  "code": {
+    "message": "Κωδικός"
+  },
+  "inserted_auto": {
+    "message": "εισήχθη αυτόματα"
+  },
+  "unbind": {
+    "message": "Αποσύνδεση"
+  },
+  "unbound_no_auto": {
+    "message": "Αποσυνδέθηκε — χωρίς αυτόματη συμπλήρωση σε αυτόν τον ιστότοπο"
+  },
+  "insert_2fa": {
+    "message": "Εισαγωγή κωδικού 2FA"
+  },
+  "unlock_to_insert": {
+    "message": "Ξεκλειδώστε την επέκταση για να εισαγάγετε κωδικό."
+  },
+  "open": {
+    "message": "Άνοιγμα"
+  },
+  "no_accounts": {
+    "message": "Δεν υπάρχουν λογαριασμοί"
+  },
+  "add_in_popup": {
+    "message": "Προσθέστε λογαριασμό στο παράθυρο της επέκτασης."
+  },
+  "bind_field_to": {
+    "message": "Σύνδεση πεδίου με λογαριασμό"
+  },
+  "insert_code": {
+    "message": "Εισαγωγή κωδικού"
+  },
+  "for_host": {
+    "message": "Για"
+  },
+  "other_accounts": {
+    "message": "Άλλοι λογαριασμοί"
+  },
+  "accounts": {
+    "message": "Λογαριασμοί"
+  },
+  "unbound_from": {
+    "message": "Αποσυνδέθηκε από "
+  },
+  "field_bound": {
+    "message": "Το πεδίο συνδέθηκε — ο κωδικός θα εισάγεται αυτόματα"
+  },
+  "unbound": {
+    "message": "Αποσυνδέθηκε"
+  },
+  "bind_q": {
+    "message": "Σύνδεση αυτού του πεδίου;"
+  },
+  "on_host": {
+    "message": "στο"
+  },
+  "next_time_auto": {
+    "message": "Την επόμενη φορά ο κωδικός θα εισαχθεί αυτόματα."
+  },
+  "not_now": {
+    "message": "Όχι τώρα"
+  },
+  "bind": {
+    "message": "Σύνδεση"
+  },
+  "bound_auto": {
+    "message": "Συνδέθηκε — ο κωδικός θα εισάγεται αυτόματα"
+  },
+  "select_qr": {
+    "message": "Επιλέξτε τον κωδικό QR με το ποντίκι"
+  },
+  "whole_screen": {
+    "message": "όλη η οθόνη ·"
+  },
+  "cancel_lc": {
+    "message": "ακύρωση"
+  },
+  "close": {
+    "message": "Κλείσιμο"
+  },
+  "again": {
+    "message": "Δοκιμή ξανά"
+  },
+  "accounts_found_sp": {
+    "message": "Βρέθηκαν λογαριασμοί: "
+  },
+  "found_2fa": {
+    "message": "Βρέθηκε λογαριασμός 2FA"
+  },
+  "codes_in_popup": {
+    "message": ". Οι κωδικοί βρίσκονται στο παράθυρο της επέκτασης"
+  },
+  "this_exists": {
+    "message": "Αυτός ο λογαριασμός υπάρχει ήδη"
+  },
+  "no_field": {
+    "message": "Δεν βρέθηκε πεδίο κωδικού. Κάντε κλικ στο πεδίο και δοκιμάστε ξανά"
+  },
+  "inserted": {
+    "message": "εισήχθη"
+  },
+  "account_found": {
+    "message": "Βρέθηκε λογαριασμός"
+  },
+  "added_sp": {
+    "message": "Προστέθηκαν: "
+  },
+  "these_exist": {
+    "message": "Αυτοί οι λογαριασμοί υπάρχουν ήδη"
+  },
+  "skipped": {
+    "message": "· παραλείφθηκαν:"
+  },
+  "codes_in_toolbar": {
+    "message": "Οι κωδικοί βρίσκονται στο παράθυρο της επέκτασης στη γραμμή εργαλείων."
+  },
+  "scan_more": {
+    "message": "Σάρωση κι άλλων"
+  },
+  "close_tab": {
+    "message": "Κλείσιμο καρτέλας"
+  },
+  "camera_denied": {
+    "message": "Η πρόσβαση στην κάμερα απορρίφθηκε. Επιτρέψτε την στη γραμμή διευθύνσεων."
+  },
+  "no_camera": {
+    "message": "Δεν βρέθηκε κάμερα"
+  },
+  "camera_n": {
+    "message": "Κάμερα "
+  },
+  "show_qr_frame": {
+    "message": "Δείξτε τον κωδικό QR από το τηλέφωνο μέσα στο πλαίσιο"
+  },
+  "hold_burst": {
+    "message": "Μείνετε ακίνητοι… λήψη ριπής"
+  },
+  "analysing": {
+    "message": "Ανάλυση των πιο καθαρών καρέ…"
+  },
+  "burst_failed": {
+    "message": "Δεν πέτυχε. Φέρτε πιο κοντά το τηλέφωνο, αυξήστε τη φωτεινότητα και δοκιμάστε ξανά"
+  },
+  "no_qr_suffix": {
+    "message": ": δεν βρέθηκε κωδικός QR"
+  },
+  "nothing_found": {
+    "message": "Δεν βρέθηκε τίποτα"
+  },
+  "vault_locked": {
+    "message": "Το θησαυροφυλάκιο είναι κλειδωμένο"
+  },
+  "wrong_current_password": {
+    "message": "Λάθος τρέχων κωδικός"
+  },
+  "account_not_found": {
+    "message": "Ο λογαριασμός δεν βρέθηκε"
+  },
+  "cant_scan_page": {
+    "message": "Ο browser δεν επιτρέπει σάρωση των δικών του σελίδων (νέα καρτέλα, ρυθμίσεις, κατάστημα επεκτάσεων). Ανοίξτε το QR σε κανονικό ιστότοπο ή επιλέξτε άλλον τρόπο:"
+  },
+  "cant_connect_page": {
+    "message": "Δεν ήταν δυνατή η σύνδεση με τη σελίδα"
+  },
+  "no_qr_region": {
+    "message": "Δεν βρέθηκε κωδικός QR στην επιλεγμένη περιοχή"
+  },
+  "confirm_expired": {
+    "message": "Η επιβεβαίωση έληξε, σαρώστε ξανά"
+  },
+  "wrong_password": {
+    "message": "Λάθος κωδικός"
+  },
+  "menu_fill": {
+    "message": "Εισαγωγή κωδικού 2FA σε αυτό το πεδίο"
+  },
+  "menu_bind": {
+    "message": "Σύνδεση αυτού του πεδίου με λογαριασμό 2FA…"
+  },
+  "menu_scan": {
+    "message": "Σάρωση κωδικού QR σε αυτή τη σελίδα"
+  },
+  "empty_key": {
+    "message": "Κενό κλειδί"
+  },
+  "bad_key_char": {
+    "message": "Το κλειδί περιέχει μη έγκυρο χαρακτήρα: "
+  },
+  "not_otpauth": {
+    "message": "Δεν είναι σύνδεσμος otpauth"
+  },
+  "qr_no_secret": {
+    "message": "Το QR δεν περιέχει έγκυρο μυστικό κλειδί"
+  },
+  "export_corrupt": {
+    "message": "Κατεστραμμένα δεδομένα εξαγωγής"
+  },
+  "export_empty": {
+    "message": "Κενή εξαγωγή"
+  },
+  "export_no_accounts": {
+    "message": "Η εξαγωγή δεν περιέχει λογαριασμούς"
+  },
+  "qr_not_2fa": {
+    "message": "Ο κωδικός QR δεν περιέχει κλειδί 2FA"
+  },
+  "backup_encrypted": {
+    "message": "Το αντίγραφο είναι κρυπτογραφημένο — αποκρυπτογραφήστε το στην εφαρμογή από την οποία εξήχθη"
+  },
+  "file_no_accounts": {
+    "message": "Δεν βρέθηκαν λογαριασμοί στο αρχείο"
+  },
+  "click_to_copy": {
+    "message": "Κάντε κλικ για αντιγραφή"
+  },
+  "system_color": {
+    "message": "Σύστημα"
+  },
+  "no_sites_hint": {
+    "message": "Κανένας. Ο ιστότοπος συνδέεται την πρώτη φορά που εισάγετε κωδικό μέσω της επέκτασης."
+  },
+  "current_password": {
+    "message": "Τρέχων κωδικός"
+  },
+  "new_password": {
+    "message": "Νέος κωδικός"
+  },
+  "repeat_password": {
+    "message": "Επανάληψη κωδικού"
+  },
+  "bound_badge": {
+    "message": "συνδεδεμένο"
+  },
+  "unbind_from": {
+    "message": "Αποσύνδεση από $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "Αναζήτηση λογαριασμού"
+  },
+  "ext_name": {
+    "message": "AutoAuth — Εφαρμογή ελέγχου 2FA"
+  },
+  "ext_desc": {
+    "message": "Κωδικοί 2FA (TOTP/HOTP) στον browser: προσθήκη με κλειδί ή QR (οθόνη, κάμερα, εικόνα), αυτόματη συμπλήρωση πεδίων."
+  },
+  "cmd_open": {
+    "message": "Άνοιγμα authenticator"
+  },
+  "cmd_fill": {
+    "message": "Εισαγωγή κωδικού 2FA στο πεδίο της σελίδας"
+  },
+  "cmd_scan": {
+    "message": "Σάρωση κωδικού QR από την οθόνη"
+  },
+  "scan_title": {
+    "message": "Προσθήκη λογαριασμού — AutoAuth"
+  },
+  "file": {
+    "message": "Αρχείο"
+  },
+  "mirror": {
+    "message": "Καθρέφτης"
+  },
+  "snapshot": {
+    "message": "Λήψη"
+  },
+  "camera_tips": {
+    "message": "Κρατήστε το τηλέφωνο στα 15–25 εκ., φωτεινότητα στο μέγιστο, χωρίς αντανακλάσεις. Αν τρέμουν τα χέρια, πατήστε «Λήψη» (ή Space): γίνεται ριπή και επιλέγεται το πιο καθαρό καρέ."
+  },
+  "camera_tips2": {
+    "message": "Για «Μεταφορά λογαριασμών» του Google Authenticator, επιλέξτε 3–5 λογαριασμούς ανά QR — ένας απλούστερος κωδικός διαβάζεται ευκολότερα."
+  },
+  "drop_title": {
+    "message": "Αφήστε εδώ μια εικόνα ή ένα αρχείο"
+  },
+  "drop_sub": {
+    "message": "Στιγμιότυπο QR, εξαγωγή Google Authenticator, αντίγραφο .json / .txt"
+  },
+  "or_paste": {
+    "message": "ή επικολλήστε από το πρόχειρο"
+  },
+  "language": {
+    "message": "Γλώσσα"
+  },
+  "key_exists_title": {
+    "message": "Αυτό το κλειδί έχει ήδη προστεθεί"
+  },
+  "rename_q": {
+    "message": "Το κλειδί ταιριάζει με υπάρχοντα λογαριασμό, αλλά το όνομα διαφέρει. Ενημέρωση ονόματος;"
+  },
+  "keep_old": {
+    "message": "Να μείνει ως έχει"
+  },
+  "update_name": {
+    "message": "Ενημέρωση ονόματος"
+  },
+  "name_updated": {
+    "message": "Το όνομα ενημερώθηκε"
+  },
+  "bind_after_login": {
+    "message": "Συνδεθήκατε. Σύνδεση αυτού του πεδίου;"
+  },
+  "login_as": {
+    "message": "σύνδεση: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  }
+}

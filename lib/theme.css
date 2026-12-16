@@ -58,6 +58,7 @@ html, body { margin: 0; background: var(--surface); color: var(--on-surface); fo
 button, input, select { font: inherit; color: inherit; }
 ::selection { background: var(--primary-container); }
 :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+.input:focus-visible, input:focus-visible, select:focus-visible { outline: none; }
 
 .icon { width: 20px; height: 20px; fill: currentColor; flex: none; display: block; }
 .icon-btn { width: 36px; height: 36px; border-radius: 50%; border: 0; background: transparent; display: grid; place-items: center; cursor: pointer; color: var(--on-surface-variant); position: relative; transition: background .2s var(--ease), color .2s; }

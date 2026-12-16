@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "验证码已复制"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "next_code": {
+    "message": "下一个验证码"
+  },
+  "more": {
+    "message": "更多"
+  },
+  "lock": {
+    "message": "锁定"
+  },
+  "empty_title": {
+    "message": "还没有账户"
+  },
+  "empty_text": {
+    "message": "使用网站在设置时显示的二维码或设置密钥添加两步验证。"
+  },
+  "add_account": {
+    "message": "添加账户"
+  },
+  "or_paste_qr": {
+    "message": "或粘贴二维码截图："
+  },
+  "nothing_found_for": {
+    "message": "未找到“"
+  },
+  "app_name": {
+    "message": "AutoAuth"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "search": {
+    "message": "搜索"
+  },
+  "add": {
+    "message": "添加"
+  },
+  "copy_code": {
+    "message": "复制验证码"
+  },
+  "show_secret": {
+    "message": "显示密钥"
+  },
+  "sites_autofill": {
+    "message": "网站与自动填充"
+  },
+  "edit": {
+    "message": "编辑"
+  },
+  "delete": {
+    "message": "删除"
+  },
+  "delete_account_q": {
+    "message": "删除账户？"
+  },
+  "delete_warning": {
+    "message": "请确认已关闭该网站的两步验证，或已备份密钥，否则可能无法再登录。"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "deleted": {
+    "message": "已删除"
+  },
+  "scan_screen": {
+    "message": "从屏幕扫描二维码"
+  },
+  "scan_screen_sub": {
+    "message": "在页面上框选二维码所在区域"
+  },
+  "camera": {
+    "message": "摄像头"
+  },
+  "camera_sub": {
+    "message": "将手机上的二维码对准电脑摄像头"
+  },
+  "image_or_backup": {
+    "message": "图片或备份"
+  },
+  "image_or_backup_sub": {
+    "message": "二维码截图、Google 身份验证器导出、.json/.txt 文件"
+  },
+  "enter_setup_key": {
+    "message": "输入设置密钥"
+  },
+  "enter_setup_key_sub": {
+    "message": "网站在二维码下方显示的密钥（“无法扫描？”）"
+  },
+  "paste_tip": {
+    "message": "也可以直接粘贴截图或 otpauth 链接："
+  },
+  "accounts_found": {
+    "message": "找到账户："
+  },
+  "add_account_q": {
+    "message": "添加账户？"
+  },
+  "added": {
+    "message": "已添加："
+  },
+  "skipped_dups": {
+    "message": "，跳过重复："
+  },
+  "already_exist": {
+    "message": "这些账户已存在"
+  },
+  "new_account": {
+    "message": "新账户"
+  },
+  "service": {
+    "message": "服务"
+  },
+  "service_ph": {
+    "message": "例如 Google、GitHub"
+  },
+  "account": {
+    "message": "账户"
+  },
+  "account_ph": {
+    "message": "邮箱或用户名"
+  },
+  "your_key": {
+    "message": "您的密钥"
+  },
+  "key_hint": {
+    "message": "网站用来代替二维码显示的密钥。空格无关紧要，也可以粘贴 otpauth:// 链接。"
+  },
+  "key_type": {
+    "message": "密钥类型"
+  },
+  "time_based": {
+    "message": "基于时间"
+  },
+  "counter_based": {
+    "message": "基于计数器"
+  },
+  "advanced": {
+    "message": "高级"
+  },
+  "format": {
+    "message": "格式"
+  },
+  "standard": {
+    "message": "标准"
+  },
+  "key_encoding": {
+    "message": "密钥编码"
+  },
+  "algorithm": {
+    "message": "算法"
+  },
+  "digits": {
+    "message": "位数"
+  },
+  "period_s": {
+    "message": "周期（秒）"
+  },
+  "counter": {
+    "message": "计数器"
+  },
+  "current_code": {
+    "message": "当前验证码"
+  },
+  "key_must_hex": {
+    "message": "密钥必须是十六进制（0-9、a-f）"
+  },
+  "key_must_b32": {
+    "message": "密钥只能包含字母 A–Z 和数字 2–7"
+  },
+  "account_added": {
+    "message": "账户已添加"
+  },
+  "account_exists": {
+    "message": "该账户已存在"
+  },
+  "autofill": {
+    "message": "自动填充"
+  },
+  "autofill_code": {
+    "message": "自动填入验证码"
+  },
+  "autofill_code_sub": {
+    "message": "在已关联网站上，验证码输入框一出现就填入"
+  },
+  "linked_sites": {
+    "message": "已关联网站"
+  },
+  "linked_sites_hint": {
+    "message": "可以右键点击页面上的输入框 →“将此输入框关联到两步验证账户”来固定。"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "bad_address": {
+    "message": "地址无效"
+  },
+  "saved": {
+    "message": "已保存"
+  },
+  "secret_key": {
+    "message": "密钥"
+  },
+  "confirm_password": {
+    "message": "确认密码"
+  },
+  "to_show_key_for": {
+    "message": "显示以下账户的密钥："
+  },
+  "password": {
+    "message": "密码"
+  },
+  "show": {
+    "message": "显示"
+  },
+  "scan_in_other_app": {
+    "message": "在其他应用中扫描此二维码（Google 身份验证器、1Password、Authy…）"
+  },
+  "key_b32": {
+    "message": "密钥（Base32）"
+  },
+  "copy_key": {
+    "message": "复制密钥"
+  },
+  "otpauth_link": {
+    "message": "otpauth 链接"
+  },
+  "copy_link": {
+    "message": "复制链接"
+  },
+  "parameters": {
+    "message": "参数"
+  },
+  "digits_sep": {
+    "message": "位 ·"
+  },
+  "counter_lc": {
+    "message": "计数器 "
+  },
+  "s_unit": {
+    "message": " 秒"
+  },
+  "secret_warning": {
+    "message": "拥有此密钥的人都能生成您的验证码。请勿通过聊天工具发送，也不要明文保存。"
+  },
+  "key_copied": {
+    "message": "密钥已复制"
+  },
+  "link_copied": {
+    "message": "链接已复制"
+  },
+  "appearance": {
+    "message": "外观"
+  },
+  "theme": {
+    "message": "主题"
+  },
+  "system": {
+    "message": "跟随系统"
+  },
+  "light": {
+    "message": "浅色"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "accent_color": {
+    "message": "强调色"
+  },
+  "accent_system": {
+    "message": "系统 — 取自操作系统设置"
+  },
+  "accent_unavailable": {
+    "message": "浏览器未提供系统强调色，请选择一种颜色"
+  },
+  "chip_setting": {
+    "message": "验证码输入框中的按钮"
+  },
+  "chip_setting_sub": {
+    "message": "在识别到的验证码输入框中显示身份验证器图标"
+  },
+  "autofill_setting": {
+    "message": "自动填入"
+  },
+  "autofill_setting_sub": {
+    "message": "在已关联账户的网站上"
+  },
+  "autosubmit": {
+    "message": "填入后提交表单"
+  },
+  "autosubmit_sub": {
+    "message": "自动填充后按下回车键"
+  },
+  "shortcuts": {
+    "message": "键盘快捷键"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — 填入验证码 · ⌥⇧Q — 从屏幕扫码 · ⌥⇧A — 打开"
+  },
+  "security": {
+    "message": "安全"
+  },
+  "change_password": {
+    "message": "更改密码"
+  },
+  "set_password": {
+    "message": "设置密码保护"
+  },
+  "keys_encrypted": {
+    "message": "密钥已加密（AES-256）"
+  },
+  "keys_unencrypted": {
+    "message": "建议加密：当前密钥以明文保存"
+  },
+  "disable_encryption": {
+    "message": "关闭加密"
+  },
+  "sync_backup": {
+    "message": "同步与备份"
+  },
+  "sync_google": {
+    "message": "通过 Google 账户同步"
+  },
+  "sync_sub_enc": {
+    "message": "在使用同一配置文件的浏览器之间同步（已加密）"
+  },
+  "sync_sub_plain": {
+    "message": "在使用同一配置文件的浏览器之间同步。请先设置密码！"
+  },
+  "export_json": {
+    "message": "导出为文件（.json）"
+  },
+  "export_json_sub": {
+    "message": "兼容本扩展和 authenticator.cc"
+  },
+  "export_txt": {
+    "message": "导出 otpauth 链接（.txt）"
+  },
+  "import": {
+    "message": "导入"
+  },
+  "import_sub": {
+    "message": ".json/.txt 文件、Google 身份验证器导出二维码"
+  },
+  "will_be_unencrypted": {
+    "message": "密钥将以明文保存。"
+  },
+  "password_warning": {
+    "message": "密码无法找回。如果忘记，只能依靠备份。"
+  },
+  "turn_off": {
+    "message": "关闭"
+  },
+  "passwords_mismatch": {
+    "message": "两次输入的密码不一致"
+  },
+  "encryption_off": {
+    "message": "已关闭加密"
+  },
+  "password_saved": {
+    "message": "密码已保存"
+  },
+  "locked": {
+    "message": "身份验证器已锁定"
+  },
+  "unlock": {
+    "message": "解锁"
+  },
+  "press_refresh": {
+    "message": "点击 ⟳ 获取验证码"
+  },
+  "no_qr_in_image": {
+    "message": "图片中未找到二维码"
+  },
+  "code": {
+    "message": "验证码"
+  },
+  "inserted_auto": {
+    "message": "已自动填入"
+  },
+  "unbind": {
+    "message": "取消关联"
+  },
+  "unbound_no_auto": {
+    "message": "已取消关联 — 此网站不再自动填充"
+  },
+  "insert_2fa": {
+    "message": "填入两步验证码"
+  },
+  "unlock_to_insert": {
+    "message": "请先解锁扩展再填入验证码。"
+  },
+  "open": {
+    "message": "打开"
+  },
+  "no_accounts": {
+    "message": "没有账户"
+  },
+  "add_in_popup": {
+    "message": "请在扩展窗口中添加账户。"
+  },
+  "bind_field_to": {
+    "message": "将输入框关联到账户"
+  },
+  "insert_code": {
+    "message": "填入验证码"
+  },
+  "for_host": {
+    "message": "适用于"
+  },
+  "other_accounts": {
+    "message": "其他账户"
+  },
+  "accounts": {
+    "message": "账户"
+  },
+  "unbound_from": {
+    "message": "已取消关联： "
+  },
+  "field_bound": {
+    "message": "已关联输入框 — 之后将自动填入验证码"
+  },
+  "unbound": {
+    "message": "已取消关联"
+  },
+  "bind_q": {
+    "message": "关联此输入框？"
+  },
+  "on_host": {
+    "message": "网站："
+  },
+  "next_time_auto": {
+    "message": "下次将自动填入验证码。"
+  },
+  "not_now": {
+    "message": "暂不"
+  },
+  "bind": {
+    "message": "关联"
+  },
+  "bound_auto": {
+    "message": "已关联 — 将自动填入验证码"
+  },
+  "select_qr": {
+    "message": "用鼠标框选二维码"
+  },
+  "whole_screen": {
+    "message": "整个屏幕 ·"
+  },
+  "cancel_lc": {
+    "message": "取消"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "again": {
+    "message": "重试"
+  },
+  "accounts_found_sp": {
+    "message": "找到账户： "
+  },
+  "found_2fa": {
+    "message": "找到两步验证账户"
+  },
+  "codes_in_popup": {
+    "message": "。验证码在扩展窗口中"
+  },
+  "this_exists": {
+    "message": "该账户已存在"
+  },
+  "no_field": {
+    "message": "未找到验证码输入框。请点击输入框后重试"
+  },
+  "inserted": {
+    "message": "已填入"
+  },
+  "account_found": {
+    "message": "找到账户"
+  },
+  "added_sp": {
+    "message": "已添加： "
+  },
+  "these_exist": {
+    "message": "这些账户已存在"
+  },
+  "skipped": {
+    "message": "· 已跳过："
+  },
+  "codes_in_toolbar": {
+    "message": "验证码位于浏览器工具栏的扩展窗口中。"
+  },
+  "scan_more": {
+    "message": "继续扫描"
+  },
+  "close_tab": {
+    "message": "关闭标签页"
+  },
+  "camera_denied": {
+    "message": "摄像头访问被拒绝。请在地址栏中允许。"
+  },
+  "no_camera": {
+    "message": "未找到摄像头"
+  },
+  "camera_n": {
+    "message": "摄像头 "
+  },
+  "show_qr_frame": {
+    "message": "将手机上的二维码放入取景框"
+  },
+  "hold_burst": {
+    "message": "请保持不动… 正在连拍"
+  },
+  "analysing": {
+    "message": "正在分析最清晰的画面…"
+  },
+  "burst_failed": {
+    "message": "未成功。请把手机靠近、调高亮度后重试"
+  },
+  "no_qr_suffix": {
+    "message": "：未找到二维码"
+  },
+  "nothing_found": {
+    "message": "未找到结果"
+  },
+  "vault_locked": {
+    "message": "保险库已锁定"
+  },
+  "wrong_current_password": {
+    "message": "当前密码错误"
+  },
+  "account_not_found": {
+    "message": "未找到账户"
+  },
+  "cant_scan_page": {
+    "message": "浏览器不允许扫描其内置页面（新标签页、设置、扩展商店）。请在普通网站上打开二维码，或选择其他方式："
+  },
+  "cant_connect_page": {
+    "message": "无法连接到页面"
+  },
+  "no_qr_region": {
+    "message": "所选区域中未找到二维码"
+  },
+  "confirm_expired": {
+    "message": "确认已超时，请重新扫描"
+  },
+  "wrong_password": {
+    "message": "密码错误"
+  },
+  "menu_fill": {
+    "message": "在此输入框中填入两步验证码"
+  },
+  "menu_bind": {
+    "message": "将此输入框关联到两步验证账户…"
+  },
+  "menu_scan": {
+    "message": "扫描此页面上的二维码"
+  },
+  "empty_key": {
+    "message": "密钥为空"
+  },
+  "bad_key_char": {
+    "message": "密钥包含无效字符： "
+  },
+  "not_otpauth": {
+    "message": "这不是 otpauth 链接"
+  },
+  "qr_no_secret": {
+    "message": "二维码中没有有效的密钥"
+  },
+  "export_corrupt": {
+    "message": "导出数据已损坏"
+  },
+  "export_empty": {
+    "message": "导出为空"
+  },
+  "export_no_accounts": {
+    "message": "导出中没有账户"
+  },
+  "qr_not_2fa": {
+    "message": "二维码中不包含两步验证密钥"
+  },
+  "backup_encrypted": {
+    "message": "备份已加密 — 请在导出它的应用中解密"
+  },
+  "file_no_accounts": {
+    "message": "文件中未找到账户"
+  },
+  "click_to_copy": {
+    "message": "点击复制"
+  },
+  "system_color": {
+    "message": "系统"
+  },
+  "no_sites_hint": {
+    "message": "无。首次通过扩展填入验证码时会自动关联网站。"
+  },
+  "current_password": {
+    "message": "当前密码"
+  },
+  "new_password": {
+    "message": "新密码"
+  },
+  "repeat_password": {
+    "message": "再次输入密码"
+  },
+  "bound_badge": {
+    "message": "已关联"
+  },
+  "unbind_from": {
+    "message": "取消与 $VALUE$ 的关联",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "搜索账户"
+  },
+  "ext_name": {
+    "message": "AutoAuth — 两步验证器"
+  },
+  "ext_desc": {
+    "message": "浏览器中的两步验证码（TOTP/HOTP）：通过密钥或二维码（屏幕、摄像头、图片）添加，自动填充验证码输入框。"
+  },
+  "cmd_open": {
+    "message": "打开身份验证器"
+  },
+  "cmd_fill": {
+    "message": "在页面输入框中填入两步验证码"
+  },
+  "cmd_scan": {
+    "message": "从屏幕扫描二维码"
+  },
+  "scan_title": {
+    "message": "添加账户 — AutoAuth"
+  },
+  "file": {
+    "message": "文件"
+  },
+  "mirror": {
+    "message": "镜像"
+  },
+  "snapshot": {
+    "message": "拍摄"
+  },
+  "camera_tips": {
+    "message": "手机距摄像头 15–25 厘米，亮度调到最高，避免反光。如果手抖，请点击“拍摄”（或按空格键）：会连拍并选取最清晰的一帧。"
+  },
+  "camera_tips2": {
+    "message": "使用 Google 身份验证器“转移账户”时，每个二维码选 3–5 个账户 — 二维码越简单越容易识别。"
+  },
+  "drop_title": {
+    "message": "拖入图片或文件"
+  },
+  "drop_sub": {
+    "message": "二维码截图、Google 身份验证器导出、.json / .txt 备份"
+  },
+  "or_paste": {
+    "message": "或从剪贴板粘贴"
+  },
+  "language": {
+    "message": "语言"
+  },
+  "key_exists_title": {
+    "message": "此密钥已添加"
+  },
+  "rename_q": {
+    "message": "该密钥与已有账户相同，但名称不同。要更新名称吗？"
+  },
+  "keep_old": {
+    "message": "保持不变"
+  },
+  "update_name": {
+    "message": "更新名称"
+  },
+  "name_updated": {
+    "message": "名称已更新"
+  },
+  "bind_after_login": {
+    "message": "已登录。关联此输入框？"
+  },
+  "login_as": {
+    "message": "登录名：$VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  }
+}

@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "कोड कॉपी हो गया"
+  },
+  "back": {
+    "message": "वापस"
+  },
+  "next_code": {
+    "message": "अगला कोड"
+  },
+  "more": {
+    "message": "और"
+  },
+  "lock": {
+    "message": "लॉक करें"
+  },
+  "empty_title": {
+    "message": "अभी कोई खाता नहीं है"
+  },
+  "empty_text": {
+    "message": "साइट सेटअप के दौरान जो QR कोड या सेटअप कुंजी दिखाती है, उससे 2FA जोड़ें।"
+  },
+  "add_account": {
+    "message": "खाता जोड़ें"
+  },
+  "or_paste_qr": {
+    "message": "या QR का स्क्रीनशॉट पेस्ट करें:"
+  },
+  "nothing_found_for": {
+    "message": "कुछ नहीं मिला: “"
+  },
+  "app_name": {
+    "message": "AutoAuth"
+  },
+  "settings": {
+    "message": "सेटिंग्स"
+  },
+  "search": {
+    "message": "खोजें"
+  },
+  "add": {
+    "message": "जोड़ें"
+  },
+  "copy_code": {
+    "message": "कोड कॉपी करें"
+  },
+  "show_secret": {
+    "message": "गुप्त कुंजी दिखाएँ"
+  },
+  "sites_autofill": {
+    "message": "साइटें और ऑटोफ़िल"
+  },
+  "edit": {
+    "message": "बदलें"
+  },
+  "delete": {
+    "message": "हटाएँ"
+  },
+  "delete_account_q": {
+    "message": "खाता हटाएँ?"
+  },
+  "delete_warning": {
+    "message": "पक्का करें कि इस साइट पर 2FA बंद है या आपके पास कुंजी का बैकअप है — वरना आप एक्सेस खो सकते हैं।"
+  },
+  "cancel": {
+    "message": "रद्द करें"
+  },
+  "deleted": {
+    "message": "हटा दिया गया"
+  },
+  "scan_screen": {
+    "message": "स्क्रीन से QR स्कैन करें"
+  },
+  "scan_screen_sub": {
+    "message": "पेज पर QR कोड वाला हिस्सा चुनें"
+  },
+  "camera": {
+    "message": "कैमरा"
+  },
+  "camera_sub": {
+    "message": "फ़ोन का QR कोड कंप्यूटर के कैमरे को दिखाएँ"
+  },
+  "image_or_backup": {
+    "message": "इमेज या बैकअप"
+  },
+  "image_or_backup_sub": {
+    "message": "QR स्क्रीनशॉट, Google Authenticator एक्सपोर्ट, .json/.txt फ़ाइल"
+  },
+  "enter_setup_key": {
+    "message": "सेटअप कुंजी डालें"
+  },
+  "enter_setup_key_sub": {
+    "message": "साइट QR के नीचे जो कुंजी दिखाती है (“स्कैन नहीं हो रहा?”)"
+  },
+  "paste_tip": {
+    "message": "आप सीधे स्क्रीनशॉट या otpauth लिंक पेस्ट कर सकते हैं:"
+  },
+  "accounts_found": {
+    "message": "मिले खाते:"
+  },
+  "add_account_q": {
+    "message": "खाता जोड़ें?"
+  },
+  "added": {
+    "message": "जोड़े गए:"
+  },
+  "skipped_dups": {
+    "message": ", डुप्लिकेट छोड़े गए:"
+  },
+  "already_exist": {
+    "message": "ये खाते पहले से मौजूद हैं"
+  },
+  "new_account": {
+    "message": "नया खाता"
+  },
+  "service": {
+    "message": "सेवा"
+  },
+  "service_ph": {
+    "message": "जैसे Google, GitHub"
+  },
+  "account": {
+    "message": "खाता"
+  },
+  "account_ph": {
+    "message": "ईमेल या यूज़रनेम"
+  },
+  "your_key": {
+    "message": "आपकी कुंजी"
+  },
+  "key_hint": {
+    "message": "वह कुंजी जो साइट QR की जगह दिखाती है। स्पेस से फ़र्क नहीं पड़ता। आप otpauth:// लिंक पेस्ट कर सकते हैं।"
+  },
+  "key_type": {
+    "message": "कुंजी का प्रकार"
+  },
+  "time_based": {
+    "message": "समय-आधारित"
+  },
+  "counter_based": {
+    "message": "काउंटर-आधारित"
+  },
+  "advanced": {
+    "message": "उन्नत"
+  },
+  "format": {
+    "message": "फ़ॉर्मैट"
+  },
+  "standard": {
+    "message": "मानक"
+  },
+  "key_encoding": {
+    "message": "कुंजी एन्कोडिंग"
+  },
+  "algorithm": {
+    "message": "एल्गोरिदम"
+  },
+  "digits": {
+    "message": "अंक"
+  },
+  "period_s": {
+    "message": "अवधि, से."
+  },
+  "counter": {
+    "message": "काउंटर"
+  },
+  "current_code": {
+    "message": "मौजूदा कोड"
+  },
+  "key_must_hex": {
+    "message": "कुंजी HEX में होनी चाहिए (0-9, a-f)"
+  },
+  "key_must_b32": {
+    "message": "कुंजी में केवल A–Z अक्षर और 2–7 अंक हो सकते हैं"
+  },
+  "account_added": {
+    "message": "खाता जोड़ा गया"
+  },
+  "account_exists": {
+    "message": "यह खाता पहले से मौजूद है"
+  },
+  "autofill": {
+    "message": "ऑटोफ़िल"
+  },
+  "autofill_code": {
+    "message": "कोड अपने-आप डालें"
+  },
+  "autofill_code_sub": {
+    "message": "लिंक की गई साइटों पर, OTP फ़ील्ड दिखते ही"
+  },
+  "linked_sites": {
+    "message": "लिंक की गई साइटें"
+  },
+  "linked_sites_hint": {
+    "message": "पेज पर किसी फ़ील्ड को राइट-क्लिक → “इस फ़ील्ड को 2FA खाते से लिंक करें” से पिन कर सकते हैं।"
+  },
+  "save": {
+    "message": "सेव करें"
+  },
+  "bad_address": {
+    "message": "अमान्य पता"
+  },
+  "saved": {
+    "message": "सेव हो गया"
+  },
+  "secret_key": {
+    "message": "गुप्त कुंजी"
+  },
+  "confirm_password": {
+    "message": "अपना पासवर्ड पुष्टि करें"
+  },
+  "to_show_key_for": {
+    "message": "इसकी कुंजी दिखाने के लिए:"
+  },
+  "password": {
+    "message": "पासवर्ड"
+  },
+  "show": {
+    "message": "दिखाएँ"
+  },
+  "scan_in_other_app": {
+    "message": "यह QR किसी दूसरे ऐप में स्कैन करें (Google Authenticator, 1Password, Authy…)"
+  },
+  "key_b32": {
+    "message": "कुंजी (Base32)"
+  },
+  "copy_key": {
+    "message": "कुंजी कॉपी करें"
+  },
+  "otpauth_link": {
+    "message": "otpauth लिंक"
+  },
+  "copy_link": {
+    "message": "लिंक कॉपी करें"
+  },
+  "parameters": {
+    "message": "पैरामीटर"
+  },
+  "digits_sep": {
+    "message": "अंक ·"
+  },
+  "counter_lc": {
+    "message": "काउंटर "
+  },
+  "s_unit": {
+    "message": " से."
+  },
+  "secret_warning": {
+    "message": "जिसके पास यह कुंजी है, वह आपके कोड बना सकता है। इसे मैसेंजर से न भेजें और बिना एन्क्रिप्शन के न रखें।"
+  },
+  "key_copied": {
+    "message": "कुंजी कॉपी हो गई"
+  },
+  "link_copied": {
+    "message": "लिंक कॉपी हो गया"
+  },
+  "appearance": {
+    "message": "रूप-रंग"
+  },
+  "theme": {
+    "message": "थीम"
+  },
+  "system": {
+    "message": "सिस्टम"
+  },
+  "light": {
+    "message": "हल्की"
+  },
+  "dark": {
+    "message": "गहरी"
+  },
+  "accent_color": {
+    "message": "एक्सेंट रंग"
+  },
+  "accent_system": {
+    "message": "सिस्टम — OS सेटिंग्स से"
+  },
+  "accent_unavailable": {
+    "message": "ब्राउज़र सिस्टम का एक्सेंट रंग नहीं देता — एक रंग चुनें"
+  },
+  "chip_setting": {
+    "message": "कोड फ़ील्ड में बटन"
+  },
+  "chip_setting_sub": {
+    "message": "पहचाने गए OTP फ़ील्ड में ऑथेंटिकेटर आइकन"
+  },
+  "autofill_setting": {
+    "message": "अपने-आप डालें"
+  },
+  "autofill_setting_sub": {
+    "message": "खाते से लिंक की गई साइटों पर"
+  },
+  "autosubmit": {
+    "message": "डालने के बाद फ़ॉर्म भेजें"
+  },
+  "autosubmit_sub": {
+    "message": "ऑटोफ़िल के बाद Enter दबाता है"
+  },
+  "shortcuts": {
+    "message": "कीबोर्ड शॉर्टकट"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — कोड डालें · ⌥⇧Q — स्क्रीन से QR · ⌥⇧A — खोलें"
+  },
+  "security": {
+    "message": "सुरक्षा"
+  },
+  "change_password": {
+    "message": "पासवर्ड बदलें"
+  },
+  "set_password": {
+    "message": "पासवर्ड से सुरक्षित करें"
+  },
+  "keys_encrypted": {
+    "message": "कुंजियाँ एन्क्रिप्टेड हैं (AES-256)"
+  },
+  "keys_unencrypted": {
+    "message": "सुझाव: अभी कुंजियाँ बिना एन्क्रिप्शन के सेव हैं"
+  },
+  "disable_encryption": {
+    "message": "एन्क्रिप्शन बंद करें"
+  },
+  "sync_backup": {
+    "message": "सिंक और बैकअप"
+  },
+  "sync_google": {
+    "message": "Google खाते से सिंक करें"
+  },
+  "sync_sub_enc": {
+    "message": "एक ही प्रोफ़ाइल वाले ब्राउज़रों के बीच (एन्क्रिप्टेड)"
+  },
+  "sync_sub_plain": {
+    "message": "एक ही प्रोफ़ाइल वाले ब्राउज़रों के बीच। पहले पासवर्ड सेट करें!"
+  },
+  "export_json": {
+    "message": "फ़ाइल में एक्सपोर्ट करें (.json)"
+  },
+  "export_json_sub": {
+    "message": "इस एक्सटेंशन और authenticator.cc के साथ काम करता है"
+  },
+  "export_txt": {
+    "message": "otpauth लिंक एक्सपोर्ट करें (.txt)"
+  },
+  "import": {
+    "message": "इंपोर्ट करें"
+  },
+  "import_sub": {
+    "message": ".json/.txt फ़ाइल, Google Authenticator एक्सपोर्ट QR"
+  },
+  "will_be_unencrypted": {
+    "message": "कुंजियाँ बिना एन्क्रिप्शन के सेव होंगी।"
+  },
+  "password_warning": {
+    "message": "पासवर्ड वापस नहीं पाया जा सकता। भूल गए तो केवल बैकअप काम आएगा।"
+  },
+  "turn_off": {
+    "message": "बंद करें"
+  },
+  "passwords_mismatch": {
+    "message": "पासवर्ड मेल नहीं खाते"
+  },
+  "encryption_off": {
+    "message": "एन्क्रिप्शन बंद किया गया"
+  },
+  "password_saved": {
+    "message": "पासवर्ड सेव हो गया"
+  },
+  "locked": {
+    "message": "ऑथेंटिकेटर लॉक है"
+  },
+  "unlock": {
+    "message": "अनलॉक करें"
+  },
+  "press_refresh": {
+    "message": "कोड पाने के लिए ⟳ दबाएँ"
+  },
+  "no_qr_in_image": {
+    "message": "इमेज में कोई QR कोड नहीं मिला"
+  },
+  "code": {
+    "message": "कोड"
+  },
+  "inserted_auto": {
+    "message": "अपने-आप डाला गया"
+  },
+  "unbind": {
+    "message": "अनलिंक करें"
+  },
+  "unbound_no_auto": {
+    "message": "अनलिंक किया गया — इस साइट पर ऑटोफ़िल नहीं होगा"
+  },
+  "insert_2fa": {
+    "message": "2FA कोड डालें"
+  },
+  "unlock_to_insert": {
+    "message": "कोड डालने के लिए एक्सटेंशन अनलॉक करें।"
+  },
+  "open": {
+    "message": "खोलें"
+  },
+  "no_accounts": {
+    "message": "कोई खाता नहीं"
+  },
+  "add_in_popup": {
+    "message": "एक्सटेंशन विंडो में खाता जोड़ें।"
+  },
+  "bind_field_to": {
+    "message": "फ़ील्ड को खाते से लिंक करें"
+  },
+  "insert_code": {
+    "message": "कोड डालें"
+  },
+  "for_host": {
+    "message": "इसके लिए:"
+  },
+  "other_accounts": {
+    "message": "अन्य खाते"
+  },
+  "accounts": {
+    "message": "खाते"
+  },
+  "unbound_from": {
+    "message": "अनलिंक किया गया: "
+  },
+  "field_bound": {
+    "message": "फ़ील्ड लिंक हो गया — अब कोड अपने-आप डाला जाएगा"
+  },
+  "unbound": {
+    "message": "अनलिंक किया गया"
+  },
+  "bind_q": {
+    "message": "इस फ़ील्ड को लिंक करें?"
+  },
+  "on_host": {
+    "message": "साइट:"
+  },
+  "next_time_auto": {
+    "message": "अगली बार कोड अपने-आप डाला जाएगा।"
+  },
+  "not_now": {
+    "message": "अभी नहीं"
+  },
+  "bind": {
+    "message": "लिंक करें"
+  },
+  "bound_auto": {
+    "message": "लिंक हो गया — कोड अपने-आप डाला जाएगा"
+  },
+  "select_qr": {
+    "message": "माउस से QR कोड चुनें"
+  },
+  "whole_screen": {
+    "message": "पूरी स्क्रीन ·"
+  },
+  "cancel_lc": {
+    "message": "रद्द करें"
+  },
+  "close": {
+    "message": "बंद करें"
+  },
+  "again": {
+    "message": "फिर से कोशिश करें"
+  },
+  "accounts_found_sp": {
+    "message": "मिले खाते: "
+  },
+  "found_2fa": {
+    "message": "2FA खाता मिला"
+  },
+  "codes_in_popup": {
+    "message": "। कोड एक्सटेंशन विंडो में हैं"
+  },
+  "this_exists": {
+    "message": "यह खाता पहले से मौजूद है"
+  },
+  "no_field": {
+    "message": "कोड फ़ील्ड नहीं मिला। फ़ील्ड में क्लिक करके फिर कोशिश करें"
+  },
+  "inserted": {
+    "message": "डाला गया"
+  },
+  "account_found": {
+    "message": "खाता मिला"
+  },
+  "added_sp": {
+    "message": "जोड़े गए: "
+  },
+  "these_exist": {
+    "message": "ये खाते पहले से मौजूद हैं"
+  },
+  "skipped": {
+    "message": "· छोड़े गए:"
+  },
+  "codes_in_toolbar": {
+    "message": "कोड ब्राउज़र टूलबार में एक्सटेंशन विंडो में मिलेंगे।"
+  },
+  "scan_more": {
+    "message": "और स्कैन करें"
+  },
+  "close_tab": {
+    "message": "टैब बंद करें"
+  },
+  "camera_denied": {
+    "message": "कैमरा एक्सेस अस्वीकार हुआ। पता बार में अनुमति दें।"
+  },
+  "no_camera": {
+    "message": "कोई कैमरा नहीं मिला"
+  },
+  "camera_n": {
+    "message": "कैमरा "
+  },
+  "show_qr_frame": {
+    "message": "फ़ोन का QR कोड फ़्रेम के अंदर दिखाएँ"
+  },
+  "hold_burst": {
+    "message": "स्थिर रहें… लगातार फ़ोटो ले रहे हैं"
+  },
+  "analysing": {
+    "message": "सबसे साफ़ फ़्रेम जाँच रहे हैं…"
+  },
+  "burst_failed": {
+    "message": "नहीं हुआ। फ़ोन पास लाएँ, ब्राइटनेस बढ़ाएँ और फिर कोशिश करें"
+  },
+  "no_qr_suffix": {
+    "message": ": कोई QR कोड नहीं मिला"
+  },
+  "nothing_found": {
+    "message": "कुछ नहीं मिला"
+  },
+  "vault_locked": {
+    "message": "वॉल्ट लॉक है"
+  },
+  "wrong_current_password": {
+    "message": "मौजूदा पासवर्ड गलत है"
+  },
+  "account_not_found": {
+    "message": "खाता नहीं मिला"
+  },
+  "cant_scan_page": {
+    "message": "ब्राउज़र अपने पेज (नया टैब, सेटिंग्स, एक्सटेंशन स्टोर) स्कैन नहीं करने देता। QR को किसी सामान्य साइट पर खोलें या कोई दूसरा तरीका चुनें:"
+  },
+  "cant_connect_page": {
+    "message": "पेज से कनेक्ट नहीं हो सका"
+  },
+  "no_qr_region": {
+    "message": "चुने गए हिस्से में कोई QR कोड नहीं मिला"
+  },
+  "confirm_expired": {
+    "message": "पुष्टि का समय खत्म हो गया, फिर से स्कैन करें"
+  },
+  "wrong_password": {
+    "message": "गलत पासवर्ड"
+  },
+  "menu_fill": {
+    "message": "इस फ़ील्ड में 2FA कोड डालें"
+  },
+  "menu_bind": {
+    "message": "इस फ़ील्ड को 2FA खाते से लिंक करें…"
+  },
+  "menu_scan": {
+    "message": "इस पेज पर QR कोड स्कैन करें"
+  },
+  "empty_key": {
+    "message": "खाली कुंजी"
+  },
+  "bad_key_char": {
+    "message": "कुंजी में अमान्य वर्ण है: "
+  },
+  "not_otpauth": {
+    "message": "यह otpauth लिंक नहीं है"
+  },
+  "qr_no_secret": {
+    "message": "QR में मान्य गुप्त कुंजी नहीं है"
+  },
+  "export_corrupt": {
+    "message": "एक्सपोर्ट डेटा खराब है"
+  },
+  "export_empty": {
+    "message": "एक्सपोर्ट खाली है"
+  },
+  "export_no_accounts": {
+    "message": "एक्सपोर्ट में कोई खाता नहीं है"
+  },
+  "qr_not_2fa": {
+    "message": "QR कोड में 2FA कुंजी नहीं है"
+  },
+  "backup_encrypted": {
+    "message": "बैकअप एन्क्रिप्टेड है — उसी ऐप में डिक्रिप्ट करें जिससे एक्सपोर्ट किया था"
+  },
+  "file_no_accounts": {
+    "message": "फ़ाइल में कोई खाता नहीं मिला"
+  },
+  "click_to_copy": {
+    "message": "कॉपी करने के लिए क्लिक करें"
+  },
+  "system_color": {
+    "message": "सिस्टम"
+  },
+  "no_sites_hint": {
+    "message": "कोई नहीं। जब आप पहली बार एक्सटेंशन से कोड डालेंगे, साइट लिंक हो जाएगी।"
+  },
+  "current_password": {
+    "message": "मौजूदा पासवर्ड"
+  },
+  "new_password": {
+    "message": "नया पासवर्ड"
+  },
+  "repeat_password": {
+    "message": "पासवर्ड दोबारा डालें"
+  },
+  "bound_badge": {
+    "message": "लिंक्ड"
+  },
+  "unbind_from": {
+    "message": "$VALUE$ से अनलिंक करें",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "खाता खोजें"
+  },
+  "ext_name": {
+    "message": "AutoAuth — 2FA ऑथेंटिकेटर"
+  },
+  "ext_desc": {
+    "message": "ब्राउज़र में 2FA कोड (TOTP/HOTP): कुंजी या QR (स्क्रीन, कैमरा, इमेज) से जोड़ें, कोड फ़ील्ड अपने-आप भरें।"
+  },
+  "cmd_open": {
+    "message": "ऑथेंटिकेटर खोलें"
+  },
+  "cmd_fill": {
+    "message": "पेज के फ़ील्ड में 2FA कोड डालें"
+  },
+  "cmd_scan": {
+    "message": "स्क्रीन से QR कोड स्कैन करें"
+  },
+  "scan_title": {
+    "message": "खाता जोड़ें — AutoAuth"
+  },
+  "file": {
+    "message": "फ़ाइल"
+  },
+  "mirror": {
+    "message": "मिरर"
+  },
+  "snapshot": {
+    "message": "फ़ोटो लें"
+  },
+  "camera_tips": {
+    "message": "फ़ोन को 15–25 सेमी दूर रखें, ब्राइटनेस पूरी हो, चमक न हो। अगर हाथ काँपते हैं, तो “फ़ोटो लें” (या Space) दबाएँ: लगातार फ़ोटो लेकर सबसे साफ़ फ़्रेम चुना जाएगा।"
+  },
+  "camera_tips2": {
+    "message": "Google Authenticator में “खाते ट्रांसफ़र करें” के लिए हर QR में 3–5 खाते चुनें — सरल कोड पढ़ना आसान होता है।"
+  },
+  "drop_title": {
+    "message": "इमेज या फ़ाइल यहाँ छोड़ें"
+  },
+  "drop_sub": {
+    "message": "QR स्क्रीनशॉट, Google Authenticator एक्सपोर्ट, .json / .txt बैकअप"
+  },
+  "or_paste": {
+    "message": "या क्लिपबोर्ड से पेस्ट करें"
+  },
+  "language": {
+    "message": "भाषा"
+  },
+  "key_exists_title": {
+    "message": "यह कुंजी पहले से जोड़ी गई है"
+  },
+  "rename_q": {
+    "message": "कुंजी मौजूदा खाते से मेल खाती है, लेकिन नाम अलग है। नाम अपडेट करें?"
+  },
+  "keep_old": {
+    "message": "जैसा है वैसा रहने दें"
+  },
+  "update_name": {
+    "message": "नाम अपडेट करें"
+  },
+  "name_updated": {
+    "message": "नाम अपडेट हो गया"
+  },
+  "bind_after_login": {
+    "message": "साइन इन हो गया। इस फ़ील्ड को लिंक करें?"
+  },
+  "login_as": {
+    "message": "लॉगिन: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  }
+}

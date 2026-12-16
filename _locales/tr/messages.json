@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "Kod kopyalandı"
+  },
+  "back": {
+    "message": "Geri"
+  },
+  "next_code": {
+    "message": "Sonraki kod"
+  },
+  "more": {
+    "message": "Daha fazla"
+  },
+  "lock": {
+    "message": "Kilitle"
+  },
+  "empty_title": {
+    "message": "Henüz hesap yok"
+  },
+  "empty_text": {
+    "message": "Sitenin kurulum sırasında gösterdiği QR kodu veya kurulum anahtarıyla 2FA ekleyin."
+  },
+  "add_account": {
+    "message": "Hesap ekle"
+  },
+  "or_paste_qr": {
+    "message": "Ya da QR ekran görüntüsünü yapıştırın:"
+  },
+  "nothing_found_for": {
+    "message": "Şunun için sonuç yok: “"
+  },
+  "app_name": {
+    "message": "AutoAuth"
+  },
+  "settings": {
+    "message": "Ayarlar"
+  },
+  "search": {
+    "message": "Ara"
+  },
+  "add": {
+    "message": "Ekle"
+  },
+  "copy_code": {
+    "message": "Kodu kopyala"
+  },
+  "show_secret": {
+    "message": "Gizli anahtarı göster"
+  },
+  "sites_autofill": {
+    "message": "Siteler ve otomatik doldurma"
+  },
+  "edit": {
+    "message": "Düzenle"
+  },
+  "delete": {
+    "message": "Sil"
+  },
+  "delete_account_q": {
+    "message": "Hesap silinsin mi?"
+  },
+  "delete_warning": {
+    "message": "Bu sitede 2FA’nın kapalı olduğundan veya anahtarın yedeğinin bulunduğundan emin olun; aksi halde erişimi kaybedebilirsiniz."
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "deleted": {
+    "message": "Silindi"
+  },
+  "scan_screen": {
+    "message": "Ekrandan QR tara"
+  },
+  "scan_screen_sub": {
+    "message": "Sayfadaki QR kodun bulunduğu alanı seçin"
+  },
+  "camera": {
+    "message": "Kamera"
+  },
+  "camera_sub": {
+    "message": "Telefondaki QR kodu bilgisayar kamerasına gösterin"
+  },
+  "image_or_backup": {
+    "message": "Görüntü veya yedek"
+  },
+  "image_or_backup_sub": {
+    "message": "QR ekran görüntüsü, Google Authenticator dışa aktarımı, .json/.txt dosyası"
+  },
+  "enter_setup_key": {
+    "message": "Kurulum anahtarı gir"
+  },
+  "enter_setup_key_sub": {
+    "message": "Sitenin QR altında gösterdiği anahtar (“Taranamıyor mu?”)"
+  },
+  "paste_tip": {
+    "message": "Ekran görüntüsünü veya otpauth bağlantısını doğrudan yapıştırabilirsiniz:"
+  },
+  "accounts_found": {
+    "message": "Bulunan hesaplar:"
+  },
+  "add_account_q": {
+    "message": "Hesap eklensin mi?"
+  },
+  "added": {
+    "message": "Eklendi:"
+  },
+  "skipped_dups": {
+    "message": ", atlanan kopyalar:"
+  },
+  "already_exist": {
+    "message": "Bu hesaplar zaten var"
+  },
+  "new_account": {
+    "message": "Yeni hesap"
+  },
+  "service": {
+    "message": "Hizmet"
+  },
+  "service_ph": {
+    "message": "örn. Google, GitHub"
+  },
+  "account": {
+    "message": "Hesap"
+  },
+  "account_ph": {
+    "message": "e-posta veya kullanıcı adı"
+  },
+  "your_key": {
+    "message": "Anahtarınız"
+  },
+  "key_hint": {
+    "message": "Sitenin QR yerine gösterdiği anahtar. Boşluklar önemli değil. otpauth:// bağlantısı yapıştırabilirsiniz."
+  },
+  "key_type": {
+    "message": "Anahtar türü"
+  },
+  "time_based": {
+    "message": "Zamana dayalı"
+  },
+  "counter_based": {
+    "message": "Sayaca dayalı"
+  },
+  "advanced": {
+    "message": "Gelişmiş"
+  },
+  "format": {
+    "message": "Biçim"
+  },
+  "standard": {
+    "message": "Standart"
+  },
+  "key_encoding": {
+    "message": "Anahtar kodlaması"
+  },
+  "algorithm": {
+    "message": "Algoritma"
+  },
+  "digits": {
+    "message": "Basamak"
+  },
+  "period_s": {
+    "message": "Süre, sn"
+  },
+  "counter": {
+    "message": "Sayaç"
+  },
+  "current_code": {
+    "message": "Geçerli kod"
+  },
+  "key_must_hex": {
+    "message": "Anahtar HEX olmalı (0-9, a-f)"
+  },
+  "key_must_b32": {
+    "message": "Anahtar yalnızca A–Z harfleri ve 2–7 rakamlarını içerebilir"
+  },
+  "account_added": {
+    "message": "Hesap eklendi"
+  },
+  "account_exists": {
+    "message": "Bu hesap zaten var"
+  },
+  "autofill": {
+    "message": "Otomatik doldurma"
+  },
+  "autofill_code": {
+    "message": "Kodu otomatik ekle"
+  },
+  "autofill_code_sub": {
+    "message": "Bağlı sitelerde, OTP alanı görünür görünmez"
+  },
+  "linked_sites": {
+    "message": "Bağlı siteler"
+  },
+  "linked_sites_hint": {
+    "message": "Sayfadaki bir alanı sağ tık → “Bu alanı bir 2FA hesabına bağla” ile sabitleyebilirsiniz."
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "bad_address": {
+    "message": "Geçersiz adres"
+  },
+  "saved": {
+    "message": "Kaydedildi"
+  },
+  "secret_key": {
+    "message": "Gizli anahtar"
+  },
+  "confirm_password": {
+    "message": "Parolanızı onaylayın"
+  },
+  "to_show_key_for": {
+    "message": "Anahtarı göstermek için:"
+  },
+  "password": {
+    "message": "Parola"
+  },
+  "show": {
+    "message": "Göster"
+  },
+  "scan_in_other_app": {
+    "message": "Bu QR’ı başka bir uygulamada tarayın (Google Authenticator, 1Password, Authy…)"
+  },
+  "key_b32": {
+    "message": "Anahtar (Base32)"
+  },
+  "copy_key": {
+    "message": "Anahtarı kopyala"
+  },
+  "otpauth_link": {
+    "message": "otpauth bağlantısı"
+  },
+  "copy_link": {
+    "message": "Bağlantıyı kopyala"
+  },
+  "parameters": {
+    "message": "Parametreler"
+  },
+  "digits_sep": {
+    "message": "basamak ·"
+  },
+  "counter_lc": {
+    "message": "sayaç "
+  },
+  "s_unit": {
+    "message": " sn"
+  },
+  "secret_warning": {
+    "message": "Bu anahtara sahip olan herkes kodlarınızı üretebilir. Mesajlaşma uygulamalarıyla göndermeyin, şifrelenmemiş saklamayın."
+  },
+  "key_copied": {
+    "message": "Anahtar kopyalandı"
+  },
+  "link_copied": {
+    "message": "Bağlantı kopyalandı"
+  },
+  "appearance": {
+    "message": "Görünüm"
+  },
+  "theme": {
+    "message": "Tema"
+  },
+  "system": {
+    "message": "Sistem"
+  },
+  "light": {
+    "message": "Açık"
+  },
+  "dark": {
+    "message": "Koyu"
+  },
+  "accent_color": {
+    "message": "Vurgu rengi"
+  },
+  "accent_system": {
+    "message": "Sistem — işletim sistemi ayarlarından alınır"
+  },
+  "accent_unavailable": {
+    "message": "Tarayıcı sistem vurgu rengini sunmuyor — bir renk seçin"
+  },
+  "chip_setting": {
+    "message": "Kod alanlarında düğme"
+  },
+  "chip_setting_sub": {
+    "message": "Algılanan OTP alanlarında authenticator simgesi"
+  },
+  "autofill_setting": {
+    "message": "Otomatik ekle"
+  },
+  "autofill_setting_sub": {
+    "message": "Bir hesaba bağlı sitelerde"
+  },
+  "autosubmit": {
+    "message": "Ekledikten sonra formu gönder"
+  },
+  "autosubmit_sub": {
+    "message": "Otomatik doldurmadan sonra Enter’a basar"
+  },
+  "shortcuts": {
+    "message": "Klavye kısayolları"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — kodu ekle · ⌥⇧Q — ekrandan QR · ⌥⇧A — aç"
+  },
+  "security": {
+    "message": "Güvenlik"
+  },
+  "change_password": {
+    "message": "Parolayı değiştir"
+  },
+  "set_password": {
+    "message": "Parolayla koru"
+  },
+  "keys_encrypted": {
+    "message": "Anahtarlar şifreli (AES-256)"
+  },
+  "keys_unencrypted": {
+    "message": "Önerilir: anahtarlar şu anda şifresiz saklanıyor"
+  },
+  "disable_encryption": {
+    "message": "Şifrelemeyi kapat"
+  },
+  "sync_backup": {
+    "message": "Eşitleme ve yedekler"
+  },
+  "sync_google": {
+    "message": "Google hesabıyla eşitle"
+  },
+  "sync_sub_enc": {
+    "message": "Aynı profile sahip tarayıcılar arasında (şifreli)"
+  },
+  "sync_sub_plain": {
+    "message": "Aynı profile sahip tarayıcılar arasında. Önce bir parola belirleyin!"
+  },
+  "export_json": {
+    "message": "Dosyaya aktar (.json)"
+  },
+  "export_json_sub": {
+    "message": "Bu uzantı ve authenticator.cc ile uyumlu"
+  },
+  "export_txt": {
+    "message": "otpauth bağlantılarını dışa aktar (.txt)"
+  },
+  "import": {
+    "message": "İçe aktar"
+  },
+  "import_sub": {
+    "message": ".json/.txt dosyası, Google Authenticator dışa aktarma QR’ı"
+  },
+  "will_be_unencrypted": {
+    "message": "Anahtarlar şifresiz saklanacak."
+  },
+  "password_warning": {
+    "message": "Parola kurtarılamaz. Unutursanız yalnızca yedek işe yarar."
+  },
+  "turn_off": {
+    "message": "Kapat"
+  },
+  "passwords_mismatch": {
+    "message": "Parolalar eşleşmiyor"
+  },
+  "encryption_off": {
+    "message": "Şifreleme kapatıldı"
+  },
+  "password_saved": {
+    "message": "Parola kaydedildi"
+  },
+  "locked": {
+    "message": "Authenticator kilitli"
+  },
+  "unlock": {
+    "message": "Kilidi aç"
+  },
+  "press_refresh": {
+    "message": "Kod almak için ⟳ simgesine basın"
+  },
+  "no_qr_in_image": {
+    "message": "Görüntüde QR kod bulunamadı"
+  },
+  "code": {
+    "message": "Kod"
+  },
+  "inserted_auto": {
+    "message": "otomatik eklendi"
+  },
+  "unbind": {
+    "message": "Bağlantıyı kaldır"
+  },
+  "unbound_no_auto": {
+    "message": "Bağlantı kaldırıldı — bu sitede otomatik doldurma yok"
+  },
+  "insert_2fa": {
+    "message": "2FA kodunu ekle"
+  },
+  "unlock_to_insert": {
+    "message": "Kod eklemek için uzantının kilidini açın."
+  },
+  "open": {
+    "message": "Aç"
+  },
+  "no_accounts": {
+    "message": "Hesap yok"
+  },
+  "add_in_popup": {
+    "message": "Uzantı penceresinden bir hesap ekleyin."
+  },
+  "bind_field_to": {
+    "message": "Alanı hesaba bağla"
+  },
+  "insert_code": {
+    "message": "Kodu ekle"
+  },
+  "for_host": {
+    "message": "Site:"
+  },
+  "other_accounts": {
+    "message": "Diğer hesaplar"
+  },
+  "accounts": {
+    "message": "Hesaplar"
+  },
+  "unbound_from": {
+    "message": "Bağlantı kaldırıldı: "
+  },
+  "field_bound": {
+    "message": "Alan bağlandı — kod bundan sonra otomatik eklenecek"
+  },
+  "unbound": {
+    "message": "Bağlantı kaldırıldı"
+  },
+  "bind_q": {
+    "message": "Bu alan bağlansın mı?"
+  },
+  "on_host": {
+    "message": "sitesinde"
+  },
+  "next_time_auto": {
+    "message": "Bir dahaki sefere kod otomatik eklenecek."
+  },
+  "not_now": {
+    "message": "Şimdi değil"
+  },
+  "bind": {
+    "message": "Bağla"
+  },
+  "bound_auto": {
+    "message": "Bağlandı — kod otomatik eklenecek"
+  },
+  "select_qr": {
+    "message": "QR kodu fareyle seçin"
+  },
+  "whole_screen": {
+    "message": "tüm ekran ·"
+  },
+  "cancel_lc": {
+    "message": "iptal"
+  },
+  "close": {
+    "message": "Kapat"
+  },
+  "again": {
+    "message": "Tekrar dene"
+  },
+  "accounts_found_sp": {
+    "message": "Bulunan hesaplar: "
+  },
+  "found_2fa": {
+    "message": "2FA hesabı bulundu"
+  },
+  "codes_in_popup": {
+    "message": ". Kodlar uzantı penceresinde"
+  },
+  "this_exists": {
+    "message": "Bu hesap zaten var"
+  },
+  "no_field": {
+    "message": "Kod alanı bulunamadı. Alana tıklayıp tekrar deneyin"
+  },
+  "inserted": {
+    "message": "eklendi"
+  },
+  "account_found": {
+    "message": "Hesap bulundu"
+  },
+  "added_sp": {
+    "message": "Eklendi: "
+  },
+  "these_exist": {
+    "message": "Bu hesaplar zaten var"
+  },
+  "skipped": {
+    "message": "· atlandı:"
+  },
+  "codes_in_toolbar": {
+    "message": "Kodlar, tarayıcı araç çubuğundaki uzantı penceresinde."
+  },
+  "scan_more": {
+    "message": "Daha fazla tara"
+  },
+  "close_tab": {
+    "message": "Sekmeyi kapat"
+  },
+  "camera_denied": {
+    "message": "Kamera erişimi reddedildi. Adres çubuğundan izin verin."
+  },
+  "no_camera": {
+    "message": "Kamera bulunamadı"
+  },
+  "camera_n": {
+    "message": "Kamera "
+  },
+  "show_qr_frame": {
+    "message": "Telefondaki QR kodu çerçevenin içinde gösterin"
+  },
+  "hold_burst": {
+    "message": "Kıpırdamayın… seri çekim yapılıyor"
+  },
+  "analysing": {
+    "message": "En net kareler inceleniyor…"
+  },
+  "burst_failed": {
+    "message": "Olmadı. Telefonu yaklaştırın, parlaklığı artırın ve tekrar deneyin"
+  },
+  "no_qr_suffix": {
+    "message": ": QR kod bulunamadı"
+  },
+  "nothing_found": {
+    "message": "Sonuç bulunamadı"
+  },
+  "vault_locked": {
+    "message": "Kasa kilitli"
+  },
+  "wrong_current_password": {
+    "message": "Geçerli parola yanlış"
+  },
+  "account_not_found": {
+    "message": "Hesap bulunamadı"
+  },
+  "cant_scan_page": {
+    "message": "Tarayıcı kendi sayfalarının (yeni sekme, ayarlar, uzantı mağazası) taranmasına izin vermiyor. QR’ı normal bir sitede açın veya başka bir yol seçin:"
+  },
+  "cant_connect_page": {
+    "message": "Sayfaya bağlanılamadı"
+  },
+  "no_qr_region": {
+    "message": "Seçilen alanda QR kod bulunamadı"
+  },
+  "confirm_expired": {
+    "message": "Onay süresi doldu, yeniden tarayın"
+  },
+  "wrong_password": {
+    "message": "Yanlış parola"
+  },
+  "menu_fill": {
+    "message": "Bu alana 2FA kodunu ekle"
+  },
+  "menu_bind": {
+    "message": "Bu alanı bir 2FA hesabına bağla…"
+  },
+  "menu_scan": {
+    "message": "Bu sayfadaki QR kodu tara"
+  },
+  "empty_key": {
+    "message": "Boş anahtar"
+  },
+  "bad_key_char": {
+    "message": "Anahtar geçersiz bir karakter içeriyor: "
+  },
+  "not_otpauth": {
+    "message": "Bu bir otpauth bağlantısı değil"
+  },
+  "qr_no_secret": {
+    "message": "QR geçerli bir gizli anahtar içermiyor"
+  },
+  "export_corrupt": {
+    "message": "Bozuk dışa aktarma verisi"
+  },
+  "export_empty": {
+    "message": "Boş dışa aktarma"
+  },
+  "export_no_accounts": {
+    "message": "Dışa aktarmada hesap yok"
+  },
+  "qr_not_2fa": {
+    "message": "QR kod bir 2FA anahtarı içermiyor"
+  },
+  "backup_encrypted": {
+    "message": "Yedek şifreli — dışa aktardığınız uygulamada şifresini çözün"
+  },
+  "file_no_accounts": {
+    "message": "Dosyada hesap bulunamadı"
+  },
+  "click_to_copy": {
+    "message": "Kopyalamak için tıklayın"
+  },
+  "system_color": {
+    "message": "Sistem"
+  },
+  "no_sites_hint": {
+    "message": "Yok. Uzantıyla ilk kez kod eklediğinizde site bağlanır."
+  },
+  "current_password": {
+    "message": "Geçerli parola"
+  },
+  "new_password": {
+    "message": "Yeni parola"
+  },
+  "repeat_password": {
+    "message": "Parolayı tekrarlayın"
+  },
+  "bound_badge": {
+    "message": "bağlı"
+  },
+  "unbind_from": {
+    "message": "$VALUE$ bağlantısını kaldır",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "Hesap ara"
+  },
+  "ext_name": {
+    "message": "AutoAuth — 2FA Doğrulayıcı"
+  },
+  "ext_desc": {
+    "message": "Tarayıcıda 2FA kodları (TOTP/HOTP): anahtar veya QR ile ekleyin (ekran, kamera, görüntü), kod alanlarını otomatik doldurun."
+  },
+  "cmd_open": {
+    "message": "Authenticator’ı aç"
+  },
+  "cmd_fill": {
+    "message": "Sayfadaki alana 2FA kodunu ekle"
+  },
+  "cmd_scan": {
+    "message": "Ekrandan QR kod tara"
+  },
+  "scan_title": {
+    "message": "Hesap ekle — AutoAuth"
+  },
+  "file": {
+    "message": "Dosya"
+  },
+  "mirror": {
+    "message": "Ayna"
+  },
+  "snapshot": {
+    "message": "Çek"
+  },
+  "camera_tips": {
+    "message": "Telefonu 15–25 cm uzakta tutun, parlaklık en yüksekte olsun, yansıma olmasın. Elleriniz titriyorsa “Çek”e (veya Boşluk’a) basın: seri çekim yapılır ve en net kare seçilir."
+  },
+  "camera_tips2": {
+    "message": "Google Authenticator “Hesapları aktar” için QR başına 3–5 hesap seçin — daha basit bir kod daha kolay okunur."
+  },
+  "drop_title": {
+    "message": "Görüntü veya dosya bırakın"
+  },
+  "drop_sub": {
+    "message": "QR ekran görüntüsü, Google Authenticator dışa aktarımı, .json / .txt yedek"
+  },
+  "or_paste": {
+    "message": "veya panodan yapıştırın"
+  },
+  "language": {
+    "message": "Dil"
+  },
+  "key_exists_title": {
+    "message": "Bu anahtar zaten eklenmiş"
+  },
+  "rename_q": {
+    "message": "Anahtar mevcut bir hesapla eşleşiyor ama adı farklı. Ad güncellensin mi?"
+  },
+  "keep_old": {
+    "message": "Olduğu gibi bırak"
+  },
+  "update_name": {
+    "message": "Adı güncelle"
+  },
+  "name_updated": {
+    "message": "Ad güncellendi"
+  },
+  "bind_after_login": {
+    "message": "Giriş yapıldı. Bu alan bağlansın mı?"
+  },
+  "login_as": {
+    "message": "giriş: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  }
+}

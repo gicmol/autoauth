@@ -353,7 +353,7 @@
       const sug = list.filter(i => i.score > 0), rest = list.filter(i => i.score === 0);
       const row = i => `<button class="it" data-id="${i.id}">
           <span class="av" style="--h:${hue(i.issuer || i.account)}">${esc((i.issuer || i.account || '?')[0].toUpperCase())}</span>
-          <span class="tx"><b>${esc(i.issuer || i.account)}${i.bound ? ` <em>${t('bound_badge')}</em>` : ''}</b><small>${esc(i.issuer ? i.account : '')}${i.logins.length ? ' · ' + esc(t('login_as', i.logins.join(', '))) : ''}</small></span>
+          <span class="tx"><b>${esc(i.issuer || i.account)}${i.bound ? `<i class="lk" title="${esc(t('bound_badge'))}">${svg(LINK)}</i>` : ''}</b><small>${esc(i.issuer ? i.account : '')}${i.logins.length ? ' · ' + esc(t('login_as', i.logins.join(', '))) : ''}</small></span>
           ${i.bound ? `<span class="unb" data-unbind="${i.id}" title="${esc(t('unbind_from', HOST))}">${svg(LINK_OFF)}</span>` : ''}
           <span class="cd">${i.type === 'hotp' ? '⟳' : fmt(i.code)}</span>
           ${i.remaining != null ? `<span class="rm ${i.remaining <= 5 ? 'low' : ''}">${i.remaining}</span>` : ''}
@@ -399,7 +399,7 @@
   function placeDrop() {
     if (!drop || !dropField) return;
     const r = anchorRect(dropField);
-    const w = 300, h = drop.offsetHeight || 260;
+    const w = 320, h = drop.offsetHeight || 260;
     let top = r.bottom + 6;
     if (top + h > innerHeight - 8 && r.top - h - 6 > 8) top = r.top - h - 6;
     drop.style.top = Math.max(8, top) + 'px';
@@ -607,7 +607,7 @@
   .chip { position: fixed; border: 0; border-radius: 50%; padding: 0; display: grid; place-items: center; cursor: pointer;
     background: var(--p); color: var(--op); box-shadow: 0 1px 3px rgb(0 0 0 / .25); transition: transform .15s; }
   .chip:hover { transform: scale(1.1); } .chip svg { width: 62%; height: 62%; }
-  .drop, .card { position: fixed; width: 300px; color: var(--on); background: var(--sf); backdrop-filter: saturate(180%) blur(24px);
+  .drop, .card { position: fixed; width: 320px; color: var(--on); background: var(--sf); backdrop-filter: saturate(180%) blur(24px);
     border-radius: 14px; box-shadow: 0 10px 30px rgb(0 0 0 / .2), 0 0 0 .5px rgb(0 0 0 / .15); font-size: 13px; overflow: hidden; animation: pop .16s cubic-bezier(.2,0,0,1); }
   @keyframes pop { from { opacity: 0; transform: translateY(-4px) scale(.98); } }
   .hd { display: flex; align-items: center; gap: 8px; padding: 12px 14px 8px; color: var(--p); }
@@ -642,7 +642,9 @@
     transition: all .25s cubic-bezier(.2,0,0,1); width: max-content; max-width: min(520px, calc(100vw - 32px)); line-height: 1.35; pointer-events: none; }
   .toast .tb { pointer-events: auto; margin-left: 6px; border: 0; background: none; color: var(--pc); font-weight: 700; cursor: pointer; font-size: 13px; padding: 2px 4px; border-radius: 6px; }
   .toast .tb:hover { background: rgb(255 255 255 / .12); }
-  .unb { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; color: var(--onv); flex: none; }
+  .unb { width: 26px; height: 26px; border-radius: 50%; display: none; place-items: center; color: var(--onv); flex: none; }
+  .it:hover .unb { display: grid; } .it:hover .rm { display: none; }
+  .tx b { display: flex !important; align-items: center; gap: 4px; } .lk { display: inline-grid; color: var(--p); } .lk svg { width: 14px; height: 14px; }
   .unb:hover { background: color-mix(in oklab, var(--err) 14%, transparent); color: var(--err); }
   .unb svg { width: 16px; height: 16px; }
   .ask { position: fixed; width: 300px; color: var(--on); background: var(--sf); backdrop-filter: saturate(180%) blur(24px); border-radius: 14px;

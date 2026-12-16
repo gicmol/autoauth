@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "Code kopiert"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "next_code": {
+    "message": "Nächster Code"
+  },
+  "more": {
+    "message": "Mehr"
+  },
+  "lock": {
+    "message": "Sperren"
+  },
+  "empty_title": {
+    "message": "Noch keine Konten"
+  },
+  "empty_text": {
+    "message": "Füge 2FA mit dem QR-Code oder dem Einrichtungsschlüssel der Website hinzu."
+  },
+  "add_account": {
+    "message": "Konto hinzufügen"
+  },
+  "or_paste_qr": {
+    "message": "Oder füge einen QR-Screenshot ein:"
+  },
+  "nothing_found_for": {
+    "message": "Nichts gefunden für „"
+  },
+  "app_name": {
+    "message": "AutoAuth"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "search": {
+    "message": "Suchen"
+  },
+  "add": {
+    "message": "Hinzufügen"
+  },
+  "copy_code": {
+    "message": "Code kopieren"
+  },
+  "show_secret": {
+    "message": "Geheimschlüssel anzeigen"
+  },
+  "sites_autofill": {
+    "message": "Websites & Autofill"
+  },
+  "edit": {
+    "message": "Bearbeiten"
+  },
+  "delete": {
+    "message": "Löschen"
+  },
+  "delete_account_q": {
+    "message": "Konto löschen?"
+  },
+  "delete_warning": {
+    "message": "Stelle sicher, dass 2FA für diese Website deaktiviert ist oder du eine Sicherung des Schlüssels hast – sonst verlierst du womöglich den Zugang."
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "deleted": {
+    "message": "Gelöscht"
+  },
+  "scan_screen": {
+    "message": "QR vom Bildschirm scannen"
+  },
+  "scan_screen_sub": {
+    "message": "Markiere den Bereich mit dem QR-Code auf der Seite"
+  },
+  "camera": {
+    "message": "Kamera"
+  },
+  "camera_sub": {
+    "message": "Zeige den QR-Code auf dem Handy der Computerkamera"
+  },
+  "image_or_backup": {
+    "message": "Bild oder Sicherung"
+  },
+  "image_or_backup_sub": {
+    "message": "QR-Screenshot, Google-Authenticator-Export, .json/.txt-Datei"
+  },
+  "enter_setup_key": {
+    "message": "Einrichtungsschlüssel eingeben"
+  },
+  "enter_setup_key_sub": {
+    "message": "Der Schlüssel unter dem QR-Code („Scannen nicht möglich?“)"
+  },
+  "paste_tip": {
+    "message": "Du kannst einfach einen Screenshot oder einen otpauth-Link einfügen:"
+  },
+  "accounts_found": {
+    "message": "Gefundene Konten:"
+  },
+  "add_account_q": {
+    "message": "Konto hinzufügen?"
+  },
+  "added": {
+    "message": "Hinzugefügt:"
+  },
+  "skipped_dups": {
+    "message": ", Duplikate übersprungen:"
+  },
+  "already_exist": {
+    "message": "Diese Konten gibt es bereits"
+  },
+  "new_account": {
+    "message": "Neues Konto"
+  },
+  "service": {
+    "message": "Dienst"
+  },
+  "service_ph": {
+    "message": "z. B. Google, GitHub"
+  },
+  "account": {
+    "message": "Konto"
+  },
+  "account_ph": {
+    "message": "E-Mail oder Benutzername"
+  },
+  "your_key": {
+    "message": "Dein Schlüssel"
+  },
+  "key_hint": {
+    "message": "Der Schlüssel, den die Website statt des QR-Codes zeigt. Leerzeichen sind egal. Du kannst einen otpauth://-Link einfügen."
+  },
+  "key_type": {
+    "message": "Schlüsseltyp"
+  },
+  "time_based": {
+    "message": "Zeitbasiert"
+  },
+  "counter_based": {
+    "message": "Zählerbasiert"
+  },
+  "advanced": {
+    "message": "Erweitert"
+  },
+  "format": {
+    "message": "Format"
+  },
+  "standard": {
+    "message": "Standard"
+  },
+  "key_encoding": {
+    "message": "Schlüsselkodierung"
+  },
+  "algorithm": {
+    "message": "Algorithmus"
+  },
+  "digits": {
+    "message": "Stellen"
+  },
+  "period_s": {
+    "message": "Zeitraum, s"
+  },
+  "counter": {
+    "message": "Zähler"
+  },
+  "current_code": {
+    "message": "Aktueller Code"
+  },
+  "key_must_hex": {
+    "message": "Der Schlüssel muss HEX sein (0-9, a-f)"
+  },
+  "key_must_b32": {
+    "message": "Der Schlüssel darf nur Buchstaben A–Z und Ziffern 2–7 enthalten"
+  },
+  "account_added": {
+    "message": "Konto hinzugefügt"
+  },
+  "account_exists": {
+    "message": "Dieses Konto gibt es bereits"
+  },
+  "autofill": {
+    "message": "Autofill"
+  },
+  "autofill_code": {
+    "message": "Code automatisch einfügen"
+  },
+  "autofill_code_sub": {
+    "message": "Auf verknüpften Websites, sobald das OTP-Feld erscheint"
+  },
+  "linked_sites": {
+    "message": "Verknüpfte Websites"
+  },
+  "linked_sites_hint": {
+    "message": "Ein Feld kannst du per Rechtsklick → „Dieses Feld mit einem 2FA-Konto verknüpfen“ festlegen."
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "bad_address": {
+    "message": "Ungültige Adresse"
+  },
+  "saved": {
+    "message": "Gespeichert"
+  },
+  "secret_key": {
+    "message": "Geheimschlüssel"
+  },
+  "confirm_password": {
+    "message": "Passwort bestätigen"
+  },
+  "to_show_key_for": {
+    "message": "Um den Schlüssel anzuzeigen für"
+  },
+  "password": {
+    "message": "Passwort"
+  },
+  "show": {
+    "message": "Anzeigen"
+  },
+  "scan_in_other_app": {
+    "message": "Scanne diesen QR-Code in einer anderen App (Google Authenticator, 1Password, Authy…)"
+  },
+  "key_b32": {
+    "message": "Schlüssel (Base32)"
+  },
+  "copy_key": {
+    "message": "Schlüssel kopieren"
+  },
+  "otpauth_link": {
+    "message": "otpauth-Link"
+  },
+  "copy_link": {
+    "message": "Link kopieren"
+  },
+  "parameters": {
+    "message": "Parameter"
+  },
+  "digits_sep": {
+    "message": "Stellen ·"
+  },
+  "counter_lc": {
+    "message": "Zähler "
+  },
+  "s_unit": {
+    "message": " s"
+  },
+  "secret_warning": {
+    "message": "Wer diesen Schlüssel hat, kann deine Codes erzeugen. Sende ihn nicht per Messenger und speichere ihn nicht unverschlüsselt."
+  },
+  "key_copied": {
+    "message": "Schlüssel kopiert"
+  },
+  "link_copied": {
+    "message": "Link kopiert"
+  },
+  "appearance": {
+    "message": "Darstellung"
+  },
+  "theme": {
+    "message": "Design"
+  },
+  "system": {
+    "message": "System"
+  },
+  "light": {
+    "message": "Hell"
+  },
+  "dark": {
+    "message": "Dunkel"
+  },
+  "accent_color": {
+    "message": "Akzentfarbe"
+  },
+  "accent_system": {
+    "message": "System – aus den Betriebssystem-Einstellungen"
+  },
+  "accent_unavailable": {
+    "message": "Der Browser gibt die Systemakzentfarbe nicht weiter – wähle eine Farbe"
+  },
+  "chip_setting": {
+    "message": "Schaltfläche in Code-Feldern"
+  },
+  "chip_setting_sub": {
+    "message": "Authenticator-Symbol in erkannten OTP-Feldern"
+  },
+  "autofill_setting": {
+    "message": "Automatisch einfügen"
+  },
+  "autofill_setting_sub": {
+    "message": "Auf Websites, die mit einem Konto verknüpft sind"
+  },
+  "autosubmit": {
+    "message": "Formular nach dem Einfügen absenden"
+  },
+  "autosubmit_sub": {
+    "message": "Drückt nach dem Autofill die Eingabetaste"
+  },
+  "shortcuts": {
+    "message": "Tastenkürzel"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — Code einfügen · ⌥⇧Q — QR vom Bildschirm · ⌥⇧A — öffnen"
+  },
+  "security": {
+    "message": "Sicherheit"
+  },
+  "change_password": {
+    "message": "Passwort ändern"
+  },
+  "set_password": {
+    "message": "Mit Passwort schützen"
+  },
+  "keys_encrypted": {
+    "message": "Schlüssel sind verschlüsselt (AES-256)"
+  },
+  "keys_unencrypted": {
+    "message": "Empfohlen: Schlüssel sind derzeit unverschlüsselt gespeichert"
+  },
+  "disable_encryption": {
+    "message": "Verschlüsselung ausschalten"
+  },
+  "sync_backup": {
+    "message": "Synchronisierung & Sicherungen"
+  },
+  "sync_google": {
+    "message": "Über Google-Konto synchronisieren"
+  },
+  "sync_sub_enc": {
+    "message": "Zwischen Browsern mit demselben Profil (verschlüsselt)"
+  },
+  "sync_sub_plain": {
+    "message": "Zwischen Browsern mit demselben Profil. Lege zuerst ein Passwort fest!"
+  },
+  "export_json": {
+    "message": "In Datei exportieren (.json)"
+  },
+  "export_json_sub": {
+    "message": "Kompatibel mit dieser Erweiterung und authenticator.cc"
+  },
+  "export_txt": {
+    "message": "otpauth-Links exportieren (.txt)"
+  },
+  "import": {
+    "message": "Importieren"
+  },
+  "import_sub": {
+    "message": ".json/.txt-Datei, Export-QR von Google Authenticator"
+  },
+  "will_be_unencrypted": {
+    "message": "Schlüssel werden unverschlüsselt gespeichert."
+  },
+  "password_warning": {
+    "message": "Das Passwort lässt sich nicht wiederherstellen. Wenn du es vergisst, hilft nur eine Sicherung."
+  },
+  "turn_off": {
+    "message": "Ausschalten"
+  },
+  "passwords_mismatch": {
+    "message": "Passwörter stimmen nicht überein"
+  },
+  "encryption_off": {
+    "message": "Verschlüsselung ausgeschaltet"
+  },
+  "password_saved": {
+    "message": "Passwort gespeichert"
+  },
+  "locked": {
+    "message": "Authenticator ist gesperrt"
+  },
+  "unlock": {
+    "message": "Entsperren"
+  },
+  "press_refresh": {
+    "message": "Drücke ⟳, um einen Code zu erhalten"
+  },
+  "no_qr_in_image": {
+    "message": "Kein QR-Code im Bild gefunden"
+  },
+  "code": {
+    "message": "Code"
+  },
+  "inserted_auto": {
+    "message": "automatisch eingefügt"
+  },
+  "unbind": {
+    "message": "Trennen"
+  },
+  "unbound_no_auto": {
+    "message": "Getrennt – kein Autofill auf dieser Website"
+  },
+  "insert_2fa": {
+    "message": "2FA-Code einfügen"
+  },
+  "unlock_to_insert": {
+    "message": "Entsperre die Erweiterung, um einen Code einzufügen."
+  },
+  "open": {
+    "message": "Öffnen"
+  },
+  "no_accounts": {
+    "message": "Keine Konten"
+  },
+  "add_in_popup": {
+    "message": "Füge ein Konto im Erweiterungsfenster hinzu."
+  },
+  "bind_field_to": {
+    "message": "Feld mit Konto verknüpfen"
+  },
+  "insert_code": {
+    "message": "Code einfügen"
+  },
+  "for_host": {
+    "message": "Für"
+  },
+  "other_accounts": {
+    "message": "Andere Konten"
+  },
+  "accounts": {
+    "message": "Konten"
+  },
+  "unbound_from": {
+    "message": "Getrennt von "
+  },
+  "field_bound": {
+    "message": "Feld verknüpft – der Code wird ab jetzt automatisch eingefügt"
+  },
+  "unbound": {
+    "message": "Getrennt"
+  },
+  "bind_q": {
+    "message": "Dieses Feld verknüpfen?"
+  },
+  "on_host": {
+    "message": "auf"
+  },
+  "next_time_auto": {
+    "message": "Beim nächsten Mal wird der Code automatisch eingefügt."
+  },
+  "not_now": {
+    "message": "Nicht jetzt"
+  },
+  "bind": {
+    "message": "Verknüpfen"
+  },
+  "bound_auto": {
+    "message": "Verknüpft – der Code wird automatisch eingefügt"
+  },
+  "select_qr": {
+    "message": "Markiere den QR-Code mit der Maus"
+  },
+  "whole_screen": {
+    "message": "ganzer Bildschirm ·"
+  },
+  "cancel_lc": {
+    "message": "abbrechen"
+  },
+  "close": {
+    "message": "Schließen"
+  },
+  "again": {
+    "message": "Erneut versuchen"
+  },
+  "accounts_found_sp": {
+    "message": "Gefundene Konten: "
+  },
+  "found_2fa": {
+    "message": "2FA-Konto gefunden"
+  },
+  "codes_in_popup": {
+    "message": ". Die Codes sind im Erweiterungsfenster"
+  },
+  "this_exists": {
+    "message": "Dieses Konto gibt es bereits"
+  },
+  "no_field": {
+    "message": "Kein Code-Feld gefunden. Klicke in das Feld und versuche es erneut"
+  },
+  "inserted": {
+    "message": "eingefügt"
+  },
+  "account_found": {
+    "message": "Konto gefunden"
+  },
+  "added_sp": {
+    "message": "Hinzugefügt: "
+  },
+  "these_exist": {
+    "message": "Diese Konten gibt es bereits"
+  },
+  "skipped": {
+    "message": "· übersprungen:"
+  },
+  "codes_in_toolbar": {
+    "message": "Die Codes findest du im Erweiterungsfenster in der Browser-Symbolleiste."
+  },
+  "scan_more": {
+    "message": "Weitere scannen"
+  },
+  "close_tab": {
+    "message": "Tab schließen"
+  },
+  "camera_denied": {
+    "message": "Kamerazugriff verweigert. Erlaube ihn in der Adressleiste."
+  },
+  "no_camera": {
+    "message": "Keine Kamera gefunden"
+  },
+  "camera_n": {
+    "message": "Kamera "
+  },
+  "show_qr_frame": {
+    "message": "Zeige den QR-Code vom Handy im Rahmen"
+  },
+  "hold_burst": {
+    "message": "Stillhalten … Serienaufnahme läuft"
+  },
+  "analysing": {
+    "message": "Analysiere die schärfsten Bilder …"
+  },
+  "burst_failed": {
+    "message": "Hat nicht geklappt. Handy näher heranhalten, Helligkeit erhöhen und erneut versuchen"
+  },
+  "no_qr_suffix": {
+    "message": ": kein QR-Code gefunden"
+  },
+  "nothing_found": {
+    "message": "Nichts gefunden"
+  },
+  "vault_locked": {
+    "message": "Der Tresor ist gesperrt"
+  },
+  "wrong_current_password": {
+    "message": "Aktuelles Passwort falsch"
+  },
+  "account_not_found": {
+    "message": "Konto nicht gefunden"
+  },
+  "cant_scan_page": {
+    "message": "Der Browser erlaubt kein Scannen eigener Seiten (neuer Tab, Einstellungen, Erweiterungs-Store). Öffne den QR-Code auf einer normalen Website oder wähle einen anderen Weg:"
+  },
+  "cant_connect_page": {
+    "message": "Verbindung zur Seite fehlgeschlagen"
+  },
+  "no_qr_region": {
+    "message": "Kein QR-Code im markierten Bereich gefunden"
+  },
+  "confirm_expired": {
+    "message": "Bestätigung abgelaufen, bitte erneut scannen"
+  },
+  "wrong_password": {
+    "message": "Falsches Passwort"
+  },
+  "menu_fill": {
+    "message": "2FA-Code in dieses Feld einfügen"
+  },
+  "menu_bind": {
+    "message": "Dieses Feld mit einem 2FA-Konto verknüpfen …"
+  },
+  "menu_scan": {
+    "message": "QR-Code auf dieser Seite scannen"
+  },
+  "empty_key": {
+    "message": "Leerer Schlüssel"
+  },
+  "bad_key_char": {
+    "message": "Der Schlüssel enthält ein ungültiges Zeichen: "
+  },
+  "not_otpauth": {
+    "message": "Das ist kein otpauth-Link"
+  },
+  "qr_no_secret": {
+    "message": "Der QR-Code enthält keinen gültigen Geheimschlüssel"
+  },
+  "export_corrupt": {
+    "message": "Beschädigte Exportdaten"
+  },
+  "export_empty": {
+    "message": "Leerer Export"
+  },
+  "export_no_accounts": {
+    "message": "Der Export enthält keine Konten"
+  },
+  "qr_not_2fa": {
+    "message": "Der QR-Code enthält keinen 2FA-Schlüssel"
+  },
+  "backup_encrypted": {
+    "message": "Die Sicherung ist verschlüsselt – entschlüssele sie in der App, aus der du sie exportiert hast"
+  },
+  "file_no_accounts": {
+    "message": "In der Datei wurden keine Konten gefunden"
+  },
+  "click_to_copy": {
+    "message": "Zum Kopieren klicken"
+  },
+  "system_color": {
+    "message": "System"
+  },
+  "no_sites_hint": {
+    "message": "Keine. Eine Website wird verknüpft, wenn du zum ersten Mal einen Code über die Erweiterung einfügst."
+  },
+  "current_password": {
+    "message": "Aktuelles Passwort"
+  },
+  "new_password": {
+    "message": "Neues Passwort"
+  },
+  "repeat_password": {
+    "message": "Passwort wiederholen"
+  },
+  "bound_badge": {
+    "message": "verknüpft"
+  },
+  "unbind_from": {
+    "message": "Von $VALUE$ trennen",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "Konto suchen"
+  },
+  "ext_name": {
+    "message": "AutoAuth — 2FA-Authenticator"
+  },
+  "ext_desc": {
+    "message": "2FA-Codes (TOTP/HOTP) im Browser: per Schlüssel oder QR hinzufügen (Bildschirm, Kamera, Bild), Code-Felder automatisch ausfüllen."
+  },
+  "cmd_open": {
+    "message": "Authenticator öffnen"
+  },
+  "cmd_fill": {
+    "message": "2FA-Code in das Feld auf der Seite einfügen"
+  },
+  "cmd_scan": {
+    "message": "QR-Code vom Bildschirm scannen"
+  },
+  "scan_title": {
+    "message": "Konto hinzufügen — AutoAuth"
+  },
+  "file": {
+    "message": "Datei"
+  },
+  "mirror": {
+    "message": "Spiegeln"
+  },
+  "snapshot": {
+    "message": "Schnappschuss"
+  },
+  "camera_tips": {
+    "message": "Halte das Handy 15–25 cm entfernt, Helligkeit auf Maximum, ohne Spiegelungen. Wenn deine Hände zittern, drücke „Schnappschuss“ (oder Leertaste): Es wird eine Serie aufgenommen und das schärfste Bild gewählt."
+  },
+  "camera_tips2": {
+    "message": "Wähle bei „Konten übertragen“ in Google Authenticator 3–5 Konten pro QR-Code – ein einfacherer Code lässt sich leichter lesen."
+  },
+  "drop_title": {
+    "message": "Bild oder Datei hier ablegen"
+  },
+  "drop_sub": {
+    "message": "QR-Screenshot, Google-Authenticator-Export, .json-/.txt-Sicherung"
+  },
+  "or_paste": {
+    "message": "oder aus der Zwischenablage einfügen"
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "key_exists_title": {
+    "message": "Dieser Schlüssel ist bereits vorhanden"
+  },
+  "rename_q": {
+    "message": "Der Schlüssel gehört zu einem vorhandenen Konto, aber der Name ist anders. Namen aktualisieren?"
+  },
+  "keep_old": {
+    "message": "So lassen"
+  },
+  "update_name": {
+    "message": "Namen aktualisieren"
+  },
+  "name_updated": {
+    "message": "Name aktualisiert"
+  },
+  "bind_after_login": {
+    "message": "Angemeldet. Dieses Feld verknüpfen?"
+  },
+  "login_as": {
+    "message": "Login: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  }
+}

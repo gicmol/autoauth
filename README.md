@@ -1,4 +1,4 @@
-# Authenticator 2FA — browser extension (Chrome / Dia / any Chromium)
+# AutoAuth — 2FA Authenticator with autofill (Chrome / Dia / any Chromium)
 
 2FA codes (TOTP, HOTP, Steam Guard, Blizzard/Battle.net) in your browser, with QR scanning and OTP autofill.
 
@@ -19,14 +19,17 @@
 - **Sync** via the browser's Google account (`chrome.storage.sync`), JSON/TXT export & import.
 - Search with `/`, drag to reorder, light/dark & accent from the system.
 
+## Privacy
+Everything stays in your browser — see [PRIVACY.md](PRIVACY.md).
+
 ## Translations
-UI strings live in `_locales/<lang>/messages.json` (source: `uk`). The browser picks the language of its own UI.
+UI strings live in `_locales/<lang>/messages.json` (source: `en`, 16 languages: en, uk, es, zh_CN, hi, ar, pt_BR, fr, de, ja, ko, id, tr, it, pl, el). The browser picks the language of its own UI.
 Help translate on Crowdin — see `crowdin.yml`.
 
 ### How sync works
-The Crowdin project is connected to this repo through Crowdin's GitHub integration (config: `crowdin.yml`). New strings in `_locales/uk/messages.json` are picked up automatically; translations arrive as a pull request from the `l10n_main` branch.
+The Crowdin project is connected to this repo through Crowdin's GitHub integration (config: `crowdin.yml`). New strings in `_locales/en/messages.json` are picked up automatically; translations arrive as a pull request from the `l10n_main` branch.
 
 ---
 
 ## Українською
-Розширення для кодів 2FA з QR-скануванням і автозаповненням. Встановлення: `chrome://extensions` → Developer mode → Load unpacked → ця папка. Мова інтерфейсу береться з мови браузера (українська або англійська; інші — через Crowdin).
+AutoAuth — розширення для кодів 2FA з QR-скануванням і автозаповненням. Встановлення: `chrome://extensions` → Developer mode → Load unpacked → ця папка. Мова інтерфейсу береться з мови браузера (українська або англійська; інші — через Crowdin).
