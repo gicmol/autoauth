@@ -129,7 +129,6 @@ function onText(text) {
   if (!text || seen.has(text)) return;
   seen.add(text); setTimeout(() => seen.delete(text), 4000);
   $('#finder').classList.add('hit'); setTimeout(() => $('#finder').classList.remove('hit'), 600);
-  try { navigator.vibrate && navigator.vibrate(30); } catch {}
   try { showResult(OTP.parseAny(text)); }
   catch (e) { $('#cmsg').textContent = e.message; }
 }
