@@ -1,0 +1,698 @@
+{
+  "code_copied": {
+    "message": "Код скопійовано"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "next_code": {
+    "message": "Наступний код"
+  },
+  "more": {
+    "message": "Ще"
+  },
+  "lock": {
+    "message": "Заблокувати"
+  },
+  "empty_title": {
+    "message": "Поки що немає акаунтів"
+  },
+  "empty_text": {
+    "message": "Додайте 2FA за QR-кодом або ключем, який показує сайт під час налаштування."
+  },
+  "add_account": {
+    "message": "Додати акаунт"
+  },
+  "or_paste_qr": {
+    "message": "Або вставте скріншот QR:"
+  },
+  "nothing_found_for": {
+    "message": "Нічого не знайдено за «"
+  },
+  "app_name": {
+    "message": "Автентифікатор"
+  },
+  "settings": {
+    "message": "Налаштування"
+  },
+  "search": {
+    "message": "Пошук"
+  },
+  "add": {
+    "message": "Додати"
+  },
+  "copy_code": {
+    "message": "Копіювати код"
+  },
+  "show_secret": {
+    "message": "Показати секретний ключ"
+  },
+  "sites_autofill": {
+    "message": "Сайти й автозаповнення"
+  },
+  "edit": {
+    "message": "Редагувати"
+  },
+  "delete": {
+    "message": "Видалити"
+  },
+  "delete_account_q": {
+    "message": "Видалити акаунт?"
+  },
+  "delete_warning": {
+    "message": "Переконайтеся, що 2FA для цього сайту вимкнено або є резервна копія ключа — інакше ви можете втратити доступ."
+  },
+  "cancel": {
+    "message": "Скасувати"
+  },
+  "deleted": {
+    "message": "Видалено"
+  },
+  "scan_screen": {
+    "message": "Сканувати QR з екрана"
+  },
+  "scan_screen_sub": {
+    "message": "Виділіть мишкою область з QR-кодом на сторінці"
+  },
+  "camera": {
+    "message": "Камера"
+  },
+  "camera_sub": {
+    "message": "Покажіть QR-код з телефону в камеру комп’ютера"
+  },
+  "image_or_backup": {
+    "message": "Зображення або резервна копія"
+  },
+  "image_or_backup_sub": {
+    "message": "Скріншот QR, експорт Google Authenticator, файл .json/.txt"
+  },
+  "enter_setup_key": {
+    "message": "Ввести ключ налаштування"
+  },
+  "enter_setup_key_sub": {
+    "message": "Ключ, який сайт показує під QR («Не вдається сканувати?»)"
+  },
+  "paste_tip": {
+    "message": "Можна просто вставити скріншот або otpauth-посилання:"
+  },
+  "accounts_found": {
+    "message": "Знайдено акаунтів:"
+  },
+  "add_account_q": {
+    "message": "Додати акаунт?"
+  },
+  "added": {
+    "message": "Додано:"
+  },
+  "skipped_dups": {
+    "message": ", пропущено дублікатів:"
+  },
+  "already_exist": {
+    "message": "Такі акаунти вже є"
+  },
+  "new_account": {
+    "message": "Новий акаунт"
+  },
+  "service": {
+    "message": "Сервіс"
+  },
+  "service_ph": {
+    "message": "Напр. Google, GitHub"
+  },
+  "account": {
+    "message": "Акаунт"
+  },
+  "account_ph": {
+    "message": "email або логін"
+  },
+  "your_key": {
+    "message": "Ваш ключ"
+  },
+  "key_hint": {
+    "message": "Ключ, який сайт показує замість QR. Пробіли не важливі. Можна вставити otpauth:// посилання."
+  },
+  "key_type": {
+    "message": "Тип ключа"
+  },
+  "time_based": {
+    "message": "За часом"
+  },
+  "counter_based": {
+    "message": "За лічильником"
+  },
+  "advanced": {
+    "message": "Додатково"
+  },
+  "format": {
+    "message": "Формат"
+  },
+  "standard": {
+    "message": "Стандартний"
+  },
+  "key_encoding": {
+    "message": "Кодування ключа"
+  },
+  "algorithm": {
+    "message": "Алгоритм"
+  },
+  "digits": {
+    "message": "Цифр"
+  },
+  "period_s": {
+    "message": "Період, с"
+  },
+  "counter": {
+    "message": "Лічильник"
+  },
+  "current_code": {
+    "message": "Поточний код"
+  },
+  "key_must_hex": {
+    "message": "Ключ має бути в HEX (0-9, a-f)"
+  },
+  "key_must_b32": {
+    "message": "Ключ має містити лише літери A–Z і цифри 2–7"
+  },
+  "account_added": {
+    "message": "Акаунт додано"
+  },
+  "account_exists": {
+    "message": "Такий акаунт уже є"
+  },
+  "autofill": {
+    "message": "Автозаповнення"
+  },
+  "autofill_code": {
+    "message": "Вставляти код автоматично"
+  },
+  "autofill_code_sub": {
+    "message": "На прив’язаних сайтах, щойно з’являється поле OTP"
+  },
+  "linked_sites": {
+    "message": "Прив’язані сайти"
+  },
+  "linked_sites_hint": {
+    "message": "Поле на сторінці можна закріпити правим кліком → «Прив’язати це поле до 2FA-акаунта»."
+  },
+  "save": {
+    "message": "Зберегти"
+  },
+  "bad_address": {
+    "message": "Некоректна адреса"
+  },
+  "saved": {
+    "message": "Збережено"
+  },
+  "secret_key": {
+    "message": "Секретний ключ"
+  },
+  "confirm_password": {
+    "message": "Підтвердіть пароль"
+  },
+  "to_show_key_for": {
+    "message": "Щоб показати ключ для"
+  },
+  "password": {
+    "message": "Пароль"
+  },
+  "show": {
+    "message": "Показати"
+  },
+  "scan_in_other_app": {
+    "message": "Відскануйте цей QR в іншій програмі (Google Authenticator, 1Password, Authy…)"
+  },
+  "key_b32": {
+    "message": "Ключ (Base32)"
+  },
+  "copy_key": {
+    "message": "Копіювати ключ"
+  },
+  "otpauth_link": {
+    "message": "otpauth-посилання"
+  },
+  "copy_link": {
+    "message": "Копіювати посилання"
+  },
+  "parameters": {
+    "message": "Параметри"
+  },
+  "digits_sep": {
+    "message": "цифр ·"
+  },
+  "counter_lc": {
+    "message": "лічильник "
+  },
+  "s_unit": {
+    "message": " с"
+  },
+  "secret_warning": {
+    "message": "Хто має цей ключ, той може генерувати ваші коди. Не надсилайте його в месенджерах і не зберігайте у відкритому вигляді."
+  },
+  "key_copied": {
+    "message": "Ключ скопійовано"
+  },
+  "link_copied": {
+    "message": "Посилання скопійовано"
+  },
+  "appearance": {
+    "message": "Вигляд"
+  },
+  "theme": {
+    "message": "Тема"
+  },
+  "system": {
+    "message": "Система"
+  },
+  "light": {
+    "message": "Світла"
+  },
+  "dark": {
+    "message": "Темна"
+  },
+  "accent_color": {
+    "message": "Колір акценту"
+  },
+  "accent_system": {
+    "message": "Системний — береться з налаштувань macOS"
+  },
+  "accent_unavailable": {
+    "message": "Браузер не передає системний акцент — оберіть колір"
+  },
+  "chip_setting": {
+    "message": "Кнопка в полях для коду"
+  },
+  "chip_setting_sub": {
+    "message": "Значок автентифікатора у знайдених полях OTP"
+  },
+  "autofill_setting": {
+    "message": "Вставляти автоматично"
+  },
+  "autofill_setting_sub": {
+    "message": "На сайтах, прив’язаних до акаунта"
+  },
+  "autosubmit": {
+    "message": "Надсилати форму після вставки"
+  },
+  "autosubmit_sub": {
+    "message": "Натискає Enter після автозаповнення"
+  },
+  "shortcuts": {
+    "message": "Гарячі клавіші"
+  },
+  "shortcuts_sub": {
+    "message": "⌥⇧O — вставити код · ⌥⇧Q — QR з екрана · ⌥⇧A — відкрити"
+  },
+  "security": {
+    "message": "Безпека"
+  },
+  "change_password": {
+    "message": "Змінити пароль"
+  },
+  "set_password": {
+    "message": "Захистити паролем"
+  },
+  "keys_encrypted": {
+    "message": "Ключі зашифровані (AES-256)"
+  },
+  "keys_unencrypted": {
+    "message": "Рекомендовано: ключі зараз зберігаються незашифрованими"
+  },
+  "disable_encryption": {
+    "message": "Вимкнути шифрування"
+  },
+  "sync_backup": {
+    "message": "Синхронізація й резервні копії"
+  },
+  "sync_google": {
+    "message": "Синхронізувати через Google-акаунт"
+  },
+  "sync_sub_enc": {
+    "message": "Між браузерами з тим самим профілем (у зашифрованому вигляді)"
+  },
+  "sync_sub_plain": {
+    "message": "Між браузерами з тим самим профілем. Спершу увімкніть пароль!"
+  },
+  "export_json": {
+    "message": "Експорт у файл (.json)"
+  },
+  "export_json_sub": {
+    "message": "Сумісний з імпортом цього розширення та authenticator.cc"
+  },
+  "export_txt": {
+    "message": "Експорт otpauth-посилань (.txt)"
+  },
+  "import": {
+    "message": "Імпорт"
+  },
+  "import_sub": {
+    "message": "Файл .json/.txt, QR-експорт Google Authenticator"
+  },
+  "will_be_unencrypted": {
+    "message": "Ключі зберігатимуться незашифрованими."
+  },
+  "password_warning": {
+    "message": "Пароль не можна відновити. Якщо забудете — допоможе лише резервна копія."
+  },
+  "turn_off": {
+    "message": "Вимкнути"
+  },
+  "passwords_mismatch": {
+    "message": "Паролі не збігаються"
+  },
+  "encryption_off": {
+    "message": "Шифрування вимкнено"
+  },
+  "password_saved": {
+    "message": "Пароль збережено"
+  },
+  "locked": {
+    "message": "Автентифікатор заблоковано"
+  },
+  "unlock": {
+    "message": "Розблокувати"
+  },
+  "press_refresh": {
+    "message": "Натисніть ⟳, щоб отримати код"
+  },
+  "no_qr_in_image": {
+    "message": "На зображенні не знайдено QR-код"
+  },
+  "code": {
+    "message": "Код"
+  },
+  "inserted_auto": {
+    "message": "вставлено автоматично"
+  },
+  "unbind": {
+    "message": "Відв’язати"
+  },
+  "unbound_no_auto": {
+    "message": "Відв’язано — автовставки на цьому сайті не буде"
+  },
+  "insert_2fa": {
+    "message": "Вставити 2FA-код"
+  },
+  "unlock_to_insert": {
+    "message": "Розблокуйте розширення, щоб вставити код."
+  },
+  "open": {
+    "message": "Відкрити"
+  },
+  "no_accounts": {
+    "message": "Немає акаунтів"
+  },
+  "add_in_popup": {
+    "message": "Додайте акаунт у вікні розширення."
+  },
+  "bind_field_to": {
+    "message": "Прив’язати поле до акаунта"
+  },
+  "insert_code": {
+    "message": "Вставити код"
+  },
+  "for_host": {
+    "message": "Для"
+  },
+  "other_accounts": {
+    "message": "Інші акаунти"
+  },
+  "accounts": {
+    "message": "Акаунти"
+  },
+  "unbound_from": {
+    "message": "Відв’язано від "
+  },
+  "field_bound": {
+    "message": "Поле прив’язано — далі код вставлятиметься автоматично"
+  },
+  "unbound": {
+    "message": "Відв’язано"
+  },
+  "bind_q": {
+    "message": "Прив’язати це поле?"
+  },
+  "on_host": {
+    "message": "на"
+  },
+  "next_time_auto": {
+    "message": "Наступного разу код вставиться автоматично."
+  },
+  "not_now": {
+    "message": "Не зараз"
+  },
+  "bind": {
+    "message": "Прив’язати"
+  },
+  "bound_auto": {
+    "message": "Прив’язано — код вставлятиметься автоматично"
+  },
+  "select_qr": {
+    "message": "Виділіть QR-код мишкою"
+  },
+  "whole_screen": {
+    "message": "весь екран ·"
+  },
+  "cancel_lc": {
+    "message": "скасувати"
+  },
+  "close": {
+    "message": "Закрити"
+  },
+  "again": {
+    "message": "Ще раз"
+  },
+  "accounts_found_sp": {
+    "message": "Знайдено акаунтів: "
+  },
+  "found_2fa": {
+    "message": "Знайдено 2FA-акаунт"
+  },
+  "codes_in_popup": {
+    "message": ". Коди — у вікні розширення"
+  },
+  "this_exists": {
+    "message": "Цей акаунт уже є"
+  },
+  "no_field": {
+    "message": "Не знайдено поля для коду. Клацніть у поле і повторіть"
+  },
+  "inserted": {
+    "message": "вставлено"
+  },
+  "account_found": {
+    "message": "Знайдено акаунт"
+  },
+  "added_sp": {
+    "message": "Додано: "
+  },
+  "these_exist": {
+    "message": "Ці акаунти вже є"
+  },
+  "skipped": {
+    "message": "· пропущено:"
+  },
+  "codes_in_toolbar": {
+    "message": "Коди доступні у вікні розширення на панелі браузера."
+  },
+  "scan_more": {
+    "message": "Сканувати ще"
+  },
+  "close_tab": {
+    "message": "Закрити вкладку"
+  },
+  "camera_denied": {
+    "message": "Доступ до камери заборонено. Дозвольте його в адресному рядку."
+  },
+  "no_camera": {
+    "message": "Камеру не знайдено"
+  },
+  "camera_n": {
+    "message": "Камера "
+  },
+  "show_qr_frame": {
+    "message": "Покажіть QR-код з телефону в рамку"
+  },
+  "hold_burst": {
+    "message": "Тримайте… знімаю серію кадрів"
+  },
+  "analysing": {
+    "message": "Аналізую найчіткіші кадри…"
+  },
+  "burst_failed": {
+    "message": "Не вдалося. Наблизьте телефон, збільште яскравість і спробуйте ще"
+  },
+  "no_qr_suffix": {
+    "message": ": QR-код не знайдено"
+  },
+  "nothing_found": {
+    "message": "Нічого не знайдено"
+  },
+  "vault_locked": {
+    "message": "Сховище заблоковане"
+  },
+  "wrong_current_password": {
+    "message": "Неправильний поточний пароль"
+  },
+  "account_not_found": {
+    "message": "Акаунт не знайдено"
+  },
+  "cant_scan_page": {
+    "message": "Браузер не дозволяє сканувати службові сторінки (нова вкладка, налаштування, магазин розширень). Відкрийте QR на звичайному сайті або оберіть інший спосіб:"
+  },
+  "cant_connect_page": {
+    "message": "Не вдалося підключитися до сторінки"
+  },
+  "no_qr_region": {
+    "message": "QR-код не знайдено у виділеній області"
+  },
+  "confirm_expired": {
+    "message": "Час підтвердження минув, відскануйте ще раз"
+  },
+  "wrong_password": {
+    "message": "Неправильний пароль"
+  },
+  "menu_fill": {
+    "message": "Вставити 2FA-код у це поле"
+  },
+  "menu_bind": {
+    "message": "Прив’язати це поле до 2FA-акаунта…"
+  },
+  "menu_scan": {
+    "message": "Сканувати QR-код на сторінці"
+  },
+  "empty_key": {
+    "message": "Порожній ключ"
+  },
+  "bad_key_char": {
+    "message": "Ключ містить недопустимий символ: "
+  },
+  "not_otpauth": {
+    "message": "Це не otpauth-посилання"
+  },
+  "qr_no_secret": {
+    "message": "У QR немає коректного секретного ключа"
+  },
+  "export_corrupt": {
+    "message": "Пошкоджені дані експорту"
+  },
+  "export_empty": {
+    "message": "Порожній експорт"
+  },
+  "export_no_accounts": {
+    "message": "В експорті немає акаунтів"
+  },
+  "qr_not_2fa": {
+    "message": "QR-код не містить 2FA-ключа"
+  },
+  "backup_encrypted": {
+    "message": "Резервна копія зашифрована — розшифруйте її в програмі, з якої експортували"
+  },
+  "file_no_accounts": {
+    "message": "У файлі не знайдено акаунтів"
+  },
+  "click_to_copy": {
+    "message": "Натисніть, щоб скопіювати"
+  },
+  "system_color": {
+    "message": "Системний"
+  },
+  "no_sites_hint": {
+    "message": "Немає. Сайт прив’яжеться сам, коли ви вперше вставите код через розширення."
+  },
+  "current_password": {
+    "message": "Поточний пароль"
+  },
+  "new_password": {
+    "message": "Новий пароль"
+  },
+  "repeat_password": {
+    "message": "Повторіть пароль"
+  },
+  "bound_badge": {
+    "message": "прив’язано"
+  },
+  "unbind_from": {
+    "message": "Відв’язати від $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "github.com"
+      }
+    }
+  },
+  "search_account": {
+    "message": "Пошук акаунта"
+  },
+  "ext_name": {
+    "message": "Автентифікатор 2FA"
+  },
+  "ext_desc": {
+    "message": "Коди 2FA (TOTP/HOTP) у браузері: додавання за ключем або QR (з екрана, камери, зображення), автозаповнення полів."
+  },
+  "cmd_open": {
+    "message": "Відкрити автентифікатор"
+  },
+  "cmd_fill": {
+    "message": "Вставити 2FA-код у поле на сторінці"
+  },
+  "cmd_scan": {
+    "message": "Сканувати QR-код з екрана"
+  },
+  "scan_title": {
+    "message": "Додати акаунт — Автентифікатор"
+  },
+  "file": {
+    "message": "Файл"
+  },
+  "mirror": {
+    "message": "Дзеркало"
+  },
+  "snapshot": {
+    "message": "Знімок"
+  },
+  "camera_tips": {
+    "message": "Тримайте телефон на відстані 15–25 см, яскравість екрана на максимум, без відблисків. Якщо тремтить — натисніть «Знімок» (або пробіл): буде серія кадрів, і з неї обереться чіткий."
+  },
+  "camera_tips2": {
+    "message": "Для «Перенести акаунти» з Google Authenticator вибирайте по 3–5 акаунтів на один QR — простіший код легше зчитати."
+  },
+  "drop_title": {
+    "message": "Перетягніть зображення або файл"
+  },
+  "drop_sub": {
+    "message": "Скріншот QR-коду, експорт Google Authenticator, резервна копія .json / .txt"
+  },
+  "or_paste": {
+    "message": "або вставте з буфера"
+  },
+  "language": {
+    "message": "Інтерфейс"
+  },
+  "key_exists_title": {
+    "message": "Цей ключ уже додано"
+  },
+  "rename_q": {
+    "message": "Ключ збігається з наявним акаунтом, але назва інша. Оновити назву?"
+  },
+  "keep_old": {
+    "message": "Залишити як є"
+  },
+  "update_name": {
+    "message": "Оновити назву"
+  },
+  "name_updated": {
+    "message": "Назву оновлено"
+  },
+  "bind_after_login": {
+    "message": "Вхід виконано. Прив’язати це поле?"
+  },
+  "login_as": {
+    "message": "вхід: $VALUE$",
+    "placeholders": {
+      "value": {
+        "content": "$1",
+        "example": "github.com"
+      }
+    }
+  }
+}
